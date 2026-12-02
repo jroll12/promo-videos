@@ -75,14 +75,47 @@ None of these adds a claim.
 
 **Pending Jarret's ear:** the sync-proof render.
 
+## Blind review of the draft (a separate reviewer saw only frames and timed lyrics, not the code)
+**Fixed before the final render:**
+
+| Finding | Fix |
+| --- | --- |
+| Verse lines overprinting at 115.75, 123.25 and 142.75 s | The top line leaves 0.18 s early, the middle line steps up fast, and the new line rises behind it |
+| Chorus headline collisions at 37.75, 42.25, 84.25, 97.75 and 201.25 s | The headline steps up before the next line's first word lands. The harmony ghost fades 0.12 s before that |
+| "He bore the wrath we earned" reference overprinted by the next line at 127.4 s | Verse references leave just before the next line rises |
+| The Thomas chip row hard-clipped at the frame edges | A soft 160 px edge fade. The row still drifts past the frame, as a chat strip would |
+| Final-chorus echoes showing "end!" before it is sung (178.75 s) | Echoes start 0.3 s after "end!" is sung |
+| Chorus references lingering under the next line (C1.6) | References arrive with the first word and hold 2.0 s |
+| Final-chorus text clearing 6.5 s before the tag | It holds until 2.2 s before the tag |
+| The caret's spark covering the comma after "space," | Moved 40 px right |
+| One-frame flash on a downbeat at 175.67 s | The pulse has a 25 ms attack |
+
+**Kept on purpose:**
+- Violet title and end card: it is the brand gradient, used for the name of the song.
+- EL, LA, ES and FR on the Philippians 2:11 pills: these are language codes, not translation labels.
+- The unbranded chat motif.
+- The Greek line under "My Lord, my God".
+- The "Verse 1" eyebrow.
+- The Darby spelling "Jésus Christ".
+- 30 px references: the reviewer read 16 px from a downscaled sheet.
+- "The Infinite" shrinking away as "child" is sung: that contrast is the point of the line.
+
+**Reviewer's strongest moment:** 127 to 134 s, the wall cracking on "He rose".
+
 ## Weakest shot, and what I would change with more time
-<!-- filled after the draft review -->
+**The bridge chip row (135 to 140 s).**
+- The three chips are wider than the frame and drift, so one chip is always partly off screen.
+- The edge fade softens this, but it still reads as a cropped screenshot strip, not a composed shot.
+- With more time: two staggered rows that fit inside the frame, each chip lighting as its question is answered.
+
+**Runner-up: the final-chorus hold (186 to 190 s).** "World without end!" holds about 4 s over the instrumental with only the star field moving. A slow push-in on the line would carry it better.
 
 ## Warnings kept on purpose, and why
 
 **16:9:**
 - `composition_file_too_large` on `compositions/fc.html`: generated star rows. The source template is small.
 - `line_unread` on "The" at 13.45, 22.42 and 71.24 s: a declaration word's gray underlay swaps for its violet copy in place, so the checker sees a one-word line for 0.36 s.
+- `line_unread` on "He died, was buried, and He rose," (2.2 s, floor 2.4 s): the checker counts only until the line steps up. It stays on screen, dimmed, for another line, and it is sung as it lights. The checker reads "He He rose, rose," because each violet word has a gray copy underneath.
 - `first_frame_empty`: a false positive. Frame 0 is the gradient title.
 - Info-level `text_occluded`, `content_overlap` and `canvas_covered`: the film-texture overlay and the "World without end!" echoes, which overlap by design.
 
