@@ -1,0 +1,36 @@
+<template>
+  <style>
+    /*{{FONTS}}*/
+    /* Sync proof: plain word-lit lyrics, line ids visible, for checking timing by ear before scenes are wired. */
+    #root { position: absolute; inset: 0; overflow: hidden; background: #111827; }
+    #root * { box-sizing: border-box; }
+    .pl { position: absolute; left: 120px; right: 120px; top: 470px; text-align: center; font: 400 64px/1.25 "Inter PV"; color: #9CA3AF; opacity: 0; }
+    .pl .w { display: inline-block; margin: 0 0.12em; }
+    .pl .w.hl { font-weight: 600; }
+    .id { position: absolute; left: 120px; top: 120px; font: 500 30px/1 "Inter PV"; color: #9CA3AF; opacity: 0; }
+    .gap { position: absolute; left: 0; right: 0; top: 500px; text-align: center; font: 400 40px/1 "Inter PV"; color: #9CA3AF; opacity: 0; }
+    #hint { position: absolute; left: 120px; bottom: 100px; font: 400 30px/1.3 "Inter PV"; color: #9CA3AF; }
+  </style>
+  <div data-hf-id="hf-s4mz" id="root" data-composition-id="proof" data-width="1920" data-height="1080">
+    <!--{{LINES}}-->
+    <div data-hf-id="hf-3gs1" id="hint">Sync proof: each word lights white when it should be sung. Note any line that is early or late by its id.</div>
+  </div>
+  <script>
+    (function () {
+      const T = /*{{T}}*/ {};
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(".pl, .id, .gap", { opacity: 0 });
+      T.lines.forEach((L, i) => {
+        const el = "#pl-" + i, id = "#id-" + i;
+        tl.fromTo([el, id], { opacity: 0 }, { opacity: 1, duration: 0.15 }, Math.max(0, L.show));
+        L.words.forEach((t, k) => tl.fromTo(el + " .w" + k, { color: "#6B7280" }, { color: "#FFFFFF", duration: 0.08 }, t));
+        tl.to([el, id], { opacity: 0, duration: 0.12 }, L.hide - 0.12);
+      });
+      T.gaps.forEach((g, i) => {
+        tl.fromTo("#gap-" + i, { opacity: 0 }, { opacity: 1, duration: 0.2 }, g.s);
+        tl.to("#gap-" + i, { opacity: 0, duration: 0.2 }, g.e - 0.2);
+      });
+      window.__timelines["proof"] = tl;
+    })();
+  </script>
+</template>

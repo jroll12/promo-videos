@@ -1,0 +1,52 @@
+<template>
+  <style>
+    /*{{FONTS}}*/
+    /*{{CSS}}*/
+    /* intro: frame 0 is the title (the thumbnail); then the oldest record of Christians singing to Christ */
+    #it-glow { left: 210px; top: 120px; width: 1500px; height: 860px; }
+    #it-tw { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 500px; }
+    #it-eyebrow { position: absolute; left: 0; top: 330px; width: 1920px; text-align: center; font: 500 36px/44px "Inter PV"; letter-spacing: 0.01em; color: #E5E7EB; }
+    #it-title { position: absolute; left: 0; top: 400px; width: 1920px; text-align: center; white-space: nowrap; font: 600 128px/133px "Outfit PV"; }
+    #it-title span { display: inline-block; padding: 0 0.04em; }
+    #it-quote { position: absolute; left: 0; top: 612px; width: 1920px; text-align: center; white-space: nowrap; font: 400 46px/56px "Inter PV"; color: #E5E7EB; }
+    #it-quote .it-q { display: inline-block; }
+    #it-src { position: absolute; left: 0; top: 690px; width: 1920px; text-align: center; font: 400 30px/36px "Inter PV"; letter-spacing: 0.02em; color: #9CA3AF; }
+  </style>
+  <div data-hf-id="hf-ypfn" id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-9peq" id="it-stage" class="it-stage">
+      <div data-hf-id="hf-soqc" id="it-glow" class="it-glow"></div>
+      <div data-hf-id="hf-nves" id="it-tw">
+        <div data-hf-id="hf-farf" id="it-eyebrow">Before dawn, they met to sing</div>
+        <div data-hf-id="hf-q46z" id="it-title"><span data-hf-id="hf-3qkq" class="it-grad">Worthy Is the Son of God</span></div>
+        <div data-hf-id="hf-z3z1" id="it-quote"><!--{{QUOTE}}--></div>
+        <div data-hf-id="hf-iny6" id="it-src">Pliny the Younger, Letters 10.96</div>
+      </div>
+    </div>
+    <div data-hf-id="hf-jam3" class="it-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = /*{{T}}*/ {};
+      /*{{LIB}}*/
+      const tl = gsap.timeline({ paused: true });
+      const glow = document.querySelector("#it-glow");
+
+      // the title holds from frame 0 and drifts in on a slow push
+      tl.fromTo("#it-tw", { scale: 1 }, { scale: 1.035, duration: T.dur, ease: "none" }, 0);
+      // first downbeat: the eyebrow
+      tl.fromTo("#it-eyebrow", { autoAlpha: 0, y: 12, filter: "blur(6px)" }, { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: 0.6, ease: "power3.out" }, T.eyebrow);
+      // second downbeat: what Pliny reported they sang, word by word, then its source
+      T.quote.forEach((t, k) => tl.fromTo("#it-q" + k, { opacity: 0, y: 14, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, t));
+      tl.fromTo("#it-src", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "power2.out" }, T.src);
+
+      shimmer(tl, T.dur);
+      drive(tl, T.dur, (t) => {
+        const k = kick(t, T.db, 0.5);
+        glow.style.opacity = (0.55 + 0.25 * Math.sin(t * 0.9) + 0.2 * k).toFixed(3);
+        glow.style.transform = "scale(" + (1 + 0.03 * Math.sin(t * 0.6)).toFixed(4) + ")";
+      });
+      seam(tl, T.dur, { exit: true });
+      window.__timelines["intro"] = tl;
+    })();
+  </script>
+</template>

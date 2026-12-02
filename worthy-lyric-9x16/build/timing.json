@@ -1,0 +1,494 @@
+{
+ "source": "assets/music/song.wav (vocal stem)",
+ "method": "wav2vec2 base 960h CTC forced alignment, global",
+ "duration": 56.067,
+ "fps": 49.967,
+ "lines": [
+  {
+   "id": "FC.1",
+   "text": "Worthy is the Son of God,",
+   "start": 0.441,
+   "end": 2.503,
+   "words": [
+    {
+     "w": "Worthy",
+     "start": 0.441,
+     "end": 0.982,
+     "score": 0.859
+    },
+    {
+     "w": "is",
+     "start": 1.202,
+     "end": 1.262,
+     "score": 0.931
+    },
+    {
+     "w": "the",
+     "start": 1.342,
+     "end": 1.422,
+     "score": 0.983
+    },
+    {
+     "w": "Son",
+     "start": 1.542,
+     "end": 1.822,
+     "score": 0.977
+    },
+    {
+     "w": "of",
+     "start": 1.942,
+     "end": 1.982,
+     "score": 0.997
+    },
+    {
+     "w": "God,",
+     "start": 2.122,
+     "end": 2.503,
+     "score": 0.99
+    }
+   ]
+  },
+  {
+   "id": "FC.2",
+   "text": "Jesus, Lord of all!",
+   "start": 2.663,
+   "end": 4.004,
+   "words": [
+    {
+     "w": "Jesus,",
+     "start": 2.663,
+     "end": 3.083,
+     "score": 0.469
+    },
+    {
+     "w": "Lord",
+     "start": 3.183,
+     "end": 3.483,
+     "score": 0.708
+    },
+    {
+     "w": "of",
+     "start": 3.543,
+     "end": 3.583,
+     "score": 0.993
+    },
+    {
+     "w": "all!",
+     "start": 3.883,
+     "end": 4.004,
+     "score": 0.667
+    }
+   ]
+  },
+  {
+   "id": "FC.3",
+   "text": "Risen King and Savior near,",
+   "start": 4.804,
+   "end": 6.625,
+   "words": [
+    {
+     "w": "Risen",
+     "start": 4.804,
+     "end": 5.184,
+     "score": 0.65
+    },
+    {
+     "w": "King",
+     "start": 5.324,
+     "end": 5.605,
+     "score": 0.25
+    },
+    {
+     "w": "and",
+     "start": 5.665,
+     "end": 5.745,
+     "score": 0.162
+    },
+    {
+     "w": "Savior",
+     "start": 5.845,
+     "end": 6.265,
+     "score": 0.7
+    },
+    {
+     "w": "near,",
+     "start": 6.445,
+     "end": 6.625,
+     "score": 0.525
+    }
+   ]
+  },
+  {
+   "id": "FC.4",
+   "text": "Before Him we will fall.",
+   "start": 6.725,
+   "end": 8.426,
+   "words": [
+    {
+     "w": "Before",
+     "start": 6.725,
+     "end": 7.206,
+     "score": 0.872
+    },
+    {
+     "w": "Him",
+     "start": 7.266,
+     "end": 7.386,
+     "score": 0.989
+    },
+    {
+     "w": "we",
+     "start": 7.526,
+     "end": 7.646,
+     "score": 0.998
+    },
+    {
+     "w": "will",
+     "start": 7.726,
+     "end": 7.926,
+     "score": 0.937
+    },
+    {
+     "w": "fall.",
+     "start": 8.006,
+     "end": 8.426,
+     "score": 0.878
+    }
+   ]
+  },
+  {
+   "id": "FC.5",
+   "text": "Fully God and fully man,",
+   "start": 9.087,
+   "end": 10.948,
+   "words": [
+    {
+     "w": "Fully",
+     "start": 9.087,
+     "end": 9.407,
+     "score": 0.737
+    },
+    {
+     "w": "God",
+     "start": 9.527,
+     "end": 9.907,
+     "score": 0.961
+    },
+    {
+     "w": "and",
+     "start": 10.008,
+     "end": 10.068,
+     "score": 0.834
+    },
+    {
+     "w": "fully",
+     "start": 10.168,
+     "end": 10.488,
+     "score": 0.736
+    },
+    {
+     "w": "man,",
+     "start": 10.568,
+     "end": 10.948,
+     "score": 0.776
+    }
+   ]
+  },
+  {
+   "id": "FC.6",
+   "text": "Our Rescuer, our Friend,",
+   "start": 11.088,
+   "end": 12.549,
+   "words": [
+    {
+     "w": "Our",
+     "start": 11.088,
+     "end": 11.168,
+     "score": 0.726
+    },
+    {
+     "w": "Rescuer,",
+     "start": 11.268,
+     "end": 11.809,
+     "score": 0.861
+    },
+    {
+     "w": "our",
+     "start": 12.049,
+     "end": 12.149,
+     "score": 0.652
+    },
+    {
+     "w": "Friend,",
+     "start": 12.289,
+     "end": 12.549,
+     "score": 0.874
+    }
+   ]
+  },
+  {
+   "id": "FC.7",
+   "text": "Let every voice and every heart",
+   "start": 12.609,
+   "end": 14.811,
+   "words": [
+    {
+     "w": "Let",
+     "start": 12.609,
+     "end": 12.909,
+     "score": 0.678
+    },
+    {
+     "w": "every",
+     "start": 13.05,
+     "end": 13.27,
+     "score": 0.953
+    },
+    {
+     "w": "voice",
+     "start": 13.41,
+     "end": 13.77,
+     "score": 0.914
+    },
+    {
+     "w": "and",
+     "start": 13.87,
+     "end": 13.95,
+     "score": 0.343
+    },
+    {
+     "w": "every",
+     "start": 14.11,
+     "end": 14.33,
+     "score": 0.988
+    },
+    {
+     "w": "heart",
+     "start": 14.471,
+     "end": 14.811,
+     "score": 0.936
+    }
+   ]
+  },
+  {
+   "id": "FC.8",
+   "text": "Praise Him world without end!",
+   "start": 14.971,
+   "end": 20.014,
+   "words": [
+    {
+     "w": "Praise",
+     "start": 14.971,
+     "end": 15.271,
+     "score": 0.871
+    },
+    {
+     "w": "Him",
+     "start": 15.331,
+     "end": 15.391,
+     "score": 0.183
+    },
+    {
+     "w": "world",
+     "start": 15.531,
+     "end": 18.673,
+     "score": 0.034
+    },
+    {
+     "w": "without",
+     "start": 18.733,
+     "end": 19.554,
+     "score": 0.778
+    },
+    {
+     "w": "end!",
+     "start": 19.774,
+     "end": 20.014,
+     "score": 0.569
+    }
+   ]
+  },
+  {
+   "id": "FC.9",
+   "text": "World without end!",
+   "start": 20.434,
+   "end": 27.439,
+   "words": [
+    {
+     "w": "World",
+     "start": 20.434,
+     "end": 21.715,
+     "score": 0.109
+    },
+    {
+     "w": "without",
+     "start": 22.776,
+     "end": 23.857,
+     "score": 0.658
+    },
+    {
+     "w": "end!",
+     "start": 24.437,
+     "end": 27.439,
+     "score": 0.149
+    }
+   ]
+  },
+  {
+   "id": "T.1",
+   "text": "Worthy is the Son of God,",
+   "start": 36.945,
+   "end": 38.887,
+   "words": [
+    {
+     "w": "Worthy",
+     "start": 36.945,
+     "end": 37.426,
+     "score": 0.672
+    },
+    {
+     "w": "is",
+     "start": 37.626,
+     "end": 37.686,
+     "score": 0.854
+    },
+    {
+     "w": "the",
+     "start": 37.766,
+     "end": 37.866,
+     "score": 0.999
+    },
+    {
+     "w": "Son",
+     "start": 37.986,
+     "end": 38.246,
+     "score": 0.996
+    },
+    {
+     "w": "of",
+     "start": 38.386,
+     "end": 38.426,
+     "score": 1.0
+    },
+    {
+     "w": "God,",
+     "start": 38.547,
+     "end": 38.887,
+     "score": 0.934
+    }
+   ]
+  },
+  {
+   "id": "T.2",
+   "text": "Jesus, Lord of all!",
+   "start": 41.208,
+   "end": 42.909,
+   "words": [
+    {
+     "w": "Jesus,",
+     "start": 41.208,
+     "end": 41.649,
+     "score": 0.923
+    },
+    {
+     "w": "Lord",
+     "start": 41.709,
+     "end": 42.029,
+     "score": 0.24
+    },
+    {
+     "w": "of",
+     "start": 42.069,
+     "end": 42.109,
+     "score": 0.873
+    },
+    {
+     "w": "all!",
+     "start": 42.509,
+     "end": 42.909,
+     "score": 0.58
+    }
+   ]
+  },
+  {
+   "id": "T.3",
+   "text": "Risen King and Savior near,",
+   "start": 45.491,
+   "end": 47.432,
+   "words": [
+    {
+     "w": "Risen",
+     "start": 45.491,
+     "end": 45.891,
+     "score": 0.611
+    },
+    {
+     "w": "King",
+     "start": 45.992,
+     "end": 46.252,
+     "score": 0.426
+    },
+    {
+     "w": "and",
+     "start": 46.332,
+     "end": 46.412,
+     "score": 0.699
+    },
+    {
+     "w": "Savior",
+     "start": 46.512,
+     "end": 46.972,
+     "score": 0.423
+    },
+    {
+     "w": "near,",
+     "start": 47.152,
+     "end": 47.432,
+     "score": 0.094
+    }
+   ]
+  },
+  {
+   "id": "T.4",
+   "text": "Before Him we will fall.",
+   "start": 49.474,
+   "end": 54.917,
+   "words": [
+    {
+     "w": "Before",
+     "start": 49.474,
+     "end": 50.635,
+     "score": 0.274
+    },
+    {
+     "w": "Him",
+     "start": 50.815,
+     "end": 51.555,
+     "score": 0.385
+    },
+    {
+     "w": "we",
+     "start": 51.715,
+     "end": 52.376,
+     "score": 0.116
+    },
+    {
+     "w": "will",
+     "start": 52.996,
+     "end": 53.697,
+     "score": 0.488
+    },
+    {
+     "w": "fall.",
+     "start": 53.997,
+     "end": 54.917,
+     "score": 0.79
+    }
+   ]
+  }
+ ],
+ "cut": {
+  "from": 155.783,
+  "to": 211.85
+ }
+}

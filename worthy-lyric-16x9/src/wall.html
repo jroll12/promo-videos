@@ -1,0 +1,66 @@
+<template>
+  <style>
+    /*{{FONTS}}*/
+    /*{{CSS}}*/
+    /* Verse 3, half-time and gray only: the wall our sin built, brick by hairline brick, until "He rose" */
+    #wl-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
+    #wl-top { position: absolute; left: 360px; top: -520px; width: 1200px; height: 900px; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(229, 231, 235, 0.3) 0%, rgba(229, 231, 235, 0.1) 40%, rgba(229, 231, 235, 0) 72%); }
+    #wl-light { position: absolute; left: 160px; top: -60px; width: 1600px; height: 1200px; transform-origin: 50% 50%; background: linear-gradient(90deg, rgba(113, 55, 255, 0) 0%, rgba(113, 55, 255, 0.35) 30%, rgba(177, 119, 255, 0.75) 44%, rgba(244, 238, 255, 0.95) 50%, rgba(177, 119, 255, 0.75) 56%, rgba(113, 55, 255, 0.35) 70%, rgba(113, 55, 255, 0) 100%); }
+    .wl-half { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .wl-b { position: absolute; width: 150px; height: 60px; border-radius: 6px; background: #18202E; box-shadow: inset 0 0 0 2px #374151; }
+    #wl-crack { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    #wl-crack path { fill: none; stroke: #B177FF; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+    #wl-dark { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #05070C; opacity: 0; }
+    #wl-scrim { left: 160px; top: 650px; width: 1600px; height: 430px; }
+  </style>
+  <div data-hf-id="hf-7lsv" id="root" data-composition-id="wall" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-6t5e" id="wl-stage" class="wl-stage">
+      <div data-hf-id="hf-33fa" id="wl-cam">
+        <div data-hf-id="hf-9d72" id="wl-top"></div>
+        <div data-hf-id="hf-76zr" id="wl-light"></div>
+        <div data-hf-id="hf-eju4" id="wl-left" class="wl-half"><!--{{LEFT}}--></div>
+        <div data-hf-id="hf-qvur" id="wl-right" class="wl-half"><!--{{RIGHT}}--></div>
+        <svg data-hf-id="hf-cuxh" id="wl-crack" viewBox="0 0 1920 1080" data-layout-ignore><path data-hf-id="hf-t77y" id="wl-path" pathLength="1" d="__CRACK__" /></svg>
+      </div>
+      <div data-hf-id="hf-55eh" id="wl-dark"></div>
+      <div data-hf-id="hf-ztke" id="wl-scrim" class="wl-scrim"></div>
+      <!--{{LINES}}-->
+    </div>
+    <div data-hf-id="hf-m3rp" class="wl-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = /*{{T}}*/ {};
+      /*{{LIB}}*/
+      const tl = gsap.timeline({ paused: true });
+
+      // the wall builds from the ground up while the verse names it, one row band per line
+      T.bricks.forEach((t, i) => tl.fromTo("#wl-b" + i, { opacity: 0, y: -26 }, { opacity: 1, y: 0, duration: 0.34, ease: "power2.out" }, t));
+      // a slow camera (half-time), pushing in through "lived the life we couldn't"
+      tl.fromTo("#wl-cam", { scale: 1 }, { scale: 1.06, duration: T.push1 - 0.5, ease: "sine.inOut" }, 0.5);
+      tl.to("#wl-cam", { scale: 1.16, duration: T.rose - T.push1, ease: "sine.inOut" }, T.push1);
+      // "He bore the wrath we earned", "died", "buried": the frame darkens
+      tl.fromTo("#wl-dark", { opacity: 0 }, { opacity: 0.32, duration: 1.2, ease: "power1.inOut" }, T.wrath);
+      tl.to("#wl-dark", { opacity: 0.5, duration: 0.5, ease: "power1.out" }, T.died);
+      tl.to("#wl-dark", { opacity: 0.62, duration: 0.5, ease: "power1.out" }, T.buried);
+      // "and He rose": a violet crack runs down the wall's joints, the halves part, and light comes through
+      tl.fromTo("#wl-path", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.36, ease: "power2.in" }, T.rose - 0.06);
+      tl.fromTo("#wl-light", { scaleX: 0, opacity: 0 }, { scaleX: 0.06, opacity: 1, duration: 0.4, ease: "power2.out" }, T.rose + 0.25);
+      tl.to("#wl-dark", { opacity: 0, duration: 2.2, ease: "power2.out" }, T.rose + 0.25);
+      tl.to("#wl-left", { x: -46, duration: 0.5, ease: "power3.out" }, T.rose + 0.3);
+      tl.to("#wl-right", { x: 46, duration: 0.5, ease: "power3.out" }, T.rose + 0.3);
+      tl.to("#wl-crack", { opacity: 0, duration: 0.8, ease: "power1.in" }, T.rose + 0.8);
+      tl.to("#wl-cam", { scale: 1, duration: T.dur - T.rose - 0.9, ease: "sine.inOut" }, T.rose + 0.6);
+      // "and now the way has turned": the way opens wide through the held note
+      tl.to("#wl-left", { x: -1100, duration: T.open1 - T.open0, ease: "power2.inOut" }, T.open0);
+      tl.to("#wl-right", { x: 1100, duration: T.open1 - T.open0, ease: "power2.inOut" }, T.open0);
+      tl.to("#wl-light", { scaleX: 1, duration: T.open1 - T.open0, ease: "power2.inOut" }, T.open0);
+      tl.to("#wl-top", { opacity: 0, duration: 1.2 }, T.rose + 0.4);
+
+      verse(tl, T.lines);
+      shimmer(tl, T.dur);
+      seam(tl, T.dur, { entry: true, exit: true });
+      window.__timelines["wall"] = tl;
+    })();
+  </script>
+</template>

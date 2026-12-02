@@ -1,0 +1,86 @@
+<template>
+  <style>
+    /*{{FONTS}}*/
+    /*{{CSS}}*/
+    /* chorus (stamped three times: c1, c2, fc). The site's stair: eyebrow (the line just sung), headline (the declaration), subhead (the scripture it echoes) */
+    #__P__-glow { left: 260px; top: 90px; width: 1400px; height: 900px; }
+    #__P__-scrim { left: 110px; top: 150px; width: 1700px; height: 780px; }
+    #__P__-pulse { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
+    .__P__-ghost { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font-family: "Outfit PV"; font-weight: 600; line-height: 1.04; color: #B177FF; opacity: 0; transform: scale(1.035); filter: blur(7px); }
+    /* c2: "every tongue": Philippians 2:11 in the languages of verified public-domain Bibles */
+    .__P__-lang { position: absolute; display: flex; align-items: center; gap: 18px; white-space: nowrap; font: 400 40px/48px "Inter PV"; color: #E5E7EB; }
+    .__P__-code { display: inline-block; height: 44px; padding: 0 14px; border-radius: 22px; box-shadow: inset 0 0 0 2px #374151; background: #1F2937; font: 600 28px/44px "Inter PV"; letter-spacing: 0.06em; color: #B177FF; }
+    /* fc: the field returns; every voice rises */
+    #__P__-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
+    #__P__-field { left: -2400px; top: -1350px; width: 6720px; height: 3780px; }
+    #__P__-voices { left: 0; top: 0; width: 1920px; height: 1080px; }
+    .__P__-echo { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font-family: "Outfit PV"; font-weight: 600; line-height: 1.04; color: #FFFFFF; opacity: 0; transform-origin: 50% 50%; }
+  </style>
+  <div data-hf-id="hf-ubva" id="root" data-composition-id="__ID__" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-7l0c" id="__P__-stage" class="__P__-stage">
+      <!--{{FIELD}}-->
+      <div data-hf-id="hf-m7uy" id="__P__-glow" class="__P__-glow"></div>
+      <div data-hf-id="hf-ke68" id="__P__-scrim" class="__P__-scrim"></div>
+      <!--{{BACK}}-->
+      <div data-hf-id="hf-iot7" id="__P__-pulse">
+        <!--{{LINES}}-->
+      </div>
+      <!--{{EXTRA}}-->
+    </div>
+    <div data-hf-id="hf-oagc" class="__P__-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = /*{{T}}*/ {};
+      /*{{LIB}}*/
+      const tl = gsap.timeline({ paused: true });
+      const glow = document.querySelector("#" + P + "-glow");
+      const pulse = document.querySelector("#" + P + "-pulse");
+
+      heads(tl, T.lines);
+
+      // c2, "Let every tongue and every tribe": one language per sung word, then they gather into the declaration
+      if (T.langs) {
+        T.langs.forEach((L, i) => tl.fromTo("#" + P + "-lg" + i, { autoAlpha: 0, y: 24, filter: "blur(6px)" }, { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "power3.out" }, L.t));
+        T.langs.forEach((L, i) => tl.to("#" + P + "-lg" + i, { autoAlpha: 0, x: L.dx, y: L.dy, scale: 0.6, duration: 0.6, ease: "power2.in" }, T.langOut + i * 0.04));
+      }
+      // fc, "World without end!": the line echoes outward on each sung repeat
+      if (T.echo) T.echo.forEach((t, i) => {
+        const e = "#" + P + "-ec" + i; // hidden until its repeat is sung (fromTo from 0, so seeking back never leaves it showing)
+        tl.fromTo(e, { opacity: 0, scale: 1, filter: "blur(0px)" }, { opacity: 0.3, duration: 0.06, ease: "none" }, t);
+        tl.to(e, { opacity: 0, scale: 1.9, filter: "blur(14px)", duration: 2.2, ease: "power3.out" }, t + 0.06);
+      });
+      // fc: the camera pulls back through the field, in log space, from "Praise Him" to the end
+      const cam = document.querySelector("#" + P + "-cam");
+      const field = T.stars ? starField("#" + P + "-field ." + P + "-s", T.stars) : null;
+      const voices = T.voices ? Array.from(document.querySelectorAll("#" + P + "-voices circle")) : [];
+      if (T.clear != null) tl.to("#" + P + "-pulse", { autoAlpha: 0, y: -40, duration: 1.2, ease: "power2.in" }, T.clear);
+
+      shimmer(tl, T.dur);
+      drive(tl, T.dur, (t) => {
+        const k = kick(t, T.db, 0.24);
+        pulse.style.transform = "scale(" + (1 + 0.012 * k).toFixed(4) + ")";
+        glow.style.opacity = (0.62 + 0.3 * k + 0.08 * Math.sin(t * 0.7)).toFixed(3);
+        if (field) {
+          const u = smooth(T.pull0, T.pull1, t);
+          cam.style.transform = "scale(" + Math.exp(Math.log(T.camFrom) + (Math.log(T.camTo) - Math.log(T.camFrom)) * u).toFixed(4) + ")";
+          field(t, { level: smooth(0, 1.2, t) * (0.85 + 0.25 * k) });
+        }
+        if (voices.length) {
+          const lv = smooth(T.voice0, T.voice0 + 1.5, t);
+          for (let i = 0; i < voices.length; i++) {
+            const v = T.voices[i]; // [x, speed, phase, r, delay]
+            const age = t - T.voice0 - v[4];
+            if (age < 0) { voices[i].setAttribute("opacity", "0"); continue; }
+            const y = 1140 - ((age * v[1] + v[2]) % 1300);
+            voices[i].setAttribute("cy", y.toFixed(1));
+            voices[i].setAttribute("cx", (v[0] + 18 * Math.sin(age * 0.9 + v[2])).toFixed(1));
+            voices[i].setAttribute("opacity", (lv * clamp((1140 - y) / 200, 0, 1) * clamp(y / 260, 0, 1) * 0.85).toFixed(3));
+          }
+        }
+      });
+      seam(tl, T.dur, { entry: true, exit: true });
+      window.__timelines["__ID__"] = tl;
+    })();
+  </script>
+</template>

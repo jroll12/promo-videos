@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #111827; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #111827; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="214.85" data-width="1920" data-height="1080">
+    <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="0" data-duration="7.384" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="creation" data-composition-id="creation" data-composition-src="compositions/creation.html" data-start="7.384" data-duration="23.452" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="c1" data-composition-id="c1" data-composition-src="compositions/c1.html" data-start="30.836" data-duration="26.657" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="incarnation" data-composition-id="incarnation" data-composition-src="compositions/incarnation.html" data-start="57.493" data-duration="19.899" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="c2" data-composition-id="c2" data-composition-src="compositions/c2.html" data-start="77.392" data-duration="25.298" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="wall" data-composition-id="wall" data-composition-src="compositions/wall.html" data-start="102.69" data-duration="31.545" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="thomas" data-composition-id="thomas" data-composition-src="compositions/thomas.html" data-start="134.235" data-duration="21.548" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="fc" data-composition-id="fc" data-composition-src="compositions/fc.html" data-start="155.783" data-duration="36.443" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="end" data-composition-id="end" data-composition-src="compositions/end.html" data-start="192.226" data-duration="22.624" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+
+    <audio id="music" class="clip" src="assets/music/song.wav" data-start="0" data-duration="211.85" data-track-index="4" data-volume="1" data-audio-group="music"></audio>
+
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

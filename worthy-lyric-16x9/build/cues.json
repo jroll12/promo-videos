@@ -1,0 +1,71 @@
+{
+  "total": 214.85,
+  "scenes": {
+    "intro": {
+      "id": "intro",
+      "P": "it",
+      "start": 0,
+      "end": 7.384,
+      "dur": 7.384
+    },
+    "creation": {
+      "id": "creation",
+      "P": "cr",
+      "start": 7.384,
+      "end": 30.836,
+      "dur": 23.452
+    },
+    "c1": {
+      "id": "c1",
+      "P": "c1",
+      "start": 30.836,
+      "end": 57.493,
+      "dur": 26.657
+    },
+    "incarnation": {
+      "id": "incarnation",
+      "P": "ic",
+      "start": 57.493,
+      "end": 77.392,
+      "dur": 19.899
+    },
+    "c2": {
+      "id": "c2",
+      "P": "c2",
+      "start": 77.392,
+      "end": 102.69,
+      "dur": 25.298
+    },
+    "wall": {
+      "id": "wall",
+      "P": "wl",
+      "start": 102.69,
+      "end": 134.235,
+      "dur": 31.545
+    },
+    "thomas": {
+      "id": "thomas",
+      "P": "th",
+      "start": 134.235,
+      "end": 155.783,
+      "dur": 21.548
+    },
+    "fc": {
+      "id": "fc",
+      "P": "fc",
+      "start": 155.783,
+      "end": 192.226,
+      "dur": 36.443
+    },
+    "end": {
+      "id": "end",
+      "P": "en",
+      "start": 192.226,
+      "end": 214.85,
+      "dur": 22.624
+    }
+  },
+  "hit": 209.81,
+  "captions": [],
+  "sfx": []
+}

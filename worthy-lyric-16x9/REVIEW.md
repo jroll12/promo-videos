@@ -1,0 +1,107 @@
+# REVIEW: Worthy Is the Son of God (16:9 film + 9:16 short)
+
+**Status: draft for approval.** Two things block publishing:
+1. Theology is Tier 1 and needs Jake Carlson's sign-off.
+2. The music licence is unknown.
+
+## Needs a human before it goes out
+1. **Jake Carlson, Tier 1 theology sign-off.** Use the claim check below.
+2. **Music rights.**
+   - Name the AI music tool and plan, and confirm its terms allow public and commercial use.
+   - On YouTube, tick "altered or synthetic content". A realistic AI singing voice very likely requires it.
+3. **Jarret, by ear: five places where speech recognition heard something other than the written lyric.** Most are recognition errors on sung vowels, but check these:
+
+   | Time (16:9) | On screen | Heard as | What to listen for |
+   | --- | --- | --- | --- |
+   | 26.2 s, V1.8 | "Holds every world **and** heart." | "in heart" | |
+   | 92.5 s, C2.8 | "Declare it: Christ is God **today!**" | "Christ is God, Christ is God today" | The singer may repeat "Christ is God" and drop one "today" in Chorus 2 only. If so, change C2.8 in `tools/make_lyrics.py` |
+   | 103.8 s, V3.1 | "We **could not** climb" | "couldn't" | |
+   | 113–114 s, V3.3 | "must judge all **wrong**" | "wrong" was not heard | |
+   | 151.8 s, B.8 | "never **dim**." | "diminish" | Probably a melisma on "dim" |
+
+4. **Description line for the upload:** "Greek: SBLGNT." Confirm the SBLGNT terms.
+5. **Optional:** a native speaker glances at the Latin, Spanish and French pills. They are verbatim from published Bibles (see RESEARCH.md).
+
+## Theological claim check (for Jake)
+The lyrics are supplied (Apologist AI, via Jarret). The film adds only scripture references, the Pliny note and Philippians 2:11 in five languages.
+
+| Claim in the lyric | Assessment | Note for the approver |
+| --- | --- | --- |
+| Jesus is God ("Himself both God", "Christ is God today", "My Lord, my God") | Orthodox (Nicene) | Supported by John 1:1, John 20:28, Colossians 2:9 and Hebrews 1:3. **Philippians 2:11 says "Lord", not "God"**. The film pairs it with "Declare it: Christ is God today!" because *kyrios* there carries the divine name (Phil 2:10–11 echoes Isaiah 45:23). Keep it, or show Philippians 2:6 instead |
+| Fully God and fully man; "The Infinite became a child" | Orthodox (Chalcedonian) | "He left His glory" is kenosis language. It is read safely next to "Fully God and fully man", which the chorus repeats |
+| Universal sin; holy God must judge | Mainstream | Romans 3:23, Isaiah 59:2 |
+| **"He bore the wrath we earned"**: penal substitution | Mainstream evangelical; not the framing every tradition uses | This is the only line a house rule ("no denominationally divisive content") might touch. It is the supplied lyric, not added by us. The reference shown is 2 Corinthians 5:21 (substitution). Romans 3:25 or Isaiah 53:5 are nearer the word "wrath" if Jake prefers |
+| Death, burial, bodily resurrection | Orthodox | 1 Corinthians 15:3–4 |
+| "Thomas knelt and cried aloud" | Poetic addition | John 20 does not say Thomas knelt. "Did not turn him back" fits John 20:27–29 |
+| "Repent and look to Him"; "Come, all who weary" | Mainstream | Acts 3:19, Matthew 11:28 |
+| Pliny: Christians sang "a hymn to Christ, as to a god" | Historical witness, quoted accurately | The lower-case "god" is Pliny's pagan framing, cited as an outside record and not as doctrine |
+
+**Visual devices that carry meaning:**
+- The wall of sin (Isaiah 59:2).
+- The crack and light on "He rose".
+- The way opening on "the way has turned".
+- Violet reserved for words that name Jesus.
+
+None of these adds a claim.
+
+## Creative calls (and the storylines not built)
+- **Built: "Asked humbly, answered boldly."** The site's eyebrow, headline and subhead stair is the lyric grammar. The screenshots return transformed:
+  - the frozen answer line becomes the cold open;
+  - the sparkle becomes the star field;
+  - the example chips become Thomas's questions;
+  - the composer ring holds "My Lord, my God".
+- **Not built:**
+  - The answer streaming in the chat UI: it copies the screenshots and leads with the product.
+  - Light and dark only: strong, but it ignores the design system. See STORYLINES.md.
+- **Scripture references** sit under the lines they echo, with no translation label (Jarret's call). Revelation 7:9 is verified but not shown, because there was no time to read it.
+- **Swahili and Arabic were dropped** from the "every tongue" fan. There was no verifiable public-domain text, and I would not synthesize scripture.
+- **The short is 58 s, not the planned 40 s.** It starts at the final chorus so the title line is sung 0.44 s in and frame 0 is the title. A 40 to 45 s cut would start mid-phrase on "Our Rescuer, our Friend". 58 s fits YouTube Shorts, Reels and TikTok.
+
+## Measured vs only looked at
+**Measured:**
+- Trim points.
+- Loudness: -14.0 LUFS integrated, -1.2 dBTP.
+- Tempo and beat grid: 109.96 BPM.
+- The final hit: 209.81 s.
+- Lyric sync, checked blind with an independent recogniser and vocal onsets:
+  - 61 of 63 line starts within 150 ms.
+  - Median word offset 29 ms.
+  - 93% of words heard.
+  - The two borderline lines are C1.6 (-170 ms to the onset) and C2.4 (±160 ms).
+
+**Heard:** Jarret confirmed the head and tail trim by ear. **I cannot listen.** Sound was measured, not heard by me.
+
+**Looked at:** contact sheets at every scene's key beats, and the draft frames (see below). HyperFrames `check` passes (the remaining warnings are listed below).
+
+**Pending Jarret's ear:** the sync-proof render.
+
+## Weakest shot, and what I would change with more time
+<!-- filled after the draft review -->
+
+## Warnings kept on purpose, and why
+
+**16:9:**
+- `composition_file_too_large` on `compositions/fc.html`: generated star rows. The source template is small.
+- `line_unread` on "The" at 13.45, 22.42 and 71.24 s: a declaration word's gray underlay swaps for its violet copy in place, so the checker sees a one-word line for 0.36 s.
+- `first_frame_empty`: a false positive. Frame 0 is the gradient title.
+- Info-level `text_occluded`, `content_overlap` and `canvas_covered`: the film-texture overlay and the "World without end!" echoes, which overlap by design.
+
+**9:16:** the texture overlay and scene roots are marked `data-layout-allow-occlusion`, so the check is clean apart from info-level echo overlaps.
+
+## Rebuilding
+**16:9:**
+1. `python -I tools/audio_prep.py --src <m4a> --start 3.15 --end 215.0`
+2. Separate stems with `audio-separator` (UVR-MDX-NET-Voc_FT, written to `build/stems`).
+3. `tools/beats.py`
+4. `tools/align_lyrics.py`
+5. `tools/verify_timing.py` (the blind gate).
+6. `tools/make_lyrics.py`
+7. `node tools/measure.cjs` (with `NODE_PATH=$(npm root -g)`).
+8. `node tools/build.mjs`
+9. `render.sh . final --preset landscape-4k`
+
+**9:16:**
+1. Copy `song.wav`, `timing.json` and `beats.json` from the 16:9 project. Name them `build/timing-full.json` and `build/beats-full.json`.
+2. `python3 tools/cut_short.py`
+3. `node tools/build.mjs`
+4. `render.sh . final`

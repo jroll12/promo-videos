@@ -1,0 +1,189 @@
+<template>
+  <style>
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/inter-greek-400-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/inter-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/inter-greek-500-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/inter-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/inter-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/inter-greek-600-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/inter-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-greek-400-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-greek-600-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/outfit-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/outfit-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/outfit-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/outfit-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Noto Sans Arabic PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-arabic-arabic-400-normal.woff2") format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1; }
+    @font-face { font-family: "Noto Sans Arabic PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-arabic-arabic-600-normal.woff2") format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1; }
+    /* shared by every scene (stamped by tools/build.mjs; it is the scene prefix, so ids and classes stay unique across the film) */
+    #root { position: absolute; inset: 0; overflow: hidden; background: #111827; }
+    #root * { box-sizing: border-box; }
+    .it-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .it-tex { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: url("assets/texture.png") 0 0 / 1920px 1080px no-repeat; pointer-events: none; }
+    /* the violet: lifted brand gradient (#4700F6 fails contrast at reading sizes), drawn into the glyphs */
+    .it-grad { background-image: linear-gradient(90deg, #7137FF 0%, #B177FF 25%, #8B5CFF 50%, #B177FF 75%, #7137FF 100%); background-size: 200% 100%; background-position: 0% 50%; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+    /* verse lines: Inter, the line being sung lights word by word (gray to white; declarations gray to violet) */
+    .it-ly { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font: 400 60px/72px "Inter PV"; color: #9CA3AF; transform-origin: 50% 50%; }
+    .it-ly .it-w { display: inline-block; }
+    .it-gw { position: relative; font-weight: 600; }
+    .it-gw .it-grad { opacity: 0; }
+    .it-gu { position: absolute; left: 0; top: 0; color: #9CA3AF; }
+    .it-ref { position: absolute; left: 0; width: 1920px; text-align: center; font: 400 30px/36px "Inter PV"; letter-spacing: 0.02em; color: #9CA3AF; }
+    /* headlines: Outfit, declarations of who Jesus is */
+    .it-hd { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font-family: "Outfit PV"; font-weight: 600; line-height: 1.04; color: #FFFFFF; transform-origin: 50% 50%; }
+    .it-hd .it-w { display: inline-block; }
+    .it-glow { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(113, 55, 255, 0.36) 0%, rgba(113, 55, 255, 0.13) 46%, rgba(113, 55, 255, 0) 100%); }
+    .it-scrim { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(17, 24, 39, 0.9) 0%, rgba(17, 24, 39, 0.7) 48%, rgba(17, 24, 39, 0) 100%); }
+    .it-field { position: absolute; overflow: visible; }
+    /* intro: frame 0 is the title (the thumbnail); then the oldest record of Christians singing to Christ */
+    #it-glow { left: 210px; top: 120px; width: 1500px; height: 860px; }
+    #it-tw { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 500px; }
+    #it-eyebrow { position: absolute; left: 0; top: 330px; width: 1920px; text-align: center; font: 500 36px/44px "Inter PV"; letter-spacing: 0.01em; color: #E5E7EB; }
+    #it-title { position: absolute; left: 0; top: 400px; width: 1920px; text-align: center; white-space: nowrap; font: 600 128px/133px "Outfit PV"; }
+    #it-title span { display: inline-block; padding: 0 0.04em; }
+    #it-quote { position: absolute; left: 0; top: 612px; width: 1920px; text-align: center; white-space: nowrap; font: 400 46px/56px "Inter PV"; color: #E5E7EB; }
+    #it-quote .it-q { display: inline-block; }
+    #it-src { position: absolute; left: 0; top: 690px; width: 1920px; text-align: center; font: 400 30px/36px "Inter PV"; letter-spacing: 0.02em; color: #9CA3AF; }
+  </style>
+  <div data-hf-id="hf-ypfn" id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-9peq" id="it-stage" class="it-stage">
+      <div data-hf-id="hf-soqc" id="it-glow" class="it-glow"></div>
+      <div data-hf-id="hf-nves" id="it-tw">
+        <div data-hf-id="hf-farf" id="it-eyebrow">Before dawn, they met to sing</div>
+        <div data-hf-id="hf-q46z" id="it-title"><span data-hf-id="hf-3qkq" class="it-grad">Worthy Is the Son of God</span></div>
+        <div data-hf-id="hf-z3z1" id="it-quote"><span class="it-q" id="it-q0">“a</span> <span class="it-q" id="it-q1">hymn</span> <span class="it-q" id="it-q2">to</span> <span class="it-q" id="it-q3">Christ,</span> <span class="it-q" id="it-q4">as</span> <span class="it-q" id="it-q5">to</span> <span class="it-q" id="it-q6">a</span> <span class="it-q" id="it-q7">god.”</span></div>
+        <div data-hf-id="hf-iny6" id="it-src">Pliny the Younger, Letters 10.96</div>
+      </div>
+    </div>
+    <div data-hf-id="hf-jam3" class="it-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = {"dur":7.384,"eyebrow":0.65,"quote":[2.891,3.001,3.111,3.221,3.331,3.441,3.551,3.661],"src":4.071,"db":[0.65,2.891,5.143,7.384]};
+      // ── shared lyric engine (stamped into every scene by tools/build.mjs) ──
+      const P = "it";
+      const UNSUNG = "#9CA3AF", SUNG = "#FFFFFF";
+      const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+      const smooth = (a, b, x) => { const u = clamp((x - a) / (b - a), 0, 1); return u * u * (3 - 2 * u); };
+      // the pulse after the last listed time (kick pulses): a 25 ms attack (spread over two frames, so a downbeat never
+      // lands as a one-frame flash), peak 1, then falling with time constant tau
+      function kick(t, list, tau) {
+        let b = -1e9;
+        for (const x of list) { if (x <= t) b = x; else break; }
+        const u = t - b, a = 0.025, up = a * Math.log(1 + tau / a);
+        return ((1 - Math.exp(-u / a)) * Math.exp(-u / tau)) / ((1 - Math.exp(-up / a)) * Math.exp(-up / tau));
+      }
+      // cut-the-curve UP seams: the entry continues the previous scene's upward exit
+      function seam(tl, dur, o) {
+        const st = "#" + P + "-stage";
+        if (o.entry) tl.fromTo(st, { y: 230, opacity: 0.35, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.34, ease: "power4.out" }, 0);
+        if (o.exit) {
+          tl.to(st, { y: -230, duration: 0.32, ease: "power4.in" }, dur - 0.32);
+          tl.to(st, { opacity: 0, filter: "blur(8px)", duration: 0.28, ease: "power2.in" }, dur - 0.28);
+        }
+      }
+      // one driver tween: every per-frame effect is a pure function of the scene's local time
+      function drive(tl, dur, fn) {
+        const d = { t: 0 };
+        fn(0);
+        tl.fromTo(d, { t: 0 }, { t: dur, duration: dur, ease: "none", onUpdate: () => fn(d.t) }, 0);
+      }
+      // the gradient drifts slowly through every declaration in the scene
+      function shimmer(tl, dur) {
+        tl.fromTo("#" + P + "-stage ." + P + "-grad", { backgroundPosition: "0% 50%" }, { backgroundPosition: "100% 50%", duration: dur, ease: "none" }, 0);
+      }
+      // verse stair: a line enters, lights word by word as it is sung, steps up and dims when the next arrives, then leaves.
+      // Ordered so no two lines cross: the top line leaves first (0.18 s early), the middle one steps up fast (power3.out),
+      // and the new one rises in 0.06 s behind it.
+      function verse(tl, lines) {
+        lines.forEach((L) => {
+          const el = "#" + L.id;
+          tl.fromTo(el, { autoAlpha: 0, y: 32 }, { autoAlpha: 1, y: 0, duration: 0.36, ease: "power3.out" }, L.in + 0.06);
+          L.w.forEach((t, k) => {
+            const w = el + " ." + P + "-w" + k;
+            if (L.g[k]) {
+              tl.fromTo(w + " ." + P + "-grad", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, t - 0.03);
+              tl.fromTo(w + " ." + P + "-gu", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power1.out" }, t - 0.03);
+            } else tl.fromTo(w, { color: UNSUNG }, { color: SUNG, duration: 0.12, ease: "power1.out" }, t - 0.03);
+          });
+          if (L.ref != null) tl.fromTo(el + "-ref", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "power2.out" }, L.ref);
+          if (L.demote != null) {
+            tl.to(el, { y: -L.up, scale: L.ds, opacity: 0.4, duration: 0.4, ease: "power3.out" }, L.demote);
+            if (L.ref != null) tl.to(el + "-ref", { autoAlpha: 0, duration: 0.16 }, L.demote - 0.08);
+          }
+          if (L.out != null) {
+            tl.to(el, { autoAlpha: 0, y: (L.demote != null ? -L.up : 0) - 36, duration: 0.28, ease: "power2.in" }, L.out - 0.18);
+            if (L.ref != null && L.demote == null) tl.to(el + "-ref", { autoAlpha: 0, duration: 0.25 }, L.out - 0.18);
+          }
+        });
+      }
+      // headline stair: each word arrives on its sung time; the line then steps up to the eyebrow as the next is sung
+      function heads(tl, lines) {
+        lines.forEach((L) => {
+          const el = "#" + L.id;
+          L.w.forEach((t, k) => {
+            const d = L.wd ? L.wd[k] : 0.34;
+            tl.fromTo(el + " ." + P + "-w" + k, { opacity: 0, y: L.rise, filter: "blur(12px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out" }, t - 0.06);
+          });
+          if (L.ref != null) {
+            tl.fromTo(el + "-ref", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.45, ease: "power2.out" }, L.ref);
+            if (L.refOut != null) tl.to(el + "-ref", { autoAlpha: 0, duration: 0.3 }, L.refOut); // chorus refs sit in their own slot and stay long enough to read
+          }
+          if (L.ghost != null) tl.fromTo(el + "-e", { opacity: 0 }, { opacity: 0.14, duration: L.gd, ease: "power1.out" }, L.ghost);
+          if (L.demote != null) {
+            // fast-out step up: the headline has cleared most of the centre before the next line's first word lands
+            tl.to(el, { y: L.dy, scale: L.ds, opacity: 0.62, duration: 0.45, ease: "power3.out" }, L.demote);
+            if (L.ghost != null) tl.to(el + "-e", { opacity: 0, duration: 0.18 }, L.demote - 0.12);
+          }
+          if (L.out != null) {
+            tl.to(el, { autoAlpha: 0, y: (L.demote != null ? L.dy : 0) - 50, duration: 0.25, ease: "power2.in" }, L.out);
+            if (L.demote == null) {
+              if (L.ghost != null) tl.to(el + "-e", { opacity: 0, duration: 0.3 }, L.out);
+            }
+          }
+        });
+      }
+      // a seeded star field: twinkle, bloom from an origin, gather toward a point; data rows [x, y, scale, base, period, phase]
+      function starField(sel, rows) {
+        const els = Array.from(document.querySelectorAll(sel));
+        return (t, o) => {
+          for (let i = 0; i < els.length; i++) {
+            const r = rows[i];
+            let a = r[3] * (0.62 + 0.38 * Math.sin((6.2832 * t) / r[4] + r[5]));
+            if (o.bloom) { const d = Math.hypot(r[0] - o.bloom.x, r[1] - o.bloom.y); a *= clamp((o.bloom.r - d) / 160, 0, 1); }
+            if (o.level != null) a *= o.level;
+            let x = r[0], y = r[1];
+            if (o.gather) { x += (o.gather.x - x) * o.gather.k; y += (o.gather.y - y) * o.gather.k; }
+            els[i].setAttribute("opacity", a.toFixed(3));
+            if (o.gather) els[i].setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") scale(" + r[2] + ")");
+          }
+        };
+      }
+      const tl = gsap.timeline({ paused: true });
+      const glow = document.querySelector("#it-glow");
+
+      // the title holds from frame 0 and drifts in on a slow push
+      tl.fromTo("#it-tw", { scale: 1 }, { scale: 1.035, duration: T.dur, ease: "none" }, 0);
+      // first downbeat: the eyebrow
+      tl.fromTo("#it-eyebrow", { autoAlpha: 0, y: 12, filter: "blur(6px)" }, { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: 0.6, ease: "power3.out" }, T.eyebrow);
+      // second downbeat: what Pliny reported they sang, word by word, then its source
+      T.quote.forEach((t, k) => tl.fromTo("#it-q" + k, { opacity: 0, y: 14, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, t));
+      tl.fromTo("#it-src", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "power2.out" }, T.src);
+
+      shimmer(tl, T.dur);
+      drive(tl, T.dur, (t) => {
+        const k = kick(t, T.db, 0.5);
+        glow.style.opacity = (0.55 + 0.25 * Math.sin(t * 0.9) + 0.2 * k).toFixed(3);
+        glow.style.transform = "scale(" + (1 + 0.03 * Math.sin(t * 0.6)).toFixed(4) + ")";
+      });
+      seam(tl, T.dur, { exit: true });
+      window.__timelines["intro"] = tl;
+    })();
+  </script>
+</template>

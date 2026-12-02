@@ -1,0 +1,1795 @@
+{
+ "title": "Worthy Is the Son of God",
+ "sections": [
+  {
+   "id": "V1",
+   "tag": "Verse 1",
+   "kind": "verse",
+   "lines": [
+    {
+     "id": "V1.1",
+     "text": "Before the stars were hung in space,",
+     "words": [
+      "Before",
+      "the",
+      "stars",
+      "were",
+      "hung",
+      "in",
+      "space,"
+     ],
+     "align": [
+      "before",
+      "the",
+      "stars",
+      "were",
+      "hung",
+      "in",
+      "space"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V1.2",
+     "text": "Before the dawn of time,",
+     "words": [
+      "Before",
+      "the",
+      "dawn",
+      "of",
+      "time,"
+     ],
+     "align": [
+      "before",
+      "the",
+      "dawn",
+      "of",
+      "time"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V1.3",
+     "text": "The Word was there with God above,",
+     "words": [
+      "The",
+      "Word",
+      "was",
+      "there",
+      "with",
+      "God",
+      "above,"
+     ],
+     "align": [
+      "the",
+      "word",
+      "was",
+      "there",
+      "with",
+      "god",
+      "above"
+     ],
+     "hl": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "John 1:1–5"
+    },
+    {
+     "id": "V1.4",
+     "text": "Himself both God and Light.",
+     "words": [
+      "Himself",
+      "both",
+      "God",
+      "and",
+      "Light."
+     ],
+     "align": [
+      "himself",
+      "both",
+      "god",
+      "and",
+      "light"
+     ],
+     "hl": [
+      false,
+      false,
+      true,
+      false,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "V1.5",
+     "text": "All things were made by His command,",
+     "words": [
+      "All",
+      "things",
+      "were",
+      "made",
+      "by",
+      "His",
+      "command,"
+     ],
+     "align": [
+      "all",
+      "things",
+      "were",
+      "made",
+      "by",
+      "his",
+      "command"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V1.6",
+     "text": "Not one thing stands apart,",
+     "words": [
+      "Not",
+      "one",
+      "thing",
+      "stands",
+      "apart,"
+     ],
+     "align": [
+      "not",
+      "one",
+      "thing",
+      "stands",
+      "apart"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V1.7",
+     "text": "The Maker of the earth and sky",
+     "words": [
+      "The",
+      "Maker",
+      "of",
+      "the",
+      "earth",
+      "and",
+      "sky"
+     ],
+     "align": [
+      "the",
+      "maker",
+      "of",
+      "the",
+      "earth",
+      "and",
+      "sky"
+     ],
+     "hl": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Colossians 1:16–17"
+    },
+    {
+     "id": "V1.8",
+     "text": "Holds every world and heart.",
+     "words": [
+      "Holds",
+      "every",
+      "world",
+      "and",
+      "heart."
+     ],
+     "align": [
+      "holds",
+      "every",
+      "world",
+      "and",
+      "heart"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "tag": "Chorus",
+   "kind": "chorus",
+   "lines": [
+    {
+     "id": "C1.1",
+     "text": "Worthy is the Son of God,",
+     "words": [
+      "Worthy",
+      "is",
+      "the",
+      "Son",
+      "of",
+      "God,"
+     ],
+     "align": [
+      "worthy",
+      "is",
+      "the",
+      "son",
+      "of",
+      "god"
+     ],
+     "hl": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      true
+     ],
+     "ref": "Revelation 5:12"
+    },
+    {
+     "id": "C1.2",
+     "text": "Jesus, Lord of all!",
+     "words": [
+      "Jesus,",
+      "Lord",
+      "of",
+      "all!"
+     ],
+     "align": [
+      "jesus",
+      "lord",
+      "of",
+      "all"
+     ],
+     "hl": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "C1.3",
+     "text": "Born in flesh, yet King of kings,",
+     "words": [
+      "Born",
+      "in",
+      "flesh,",
+      "yet",
+      "King",
+      "of",
+      "kings,"
+     ],
+     "align": [
+      "born",
+      "in",
+      "flesh",
+      "yet",
+      "king",
+      "of",
+      "kings"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+     ],
+     "ref": "Revelation 19:16"
+    },
+    {
+     "id": "C1.4",
+     "text": "Before Him we will fall.",
+     "words": [
+      "Before",
+      "Him",
+      "we",
+      "will",
+      "fall."
+     ],
+     "align": [
+      "before",
+      "him",
+      "we",
+      "will",
+      "fall"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "C1.5",
+     "text": "Fully God and fully man,",
+     "words": [
+      "Fully",
+      "God",
+      "and",
+      "fully",
+      "man,"
+     ],
+     "align": [
+      "fully",
+      "god",
+      "and",
+      "fully",
+      "man"
+     ],
+     "hl": [
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "C1.6",
+     "text": "Emmanuel, the Way,",
+     "words": [
+      "Emmanuel,",
+      "the",
+      "Way,"
+     ],
+     "align": [
+      "emmanuel",
+      "the",
+      "way"
+     ],
+     "hl": [
+      true,
+      true,
+      true
+     ],
+     "ref": "Matthew 1:23 · John 14:6"
+    },
+    {
+     "id": "C1.7",
+     "text": "Let every tongue and every tribe",
+     "words": [
+      "Let",
+      "every",
+      "tongue",
+      "and",
+      "every",
+      "tribe"
+     ],
+     "align": [
+      "let",
+      "every",
+      "tongue",
+      "and",
+      "every",
+      "tribe"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Revelation 7:9"
+    },
+    {
+     "id": "C1.8",
+     "text": "Declare it: Christ is God today!",
+     "words": [
+      "Declare",
+      "it:",
+      "Christ",
+      "is",
+      "God",
+      "today!"
+     ],
+     "align": [
+      "declare",
+      "it",
+      "christ",
+      "is",
+      "god",
+      "today"
+     ],
+     "hl": [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "ref": "Philippians 2:10–11"
+    },
+    {
+     "id": "C1.9",
+     "text": "Christ is God today!",
+     "words": [
+      "Christ",
+      "is",
+      "God",
+      "today!"
+     ],
+     "align": [
+      "christ",
+      "is",
+      "god",
+      "today"
+     ],
+     "hl": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    }
+   ]
+  },
+  {
+   "id": "V2",
+   "tag": "Verse 2",
+   "kind": "verse",
+   "lines": [
+    {
+     "id": "V2.1",
+     "text": "He left His glory, took our frame,",
+     "words": [
+      "He",
+      "left",
+      "His",
+      "glory,",
+      "took",
+      "our",
+      "frame,"
+     ],
+     "align": [
+      "he",
+      "left",
+      "his",
+      "glory",
+      "took",
+      "our",
+      "frame"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Philippians 2:6–7"
+    },
+    {
+     "id": "V2.2",
+     "text": "A baby in the hay,",
+     "words": [
+      "A",
+      "baby",
+      "in",
+      "the",
+      "hay,"
+     ],
+     "align": [
+      "a",
+      "baby",
+      "in",
+      "the",
+      "hay"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Luke 2:7"
+    },
+    {
+     "id": "V2.3",
+     "text": "The Infinite became a child",
+     "words": [
+      "The",
+      "Infinite",
+      "became",
+      "a",
+      "child"
+     ],
+     "align": [
+      "the",
+      "infinite",
+      "became",
+      "a",
+      "child"
+     ],
+     "hl": [
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V2.4",
+     "text": "In Bethlehem that day.",
+     "words": [
+      "In",
+      "Bethlehem",
+      "that",
+      "day."
+     ],
+     "align": [
+      "in",
+      "bethlehem",
+      "that",
+      "day"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V2.5",
+     "text": "The fullness of the Godhead dwelt",
+     "words": [
+      "The",
+      "fullness",
+      "of",
+      "the",
+      "Godhead",
+      "dwelt"
+     ],
+     "align": [
+      "the",
+      "fullness",
+      "of",
+      "the",
+      "godhead",
+      "dwelt"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false
+     ],
+     "ref": "Colossians 2:9"
+    },
+    {
+     "id": "V2.6",
+     "text": "In Him, in bodily form,",
+     "words": [
+      "In",
+      "Him,",
+      "in",
+      "bodily",
+      "form,"
+     ],
+     "align": [
+      "in",
+      "him",
+      "in",
+      "bodily",
+      "form"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V2.7",
+     "text": "The radiance of the Father's light,",
+     "words": [
+      "The",
+      "radiance",
+      "of",
+      "the",
+      "Father's",
+      "light,"
+     ],
+     "align": [
+      "the",
+      "radiance",
+      "of",
+      "the",
+      "father's",
+      "light"
+     ],
+     "hl": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Hebrews 1:3"
+    },
+    {
+     "id": "V2.8",
+     "text": "Our shelter from the storm.",
+     "words": [
+      "Our",
+      "shelter",
+      "from",
+      "the",
+      "storm."
+     ],
+     "align": [
+      "our",
+      "shelter",
+      "from",
+      "the",
+      "storm"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Isaiah 25:4"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "tag": "Chorus",
+   "kind": "chorus",
+   "lines": [
+    {
+     "id": "C2.1",
+     "text": "Worthy is the Son of God,",
+     "words": [
+      "Worthy",
+      "is",
+      "the",
+      "Son",
+      "of",
+      "God,"
+     ],
+     "align": [
+      "worthy",
+      "is",
+      "the",
+      "son",
+      "of",
+      "god"
+     ],
+     "hl": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "C2.2",
+     "text": "Jesus, Lord of all!",
+     "words": [
+      "Jesus,",
+      "Lord",
+      "of",
+      "all!"
+     ],
+     "align": [
+      "jesus",
+      "lord",
+      "of",
+      "all"
+     ],
+     "hl": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "C2.3",
+     "text": "Born in flesh, yet King of kings,",
+     "words": [
+      "Born",
+      "in",
+      "flesh,",
+      "yet",
+      "King",
+      "of",
+      "kings,"
+     ],
+     "align": [
+      "born",
+      "in",
+      "flesh",
+      "yet",
+      "king",
+      "of",
+      "kings"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "C2.4",
+     "text": "Before Him we will fall.",
+     "words": [
+      "Before",
+      "Him",
+      "we",
+      "will",
+      "fall."
+     ],
+     "align": [
+      "before",
+      "him",
+      "we",
+      "will",
+      "fall"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "C2.5",
+     "text": "Fully God and fully man,",
+     "words": [
+      "Fully",
+      "God",
+      "and",
+      "fully",
+      "man,"
+     ],
+     "align": [
+      "fully",
+      "god",
+      "and",
+      "fully",
+      "man"
+     ],
+     "hl": [
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "C2.6",
+     "text": "Emmanuel, the Way,",
+     "words": [
+      "Emmanuel,",
+      "the",
+      "Way,"
+     ],
+     "align": [
+      "emmanuel",
+      "the",
+      "way"
+     ],
+     "hl": [
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "C2.7",
+     "text": "Let every tongue and every tribe",
+     "words": [
+      "Let",
+      "every",
+      "tongue",
+      "and",
+      "every",
+      "tribe"
+     ],
+     "align": [
+      "let",
+      "every",
+      "tongue",
+      "and",
+      "every",
+      "tribe"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "C2.8",
+     "text": "Declare it: Christ is God today!",
+     "words": [
+      "Declare",
+      "it:",
+      "Christ",
+      "is",
+      "God",
+      "today!"
+     ],
+     "align": [
+      "declare",
+      "it",
+      "christ",
+      "is",
+      "god",
+      "today"
+     ],
+     "hl": [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "C2.9",
+     "text": "Christ is God today!",
+     "words": [
+      "Christ",
+      "is",
+      "God",
+      "today!"
+     ],
+     "align": [
+      "christ",
+      "is",
+      "god",
+      "today"
+     ],
+     "hl": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    }
+   ]
+  },
+  {
+   "id": "V3",
+   "tag": "Verse 3",
+   "kind": "verse",
+   "lines": [
+    {
+     "id": "V3.1",
+     "text": "We could not climb to reach His throne,",
+     "words": [
+      "We",
+      "could",
+      "not",
+      "climb",
+      "to",
+      "reach",
+      "His",
+      "throne,"
+     ],
+     "align": [
+      "we",
+      "could",
+      "not",
+      "climb",
+      "to",
+      "reach",
+      "his",
+      "throne"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V3.2",
+     "text": "Our sin had built a wall,",
+     "words": [
+      "Our",
+      "sin",
+      "had",
+      "built",
+      "a",
+      "wall,"
+     ],
+     "align": [
+      "our",
+      "sin",
+      "had",
+      "built",
+      "a",
+      "wall"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Isaiah 59:2"
+    },
+    {
+     "id": "V3.3",
+     "text": "For holy God must judge all wrong,",
+     "words": [
+      "For",
+      "holy",
+      "God",
+      "must",
+      "judge",
+      "all",
+      "wrong,"
+     ],
+     "align": [
+      "for",
+      "holy",
+      "god",
+      "must",
+      "judge",
+      "all",
+      "wrong"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V3.4",
+     "text": "And we have sinned, each one, each all.",
+     "words": [
+      "And",
+      "we",
+      "have",
+      "sinned,",
+      "each",
+      "one,",
+      "each",
+      "all."
+     ],
+     "align": [
+      "and",
+      "we",
+      "have",
+      "sinned",
+      "each",
+      "one",
+      "each",
+      "all"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Romans 3:23"
+    },
+    {
+     "id": "V3.5",
+     "text": "But Jesus lived the life we couldn't,",
+     "words": [
+      "But",
+      "Jesus",
+      "lived",
+      "the",
+      "life",
+      "we",
+      "couldn't,"
+     ],
+     "align": [
+      "but",
+      "jesus",
+      "lived",
+      "the",
+      "life",
+      "we",
+      "couldn't"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "V3.6",
+     "text": "He bore the wrath we earned,",
+     "words": [
+      "He",
+      "bore",
+      "the",
+      "wrath",
+      "we",
+      "earned,"
+     ],
+     "align": [
+      "he",
+      "bore",
+      "the",
+      "wrath",
+      "we",
+      "earned"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "2 Corinthians 5:21"
+    },
+    {
+     "id": "V3.7",
+     "text": "He died, was buried, and He rose,",
+     "words": [
+      "He",
+      "died,",
+      "was",
+      "buried,",
+      "and",
+      "He",
+      "rose,"
+     ],
+     "align": [
+      "he",
+      "died",
+      "was",
+      "buried",
+      "and",
+      "he",
+      "rose"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+     ],
+     "ref": "1 Corinthians 15:3–4"
+    },
+    {
+     "id": "V3.8",
+     "text": "And now the way has turned.",
+     "words": [
+      "And",
+      "now",
+      "the",
+      "way",
+      "has",
+      "turned."
+     ],
+     "align": [
+      "and",
+      "now",
+      "the",
+      "way",
+      "has",
+      "turned"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "tag": "Bridge",
+   "kind": "bridge",
+   "lines": [
+    {
+     "id": "B.1",
+     "text": "Thomas knelt and cried aloud,",
+     "words": [
+      "Thomas",
+      "knelt",
+      "and",
+      "cried",
+      "aloud,"
+     ],
+     "align": [
+      "thomas",
+      "knelt",
+      "and",
+      "cried",
+      "aloud"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "B.2",
+     "text": "“My Lord, my God, it's You!”",
+     "words": [
+      "“My",
+      "Lord,",
+      "my",
+      "God,",
+      "it's",
+      "You!”"
+     ],
+     "align": [
+      "my",
+      "lord",
+      "my",
+      "god",
+      "it's",
+      "you"
+     ],
+     "hl": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+     ],
+     "ref": "John 20:28"
+    },
+    {
+     "id": "B.3",
+     "text": "And Jesus did not turn him back,",
+     "words": [
+      "And",
+      "Jesus",
+      "did",
+      "not",
+      "turn",
+      "him",
+      "back,"
+     ],
+     "align": [
+      "and",
+      "jesus",
+      "did",
+      "not",
+      "turn",
+      "him",
+      "back"
+     ],
+     "hl": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "B.4",
+     "text": "For every word was true.",
+     "words": [
+      "For",
+      "every",
+      "word",
+      "was",
+      "true."
+     ],
+     "align": [
+      "for",
+      "every",
+      "word",
+      "was",
+      "true"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "B.5",
+     "text": "Come, all who weary, all who stray,",
+     "words": [
+      "Come,",
+      "all",
+      "who",
+      "weary,",
+      "all",
+      "who",
+      "stray,"
+     ],
+     "align": [
+      "come",
+      "all",
+      "who",
+      "weary",
+      "all",
+      "who",
+      "stray"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Matthew 11:28"
+    },
+    {
+     "id": "B.6",
+     "text": "Repent and look to Him,",
+     "words": [
+      "Repent",
+      "and",
+      "look",
+      "to",
+      "Him,"
+     ],
+     "align": [
+      "repent",
+      "and",
+      "look",
+      "to",
+      "him"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Acts 3:19"
+    },
+    {
+     "id": "B.7",
+     "text": "His mercy is a rushing stream,",
+     "words": [
+      "His",
+      "mercy",
+      "is",
+      "a",
+      "rushing",
+      "stream,"
+     ],
+     "align": [
+      "his",
+      "mercy",
+      "is",
+      "a",
+      "rushing",
+      "stream"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": "Lamentations 3:22–23"
+    },
+    {
+     "id": "B.8",
+     "text": "Whose grace will never dim.",
+     "words": [
+      "Whose",
+      "grace",
+      "will",
+      "never",
+      "dim."
+     ],
+     "align": [
+      "whose",
+      "grace",
+      "will",
+      "never",
+      "dim"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    }
+   ]
+  },
+  {
+   "id": "FC",
+   "tag": "Final Chorus",
+   "kind": "chorus",
+   "lines": [
+    {
+     "id": "FC.1",
+     "text": "Worthy is the Son of God,",
+     "words": [
+      "Worthy",
+      "is",
+      "the",
+      "Son",
+      "of",
+      "God,"
+     ],
+     "align": [
+      "worthy",
+      "is",
+      "the",
+      "son",
+      "of",
+      "god"
+     ],
+     "hl": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "FC.2",
+     "text": "Jesus, Lord of all!",
+     "words": [
+      "Jesus,",
+      "Lord",
+      "of",
+      "all!"
+     ],
+     "align": [
+      "jesus",
+      "lord",
+      "of",
+      "all"
+     ],
+     "hl": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "FC.3",
+     "text": "Risen King and Savior near,",
+     "words": [
+      "Risen",
+      "King",
+      "and",
+      "Savior",
+      "near,"
+     ],
+     "align": [
+      "risen",
+      "king",
+      "and",
+      "savior",
+      "near"
+     ],
+     "hl": [
+      true,
+      true,
+      false,
+      true,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "FC.4",
+     "text": "Before Him we will fall.",
+     "words": [
+      "Before",
+      "Him",
+      "we",
+      "will",
+      "fall."
+     ],
+     "align": [
+      "before",
+      "him",
+      "we",
+      "will",
+      "fall"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "FC.5",
+     "text": "Fully God and fully man,",
+     "words": [
+      "Fully",
+      "God",
+      "and",
+      "fully",
+      "man,"
+     ],
+     "align": [
+      "fully",
+      "god",
+      "and",
+      "fully",
+      "man"
+     ],
+     "hl": [
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "FC.6",
+     "text": "Our Rescuer, our Friend,",
+     "words": [
+      "Our",
+      "Rescuer,",
+      "our",
+      "Friend,"
+     ],
+     "align": [
+      "our",
+      "rescuer",
+      "our",
+      "friend"
+     ],
+     "hl": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "FC.7",
+     "text": "Let every voice and every heart",
+     "words": [
+      "Let",
+      "every",
+      "voice",
+      "and",
+      "every",
+      "heart"
+     ],
+     "align": [
+      "let",
+      "every",
+      "voice",
+      "and",
+      "every",
+      "heart"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "FC.8",
+     "text": "Praise Him world without end!",
+     "words": [
+      "Praise",
+      "Him",
+      "world",
+      "without",
+      "end!"
+     ],
+     "align": [
+      "praise",
+      "him",
+      "world",
+      "without",
+      "end"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "FC.9",
+     "text": "World without end!",
+     "words": [
+      "World",
+      "without",
+      "end!"
+     ],
+     "align": [
+      "world",
+      "without",
+      "end"
+     ],
+     "hl": [
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "tag": "Tag",
+   "kind": "tag",
+   "lines": [
+    {
+     "id": "T.1",
+     "text": "Worthy is the Son of God,",
+     "words": [
+      "Worthy",
+      "is",
+      "the",
+      "Son",
+      "of",
+      "God,"
+     ],
+     "align": [
+      "worthy",
+      "is",
+      "the",
+      "son",
+      "of",
+      "god"
+     ],
+     "hl": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "T.2",
+     "text": "Jesus, Lord of all!",
+     "words": [
+      "Jesus,",
+      "Lord",
+      "of",
+      "all!"
+     ],
+     "align": [
+      "jesus",
+      "lord",
+      "of",
+      "all"
+     ],
+     "hl": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "ref": null
+    },
+    {
+     "id": "T.3",
+     "text": "Risen King and Savior near,",
+     "words": [
+      "Risen",
+      "King",
+      "and",
+      "Savior",
+      "near,"
+     ],
+     "align": [
+      "risen",
+      "king",
+      "and",
+      "savior",
+      "near"
+     ],
+     "hl": [
+      true,
+      true,
+      false,
+      true,
+      false
+     ],
+     "ref": null
+    },
+    {
+     "id": "T.4",
+     "text": "Before Him we will fall.",
+     "words": [
+      "Before",
+      "Him",
+      "we",
+      "will",
+      "fall."
+     ],
+     "align": [
+      "before",
+      "him",
+      "we",
+      "will",
+      "fall"
+     ],
+     "hl": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ref": null
+    }
+   ]
+  }
+ ]
+}
