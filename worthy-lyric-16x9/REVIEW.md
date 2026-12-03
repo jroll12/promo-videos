@@ -75,6 +75,18 @@ None of these adds a claim.
 
 **Pending Jarret's ear:** the sync-proof render.
 
+**Final renders (measured on the delivered files):**
+
+| File | Size | Frames | Duration | A/V offset | Loudness | Peak |
+| --- | --- | --- | --- | --- | --- | --- |
+| 16:9 4K | 3840 x 2160 | 6446 | 214.87 s | 0.0 ms | -14.0 LUFS | -1.3 dBFS |
+| 16:9 1080p | 1920 x 1080 | 6446 | 214.87 s | 0.0 ms | -14.0 LUFS | -1.3 dBFS |
+| 9:16 4K | 2160 x 3840 | 1743 | 58.10 s | 0.0 ms | -11.9 LUFS | -1.3 dBFS |
+| 9:16 1080p | 1080 x 1920 | 1743 | 58.10 s | 0.0 ms | -11.9 LUFS | -1.3 dBFS |
+
+- **Pop scan:** no unexplained pops in either shape. The only one-frame spike in each is the planned hard cut to the end card: 210.93 s in the film, 55.13 s in the short.
+- **Contact sheets:** one frame every 1.5 s, read once for both shapes. No overlapping readable text, no clipped words, no empty frames outside the designed breaths.
+
 ## Blind review of the draft (a separate reviewer saw only frames and timed lyrics, not the code)
 **Fixed before the final render:**
 
@@ -108,7 +120,10 @@ None of these adds a claim.
 - The edge fade softens this, but it still reads as a cropped screenshot strip, not a composed shot.
 - With more time: two staggered rows that fit inside the frame, each chip lighting as its question is answered.
 
-**Runner-up: the final-chorus hold (186 to 190 s).** "World without end!" holds about 4 s over the instrumental with only the star field moving. A slow push-in on the line would carry it better.
+**Runner-up: the final-chorus hold (183 to 190 s).**
+- After its two echoes, "World without end!" holds about 7 s over the instrumental with only the star field moving.
+- It holds by choice: the blind reviewer flagged the earlier version, which cleared the line and left 6.5 s of empty stars.
+- A slow push-in on the line would carry it better.
 
 ## Warnings kept on purpose, and why
 

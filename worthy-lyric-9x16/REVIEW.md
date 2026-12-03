@@ -16,7 +16,8 @@
 ## Measured
 - **Draft:** A/V offset 0.0 ms against `short.wav`, level ratio 0.995.
 - **Pop scan:** clean. The one spike is the planned hard cut to the end card at 55.13 s.
-- **Final:** see the QA numbers in the 16:9 REVIEW.md.
+- **Final:** 2160 x 3840 and 1080 x 1920, 1743 frames, 58.10 s, A/V offset 0.0 ms, no unexplained pops.
+- **Loudness:** -11.9 LUFS, peak -1.3 dBFS. That is louder than the film's -14.0, because the short is all final chorus at the film's gain. YouTube, Instagram and TikTok turn loud uploads down, so it plays at their level without clipping. If you want -14 in the file itself, an audio-only remux takes a minute and needs no re-render.
 
 ## Warnings kept on purpose
 - The texture overlay and the scene roots carry `data-layout-allow-occlusion`.
