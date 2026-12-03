@@ -4,6 +4,17 @@
 1. Theology is Tier 1 and needs Jake Carlson's sign-off.
 2. The music licence is unknown.
 
+## Revision 2 (Jarret's notes on the first delivery)
+| Note | Change |
+| --- | --- |
+| Verses are stale; too many dead stretches above the lyrics | Thin violet line art draws itself on above every verse line as it is sung, then dims or clears for the next. Imagery and its meaning are listed for Jake below |
+| Remove the Pliny quote and "Before dawn, they met to sing" | Removed. The intro is "Worthy Is the Son of God" alone |
+| Verse 1's first line was centred, the rest at the bottom | "Before the stars were hung in space," is now a normal bottom-band line like every other verse line |
+
+Only the 16:9 film changed. The 9:16 short starts at the final chorus, so it has no verse, intro or Pliny text and is unchanged. Choruses are unchanged.
+
+**Fixed while building revision 2:** GSAP rounds pixel values by default, so stroke draw-ons (and revision 1's crack on "He rose" and the constellation lines) snapped on whole instead of drawing. Every draw-on now sets `autoRound: false`, so the crack now runs down the wall over 0.36 s as designed.
+
 ## Needs a human before it goes out
 1. **Jake Carlson, Tier 1 theology sign-off.** Use the claim check below.
 2. **Music rights.**
@@ -23,7 +34,7 @@
 5. **Optional:** a native speaker glances at the Latin, Spanish and French pills. They are verbatim from published Bibles (see RESEARCH.md).
 
 ## Theological claim check (for Jake)
-The lyrics are supplied (Apologist AI, via Jarret). The film adds only scripture references, the Pliny note and Philippians 2:11 in five languages.
+The lyrics are supplied (Apologist AI, via Jarret). The film adds only scripture references, Philippians 2:11 in five languages, and (revision 2) line art whose meanings are listed below.
 
 | Claim in the lyric | Assessment | Note for the approver |
 | --- | --- | --- |
@@ -34,7 +45,6 @@ The lyrics are supplied (Apologist AI, via Jarret). The film adds only scripture
 | Death, burial, bodily resurrection | Orthodox | 1 Corinthians 15:3–4 |
 | "Thomas knelt and cried aloud" | Poetic addition | John 20 does not say Thomas knelt. "Did not turn him back" fits John 20:27–29 |
 | "Repent and look to Him"; "Come, all who weary" | Mainstream | Acts 3:19, Matthew 11:28 |
-| Pliny: Christians sang "a hymn to Christ, as to a god" | Historical witness, quoted accurately | The lower-case "god" is Pliny's pagan framing, cited as an outside record and not as doctrine |
 
 **Visual devices that carry meaning:**
 - The wall of sin (Isaiah 59:2).
@@ -43,6 +53,31 @@ The lyrics are supplied (Apologist AI, via Jarret). The film adds only scripture
 - Violet reserved for words that name Jesus.
 
 None of these adds a claim.
+
+**Revision 2 line art (for Jake).** No figure of Jesus or of any person appears anywhere: a point of light stands in for Him, so no tradition's way of depicting Christ is chosen.
+
+| Line | Drawn above it | Meaning, and any risk |
+| --- | --- | --- |
+| V1.1 Before the stars were hung in space | Four stars lowered on threads | Literal image of the lyric |
+| V1.2 Before the dawn of time | A horizon with a dawn that has not risen | Before creation; no claim |
+| V1.3 The Word was there with God above | One point of light above the horizon, rays on "God" | Light for the Word (John 1:1, 1:5) |
+| V1.4 Himself both God and Light | The light's rays close into rings | Same; echoes "both God and Light" |
+| V1.5–6 All things were made / Not one thing stands apart | The constellation (existing) | Creation through Him (Colossians 1:16) |
+| V1.7–8 The Maker of the earth and sky / Holds every world and heart | The earth's limb, three orbits around the light, a point on "heart" | Colossians 1:17, "hold together" |
+| V2.1 He left His glory, took our frame | Glory rays high, a path down to one point | Kenosis as descent (Philippians 2:6–7) |
+| V2.2 A baby in the hay | A drawn manger with hay, the light resting in it | Luke 2:7. The child is the light, not a figure |
+| V2.4 In Bethlehem that day | A low roofline with three lit windows | Place only; the skyline is generic, not a historical reconstruction |
+| V2.5–6 The fullness of the Godhead dwelt / In Him, in bodily form | Rings filling out from the point, a close ring on "bodily" | Colossians 2:9 |
+| V2.8 Our shelter from the storm | Two arcs over the light as the rain stops | Isaiah 25:4 |
+| V3.1 We could not climb to reach His throne | A stair that stops short; a throne-light out of reach | Human effort falls short (no claim beyond the lyric) |
+| V3.5 But Jesus lived the life we couldn't | One unbroken line walks the length of the wall, light at its head | His sinless life as an unbroken line |
+| V3.6 He bore the wrath we earned | **A plain cross** drawn on the wall ("bore", then "wrath") | The only explicit religious symbol added. It is pan-Christian, but it sits on the penal-substitution line above, so Jake should see it |
+| V3.7 He died, was buried, and He rose | The cross dims on "died" and is gone before "rose" | Resurrection carried by the existing crack and light |
+| V3.8 And now the way has turned | The stair is drawn again, complete, up to a light | The way opened by Him (John 14:6 is not cited on screen) |
+| B.5 Come, all who weary, all who stray | Eight lights drawn in from the frame edges to one light | Matthew 11:28 |
+| B.6 Repent and look to Him | A ring, then the light brightens on "Him" | Acts 3:19 |
+| B.7 His mercy is a rushing stream | Five flowing lines with light moving along them | Poetic, as in the lyric |
+| B.8 Whose grace will never dim | A wide ring that holds until the scene ends | Lamentations 3:22–23 |
 
 ## Creative calls (and the storylines not built)
 - **Built: "Asked humbly, answered boldly."** The site's eyebrow, headline and subhead stair is the lyric grammar. The screenshots return transformed:
@@ -99,7 +134,7 @@ None of these adds a claim.
 | Final-chorus echoes showing "end!" before it is sung (178.75 s) | Echoes start 0.3 s after "end!" is sung |
 | Chorus references lingering under the next line (C1.6) | References arrive with the first word and hold 2.0 s |
 | Final-chorus text clearing 6.5 s before the tag | It holds until 2.2 s before the tag |
-| The caret's spark covering the comma after "space," | Moved 40 px right |
+| The caret's spark covering the comma after "space," | Moved 40 px right (revision 2 removed the caret) |
 | One-frame flash on a downbeat at 175.67 s | The pulse has a 25 ms attack |
 
 **Kept on purpose:**
@@ -107,7 +142,7 @@ None of these adds a claim.
 - EL, LA, ES and FR on the Philippians 2:11 pills: these are language codes, not translation labels.
 - The unbranded chat motif.
 - The Greek line under "My Lord, my God".
-- The "Verse 1" eyebrow.
+- The "Verse 1" eyebrow (revision 2 removed it with the caret line).
 - The Darby spelling "Jésus Christ".
 - 30 px references: the reviewer read 16 px from a downscaled sheet.
 - "The Infinite" shrinking away as "child" is sung: that contrast is the point of the line.
@@ -131,7 +166,7 @@ None of these adds a claim.
 - `composition_file_too_large` on `compositions/fc.html`: generated star rows. The source template is small.
 - `line_unread` on "The" at 13.45, 22.42 and 71.24 s: a declaration word's gray underlay swaps for its violet copy in place, so the checker sees a one-word line for 0.36 s.
 - `line_unread` on "He died, was buried, and He rose," (2.2 s, floor 2.4 s): the checker counts only until the line steps up. It stays on screen, dimmed, for another line, and it is sung as it lights. The checker reads "He He rose, rose," because each violet word has a gray copy underneath.
-- `first_frame_empty`: a false positive. Frame 0 is the gradient title.
+- `first_frame_empty`: a false positive. Frame 0 is the gradient title, now alone on the frame.
 - Info-level `text_occluded`, `content_overlap` and `canvas_covered`: the film-texture overlay and the "World without end!" echoes, which overlap by design.
 
 **9:16:** the texture overlay and scene roots are marked `data-layout-allow-occlusion`, so the check is clean apart from info-level echo overlaps.

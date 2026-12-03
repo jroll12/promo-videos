@@ -2,16 +2,11 @@
   <style>
     /*{{FONTS}}*/
     /*{{CSS}}*/
-    /* Verse 1: the answer stream frozen mid-line; the singer finishes it and the caret becomes the first star */
+    /* Verse 1: the first star blooms on "stars"; line art draws above each line as it is sung */
     #cr-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
     #cr-field { left: -400px; top: -300px; width: 2720px; height: 1680px; }
     .cr-cn { fill: none; stroke: #B177FF; stroke-width: 2; stroke-opacity: 0.55; stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; }
     #cr-scrim { left: 160px; top: 600px; width: 1600px; height: 460px; }
-    #cr-label { position: absolute; left: 240px; top: 404px; font: 600 32px/40px "Inter PV"; color: #9CA3AF; }
-    #cr-typed { position: absolute; left: 240px; top: 466px; white-space: nowrap; font: 400 60px/72px "Inter PV"; color: #9CA3AF; }
-    #cr-typed .cr-w { display: inline-block; }
-    #cr-typed .cr-c { opacity: 0; }
-    #cr-caret { position: absolute; left: 240px; top: 474px; width: 4px; height: 58px; border-radius: 2px; background: #B177FF; }
     #cr-spark { position: absolute; width: 200px; height: 200px; overflow: visible; }
   </style>
   <div data-hf-id="hf-l0py" id="root" data-composition-id="creation" data-width="1920" data-height="1080">
@@ -23,11 +18,9 @@
           <g data-hf-id="hf-2v6o" id="cr-stars"><!--{{STARS}}--></g>
           <g data-hf-id="hf-irvi" id="cr-cons"><!--{{CONS}}--></g>
         </svg>
+        <svg id="cr-art" class="cr-art" viewBox="0 0 1920 1080" data-layout-ignore><!--{{ART}}--></svg>
       </div>
       <div data-hf-id="hf-o1s2" id="cr-scrim" class="cr-scrim"></div>
-      <div data-hf-id="hf-opzz" id="cr-label">Verse 1</div>
-      <div data-hf-id="hf-4kr5" id="cr-typed"><!--{{TYPED}}--></div>
-      <div data-hf-id="hf-d71s" id="cr-caret"></div>
       <svg data-hf-id="hf-jz9d" id="cr-spark" viewBox="-100 -100 200 200" data-layout-ignore><path data-hf-id="hf-0q2e" d="M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z" transform="scale(90)" fill="#B177FF" /><circle data-hf-id="hf-396j" r="10" fill="#FFFFFF" /></svg>
       <!--{{LINES}}-->
     </div>
@@ -38,37 +31,26 @@
       const T = /*{{T}}*/ {};
       /*{{LIB}}*/
       const tl = gsap.timeline({ paused: true });
-      const caret = document.querySelector("#cr-caret");
       const dots = document.querySelector("#cr-dots");
       const field = starField("#cr-field .cr-s", T.stars);
       gsap.set("#cr-spark", { left: T.sx - 100, top: T.sy - 100, scale: 0, opacity: 0 });
 
-      // the stream: "Verse 1" and the half-line type in, as the answer did, and stop at "in"
-      tl.fromTo("#cr-label", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2 }, T.type[0] - 0.25);
-      T.type.forEach((t, i) => {
-        tl.set("#cr-c" + i, { opacity: 1 }, t);
-        tl.set(caret, { x: T.caretX[i] }, t);
-      });
-      // the singer sings the line; the missing word arrives with the voice, and the caret becomes the first star
-      T.l0w.forEach((t, k) => tl.fromTo("#cr-typed .cr-w" + k, { color: UNSUNG }, { color: SUNG, duration: 0.12 }, t - 0.03));
-      tl.set("#cr-typed .cr-w" + (T.l0w.length - 1) + " .cr-c", { opacity: 1 }, T.space - 0.03);
-      tl.set(caret, { x: T.caretX[T.caretX.length - 1] }, T.space - 0.03);
+      // "Before the stars": the first star blooms, and the field opens out from it
       tl.fromTo("#cr-spark", { scale: 0, opacity: 1, rotation: -60 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.55, ease: "back.out(2.2)" }, T.spark);
       tl.to("#cr-spark", { scale: 0.18, opacity: 0, duration: 1.4, ease: "power2.in" }, T.spark + 0.75);
-      tl.to(["#cr-typed", "#cr-label"], { autoAlpha: 0, y: -40, duration: 0.4, ease: "power2.in" }, T.l0out);
 
       // "All things were made by His command": the constellation's stars arrive; "not one thing stands apart": they join
       T.cons.forEach((c, i) => tl.fromTo("#cr-cs" + i, { scale: 0 }, { scale: 1, duration: 0.45, ease: "back.out(2)", svgOrigin: "0 0" }, T.consIn + i * 0.08));
-      T.cons.slice(1).forEach((c, i) => tl.fromTo("#cr-cn" + i, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.3, ease: "power1.inOut" }, T.consDraw + i * 0.17));
+      T.cons.slice(1).forEach((c, i) => tl.fromTo("#cr-cn" + i, { strokeDashoffset: 1 }, { strokeDashoffset: 0, autoRound: false, duration: 0.3, ease: "power1.inOut" }, T.consDraw + i * 0.17));
       tl.to("#cr-cons", { opacity: 0, duration: 0.8, ease: "power1.in" }, T.consOut);
 
+      ink(tl, T.art);
       verse(tl, T.lines);
       // pre-chorus: the camera rushes into the field toward the chorus
       tl.fromTo("#cr-cam", { scale: 1 }, { scale: 2.3, duration: T.dur - T.pre, ease: "power2.in" }, T.pre);
 
       shimmer(tl, T.dur);
       drive(tl, T.dur, (t) => {
-        caret.style.opacity = t < T.spark ? (Math.floor(t / 0.53) % 2 ? "0.15" : "1") : "0";
         const R = t < T.spark ? -400 : 2600 * (1 - Math.exp(-(t - T.spark) / 0.9));
         const g = 0.34 * smooth(T.gather0, T.gather1, t);
         const lvl = 1 + 0.7 * kick(t, T.beats, 0.22) * smooth(T.pre - 0.6, T.pre, t);

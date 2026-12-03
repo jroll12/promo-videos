@@ -1,12 +1,11 @@
 # Worthy Is the Son of God: claims register
 
-The film adds three kinds of text to the song: scripture references under the lines they echo, one historical note (Pliny), and Philippians 2:11 in five languages. Everything else on screen is the supplied lyric. No translation label is shown on screen, as Jarret asked.
+The film adds two kinds of text to the song: scripture references under the lines they echo, and Philippians 2:11 in five languages. (Revision 2 removed the Pliny note from the intro at Jarret's request; the intro now shows only the title.) Everything else on screen is the supplied lyric. No translation label is shown on screen, as Jarret asked.
 
 Sources were fetched as raw files from GitHub, because bereanbible.com is blocked from this environment:
 - Berean Standard Bible (BSB): `scrollmapper/bible_databases` JSON.
 - Greek: SBLGNT via `morphgnt/sblgnt`.
 - Latin Vulgate (Clementine), Reina-Valera 1909 and the French Darby (JND): `scrollmapper/bible_databases`.
-- Pliny the Younger, Letters: `PerseusDL/canonical-latinLit` TEI (Perseus Project, Tufts).
 
 ## 1. Independently verified (source text read and compared)
 
@@ -54,14 +53,6 @@ Each phrase is a verbatim excerpt from the published Bible named. All are public
 
 **Dropped:** Swahili and Arabic, which were in the plan. No public-domain text was reachable to verify them, and I would not synthesize scripture.
 
-### Pliny the Younger, Letters 10.96 (intro)
-- **Latin (Perseus TEI), 10.96.7:** "quod essent soliti stato die **ante lucem** convenire, **carmenque Christo quasi deo dicere** secum invicem".
-- **On screen:**
-  - Eyebrow: "Before dawn, they met to sing". This paraphrases *ante lucem convenire… carmen dicere*.
-  - Quote: "“a hymn to Christ, as to a god.”" This is **my rendering** of *carmen Christo quasi deo*. It matches the phrase used in the common English translations (for example Melmoth's), but I did not check it against a specific printed edition.
-  - Source: "Pliny the Younger, Letters 10.96".
-- **The date (about AD 112) is not shown.** It is the conventional scholarly date and was not verified here.
-
 ### Audio facts (measured)
 - **Trim:**
   - Source m4a: 217.918 s. Kept 3.15 s to 215.0 s, so the song runs 211.85 s.
@@ -83,15 +74,14 @@ Each phrase is a verbatim excerpt from the published Bible named. All are public
 
 ## 3. Synthesized or creative (my choices, not facts)
 - **Every visual device is illustrative,** not a claim:
-  - the typed answer line and caret;
   - the star field and constellation;
+  - the revision 2 line art above every verse line (see the imagery table in REVIEW.md);
   - the falling star;
   - the brick wall and its crack;
   - the composer ring;
   - the mercy stream;
   - the rising voices.
 - **The violet colour rule.** Violet marks words that name who Jesus is, and only when they are sung. Verse 3 has no violet until "He rose".
-- **The "Before dawn, they met to sing" eyebrow** is a paraphrase (see the Pliny section above).
 - **The reference-to-line pairings are mine.** Several are allusions rather than quotations. The Wording note column says which.
 
 ## 4. House rules applied
@@ -105,5 +95,9 @@ Each phrase is a verbatim excerpt from the published Bible named. All are public
 - **The music generator's licence,** so commercial or public use is unknown. This blocks publishing, not the build.
 - **Whether YouTube's "altered or synthetic content" disclosure applies.** It very likely does for a realistic AI singing voice. It is Jarret's call at upload.
 - **SBLGNT licence wording for a one-clause quotation.** The text is free to use with attribution under its published terms. Add "Greek: SBLGNT" to the video description, and confirm the current terms.
-- **A printed English edition of Pliny 10.96,** to compare against my rendering.
 - **A native-speaker read of the four non-English phrases.** They are verbatim excerpts from published Bibles, so the risk is low; a reader would catch only a typesetting slip.
+
+## Revision 2 notes
+- **Removed:** the Pliny the Younger quote, its source line and the "Before dawn, they met to sing" eyebrow. The intro is the title alone. No historical claim remains in the film.
+- **Removed:** the typed answer line and caret on "Before the stars were hung in space,". It is now an ordinary verse line in the bottom band.
+- **Added:** line art above each verse line. It is illustration only and adds no factual claim. Its meanings are listed for Jake in REVIEW.md.

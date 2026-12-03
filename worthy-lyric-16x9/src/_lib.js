@@ -81,6 +81,17 @@
           }
         });
       }
+      // verse line art, rows [t, dur, dim, out, kind, linear]: kind 0 a stroke drawn on, kind 1 a point of light that blooms.
+      // dim (to 35%) and out are local times or null; nothing is measured at runtime (every path has pathLength 1)
+      function ink(tl, rows) {
+        rows.forEach((r, i) => {
+          const g = "#" + P + "-a" + i;
+          if (r[4] === 1) { tl.fromTo(g, { attr: { transform: "scale(0)" } }, { attr: { transform: "scale(1)" }, duration: r[1], ease: "back.out(2.2)" }, r[0]); tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: Math.min(0.25, r[1]), ease: "none" }, r[0]); }
+          else tl.fromTo(g + " path", { strokeDashoffset: 1 }, { strokeDashoffset: 0, autoRound: false, duration: r[1], ease: r[5] ? "none" : "power1.inOut" }, r[0]);
+          if (r[2] != null && (r[3] == null || r[2] < r[3] - 0.5)) tl.fromTo(g, { opacity: 1 }, { opacity: 0.35, duration: 0.5, ease: "power1.out", immediateRender: false }, r[2]);
+          if (r[3] != null) tl.fromTo(g, { opacity: r[2] != null && r[2] < r[3] - 0.5 ? 0.35 : 1 }, { opacity: 0, duration: 0.45, ease: "power1.in", immediateRender: false }, r[3]);
+        });
+      }
       // a seeded star field: twinkle, bloom from an origin, gather toward a point; data rows [x, y, scale, base, period, phase]
       function starField(sel, rows) {
         const els = Array.from(document.querySelectorAll(sel));

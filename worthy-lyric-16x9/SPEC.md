@@ -67,13 +67,13 @@
 
 | Time range | Scene |
 | --- | --- |
-| 0–7.38 | **Intro:** the title, Pliny's report, the hymn quote |
-| 7.38–30.84 | **Creation:** the typed line finishes on "space", the field blooms from the caret, the constellation draws on "made", the rush into the chorus |
+| 0–7.38 | **Intro:** the title alone, breathing on the downbeats |
+| 7.38–30.84 | **Creation:** every line in the bottom band. Line art above: stars lowered on threads, a horizon before dawn, the Word as a point of light with rays and rings, the constellation, the earth's limb, orbits around the light. The rush into the chorus |
 | 30.84–57.49 | **Chorus 1:** the headline stair, with references |
-| 57.49–77.39 | **Verse 2:** the falling star, "The Infinite" shrinking into "became a child", the rain stopping on "storm" |
+| 57.49–77.39 | **Verse 2:** the falling star and its drawn path, a manger, "The Infinite" shrinking into "became a child", Bethlehem's roofline, rings of fullness, the rain stopping under a shelter arc on "storm" |
 | 77.39–102.69 | **Chorus 2:** harmony ghosts, then the Philippians 2:11 fan on "every tongue" |
-| 102.69–134.24 | **Verse 3:** the wall builds and the frame darkens. On "rose", the crack, the light, and the halves parting on "the way" |
-| 134.24–155.78 | **Bridge:** the chips drift, the ring holds "My Lord, my God, it's You!" with the Greek, then the mercy stream |
+| 102.69–134.24 | **Verse 3:** a stair that falls short of a throne-light, the wall builds, a line of light walks its length, a cross on "He bore the wrath", the frame darkens. On "rose", the crack, the light, the halves parting, and the stair drawn complete on "the way" |
+| 134.24–155.78 | **Bridge:** the chips drift, the ring holds "My Lord, my God, it's You!" with the Greek, then lights drawn in from every edge, the mercy stream as flowing lines, a ring of grace that holds |
 | 155.78–192.23 | **Final chorus:** the field returns, the voices rise, the echoes on "World without end!" |
 | 192.23–214.85 | **Tag:** the stair, a dead stop at 209.81, then the end card |
 

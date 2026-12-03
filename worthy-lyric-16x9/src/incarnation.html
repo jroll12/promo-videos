@@ -26,6 +26,7 @@
       <svg data-hf-id="hf-lhbq" id="ic-rays" viewBox="-1200 -1200 2400 2400" data-layout-ignore><!--{{RAYS}}--></svg>
       <div data-hf-id="hf-okyd" id="ic-warm"></div>
       <div data-hf-id="hf-uo3s" id="ic-rain"><svg data-hf-id="hf-uzj3" viewBox="0 0 1920 1080" data-layout-ignore><!--{{RAIN}}--></svg></div>
+      <svg id="ic-art" class="ic-art" viewBox="0 0 1920 1080" data-layout-ignore><!--{{ART}}--></svg>
       <svg data-hf-id="hf-dm1x" id="ic-star" viewBox="-60 -60 120 120" data-layout-ignore><path data-hf-id="hf-fsoa" d="M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z" transform="scale(46)" fill="#E9DDFF" /><circle data-hf-id="hf-dxeu" r="6" fill="#FFFFFF" /></svg>
       <div data-hf-id="hf-d506" id="ic-scrim" class="ic-scrim"></div>
       <div data-hf-id="hf-5hff" id="ic-inf"><!--{{INF}}--></div>
@@ -73,6 +74,7 @@
       tl.fromTo("#ic-rays", { opacity: 0, rotation: -8 }, { opacity: 1, rotation: 0, duration: 1.4, ease: "power2.out" }, T.radiance);
       tl.to("#ic-rays", { rotation: 10, duration: T.dur - T.radiance - 1.4, ease: "none" }, T.radiance + 1.4);
 
+      ink(tl, T.art);
       verse(tl, T.lines);
       shimmer(tl, T.dur);
       drive(tl, T.dur, (t) => {
