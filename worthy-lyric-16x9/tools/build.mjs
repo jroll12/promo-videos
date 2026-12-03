@@ -295,11 +295,17 @@ function wallArt(P, loc) {
   A.line(steps(380, 640, 7, 70, 50), w("V3.1", "climb") - 0.1, 1.5, { linear: true, dim: s("V3.2"), out: s("V3.3") });
   A.point(1300, 150, 10, w("V3.1", "throne") - 0.05, { d: 0.6, dim: s("V3.3"), out: w("V3.4", "sinned") });
   A.line(rays(1300, 150, 16, 32, 84), w("V3.1", "throne") + 0.1, 0.6, { op: 0.6, dim: s("V3.3"), out: w("V3.4", "sinned") });
+  // "For holy God must judge all wrong": a beam comes down from the throne and stops at a bar against the wall
+  const judgeOut = s("V3.5") - 0.2;
+  A.line("M 1300 176 V 470", w("V3.3", "holy") - 0.05, 0.9, { dim: w("V3.4", "sinned"), out: judgeOut });
+  A.line("M 1210 470 H 1390", w("V3.3", "wrong") - 0.15, 0.4, { dim: w("V3.4", "sinned"), out: judgeOut });
+  // "And we have sinned, each one, each all": one grey light for each of us, lit as it is sung
+  [["we", 600], [ "have", 780], ["sinned", 960], ["one", 1140], ["all", 1320]].forEach(([word, x]) => A.point(x, 540, 6, w("V3.4", word) - 0.05, { c: "#9CA3AF", out: judgeOut }));
   const t0 = s("V3.5"), t1 = s("V3.6") - 0.1, walkOut = s("V3.6") + 0.35;
   A.line("M 140 332 H 1780", t0, t1 - t0, { linear: true, out: walkOut });
   const head = A.point(140, 332, 8, t0 - 0.2, { d: 0.3, out: walkOut });
-  A.line("M 960 130 V 640", w("V3.6", "bore") - 0.05, 0.6, { c: "#F4EEFF", dim: w("V3.7", "died"), out: w("V3.7", "rose") - 0.35 });
-  A.line("M 790 290 H 1130", w("V3.6", "wrath") - 0.05, 0.45, { c: "#F4EEFF", dim: w("V3.7", "died"), out: w("V3.7", "rose") - 0.35 });
+  A.line("M 960 130 V 640", w("V3.6", "bore") - 0.05, 0.6, { c: "#F4EEFF", w: 4, dim: w("V3.7", "died"), out: w("V3.7", "rose") - 0.35 });
+  A.line("M 790 290 H 1130", w("V3.6", "wrath") - 0.05, 0.45, { c: "#F4EEFF", w: 4, dim: w("V3.7", "died"), out: w("V3.7", "rose") - 0.35 });
   A.line(steps(380, 660, 10, 58, 52), w("V3.8", "way") + 0.2, 2.0, { linear: true });
   A.point(960, 128, 10, w("V3.8", "way") + 2.1, { d: 0.7 });
   return { A, walk: [r3(t0), r3(t1), head] };

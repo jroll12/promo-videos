@@ -13,6 +13,8 @@
 
 Only the 16:9 film changed. The 9:16 short starts at the final chorus, so it has no verse, intro or Pliny text and is unchanged. Choruses are unchanged.
 
+**Blind review of the 1080p render** (a separate reviewer saw only contact sheets and timed lyrics). Acted on: the wall verse had about 6 s with nothing above the lyrics (lines 3 and 4), now filled as in the table below, and the cross is drawn heavier. Not acted on, on purpose: choruses, the bridge composer and the lyric type (outside Jarret's notes; he called the lyrics "good"), the manger and spinner-like rings (a taste call, listed here), and a claim that the title is off-centre (measured: centred at x 960, y 547).
+
 **Fixed while building revision 2:** GSAP rounds pixel values by default, so stroke draw-ons (and revision 1's crack on "He rose" and the constellation lines) snapped on whole instead of drawing. Every draw-on now sets `autoRound: false`, so the crack now runs down the wall over 0.36 s as designed.
 
 ## Needs a human before it goes out
@@ -70,6 +72,8 @@ None of these adds a claim.
 | V2.5–6 The fullness of the Godhead dwelt / In Him, in bodily form | Rings filling out from the point, a close ring on "bodily" | Colossians 2:9 |
 | V2.8 Our shelter from the storm | Two arcs over the light as the rain stops | Isaiah 25:4 |
 | V3.1 We could not climb to reach His throne | A stair that stops short; a throne-light out of reach | Human effort falls short (no claim beyond the lyric) |
+| V3.3 For holy God must judge all wrong | A beam comes down from the throne-light and stops at a bar against the wall | God's holiness meets the barrier of sin (Isaiah 59:2). No claim beyond the lyric |
+| V3.4 And we have sinned, each one, each all | Five small grey lights, one lit per word | Each person, as in Romans 3:23 |
 | V3.5 But Jesus lived the life we couldn't | One unbroken line walks the length of the wall, light at its head | His sinless life as an unbroken line |
 | V3.6 He bore the wrath we earned | **A plain cross** drawn on the wall ("bore", then "wrath") | The only explicit religious symbol added. It is pan-Christian, but it sits on the penal-substitution line above, so Jake should see it |
 | V3.7 He died, was buried, and He rose | The cross dims on "died" and is gone before "rose" | Resurrection carried by the existing crack and light |
