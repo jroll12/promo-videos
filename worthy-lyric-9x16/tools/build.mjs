@@ -20,7 +20,7 @@ const LIB = p.rd("src/_lib.js").trimEnd();
 const OFF = p.timing.cut.from; // where the short starts in the full song
 const AUDIO = p.timing.duration; // 56.067 s
 const HIT = r3(209.81 - OFF); // the final hit (measured in the 16:9 project): every motion stops on it
-const TOTAL = r3(AUDIO + 3.9); // the end card holds about 5.8 s so apologist.ai can be read; still under 60 s
+const TOTAL = r3(AUDIO + 3.7); // the end card holds about 5.6 s so apologist.ai can be read; still under 60 s
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const ws = (id) => L[id].words.map((w) => w.start);
 const nearest = (list, t) => list.reduce((a, b) => (Math.abs(b - t) < Math.abs(a - t) ? b : a));
