@@ -1,0 +1,257 @@
+<template>
+  <style>
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/inter-greek-400-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/inter-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/inter-greek-500-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/inter-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/inter-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/inter-greek-600-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/inter-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-greek-400-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-greek-600-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/outfit-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/outfit-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/outfit-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/outfit-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Noto Sans Arabic PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-arabic-arabic-400-normal.woff2") format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1; }
+    @font-face { font-family: "Noto Sans Arabic PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-arabic-arabic-600-normal.woff2") format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1; }
+    /* shared by every scene (stamped by tools/build.mjs; th is the scene prefix, so ids and classes stay unique across the film) */
+    #root { position: absolute; inset: 0; overflow: hidden; background: #111827; }
+    #root * { box-sizing: border-box; }
+    .th-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .th-tex { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: url("assets/texture.png") 0 0 / 1920px 1080px no-repeat; pointer-events: none; }
+    /* the violet: lifted brand gradient (#4700F6 fails contrast at reading sizes), drawn into the glyphs */
+    .th-grad { background-image: linear-gradient(90deg, #7137FF 0%, #B177FF 25%, #8B5CFF 50%, #B177FF 75%, #7137FF 100%); background-size: 200% 100%; background-position: 0% 50%; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+    /* verse lines: Inter, the line being sung lights word by word (gray to white; declarations gray to violet) */
+    .th-ly { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font: 400 60px/72px "Inter PV"; color: #9CA3AF; transform-origin: 50% 50%; }
+    .th-ly .th-w { display: inline-block; }
+    .th-gw { position: relative; font-weight: 600; }
+    .th-gw .th-grad { opacity: 0; }
+    .th-gu { position: absolute; left: 0; top: 0; color: #9CA3AF; }
+    .th-ref { position: absolute; left: 0; width: 1920px; text-align: center; font: 400 30px/36px "Inter PV"; letter-spacing: 0.02em; color: #9CA3AF; }
+    /* headlines: Outfit, declarations of who Jesus is */
+    .th-hd { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font-family: "Outfit PV"; font-weight: 600; line-height: 1.04; color: #FFFFFF; transform-origin: 50% 50%; }
+    .th-hd .th-w { display: inline-block; }
+    .th-glow { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(113, 55, 255, 0.36) 0%, rgba(113, 55, 255, 0.13) 46%, rgba(113, 55, 255, 0) 100%); }
+    .th-scrim { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(17, 24, 39, 0.9) 0%, rgba(17, 24, 39, 0.7) 48%, rgba(17, 24, 39, 0) 100%); }
+    .th-field { position: absolute; overflow: visible; }
+    /* verse line art: one stroke weight, one ink, drawn on as the line is sung (never filled); a wide faint copy is the glow */
+    /* Bridge: honest questions drift past, clipped at the edge like the chips under a composer; Thomas's answer fills the composer */
+    #th-chips { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 160px, #000 1760px, transparent 1920px); mask-image: linear-gradient(90deg, transparent 0, #000 160px, #000 1760px, transparent 1920px); }
+    #th-row { position: absolute; left: 240px; top: 120px; display: flex; gap: 18px; }
+    .th-chip { position: relative; flex: none; height: 72px; padding: 0 32px; border-radius: 36px; background: #1F2937; box-shadow: inset 0 0 0 2px #374151; display: flex; align-items: center; gap: 16px; white-space: nowrap; font: 400 32px/72px "Inter PV"; color: #D1D5DB; }
+    .th-chip em { font-style: normal; font: 400 28px/72px "Inter PV"; color: #9CA3AF; }
+    #th-ring { position: absolute; left: 210px; top: 290px; width: 1500px; height: 300px; border-radius: 42px; background: #1A2231; box-shadow: inset 0 0 0 2px #7137FF; transform-origin: 50% 50%; }
+    #th-ph { position: absolute; left: 64px; top: 0; height: 300px; font: 400 40px/300px "Inter PV"; color: #9CA3AF; }
+    #th-say { position: absolute; left: 0; top: 0; width: 1500px; text-align: center; white-space: nowrap; font: 600 100px/300px "Outfit PV"; color: #FFFFFF; }
+    #th-say .th-w { display: inline-block; }
+    #th-gk { position: absolute; left: 0; top: 626px; width: 1920px; text-align: center; white-space: nowrap; font: 400 42px/52px "Inter PV"; color: #E5E7EB; }
+    #th-ref { position: absolute; left: 0; top: 694px; width: 1920px; text-align: center; font: 400 30px/36px "Inter PV"; letter-spacing: 0.02em; color: #9CA3AF; }
+    #th-scrim { left: 160px; top: 300px; width: 1600px; height: 520px; }
+    #th-glow { left: 160px; top: 330px; width: 1600px; height: 1100px; }
+    #th-stream { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+  </style>
+  <div data-hf-id="hf-omtj" id="root" data-composition-id="thomas" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-g7z2" id="th-stage" class="th-stage">
+      <div data-hf-id="hf-boxe" id="th-glow" class="th-glow"></div>
+      <svg data-hf-id="hf-ruri" id="th-stream" viewBox="0 0 1920 1080" data-layout-ignore><circle cx="0" cy="0" r="3.277" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.504" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.34" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.567" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.414" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.902" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.639" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.48" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.176" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.088" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="4.969" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.07" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.337" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.947" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.273" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.278" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.336" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.592" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.44" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.699" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="4.833" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.589" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.242" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.527" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.098" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="1.728" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.694" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.57" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.324" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.803" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="4.355" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.982" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.44" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.962" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.345" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.973" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.89" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.728" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.724" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.226" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="4.497" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.255" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.667" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.34" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="1.919" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.839" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.677" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.699" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.423" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.367" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="2.112" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.994" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.75" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.548" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.119" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.187" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.61" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.931" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.299" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.82" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="3.07" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.477" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.884" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.495" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.29" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.701" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.187" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.198" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.412" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.388" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="2.964" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.991" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.85" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.66" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.014" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="1.969" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.07" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.746" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.55" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.536" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="2.592" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.468" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="1.551" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.967" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.535" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="1.829" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.076" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.017" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.252" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.009" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="2.086" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.951" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.562" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.305" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.706" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.558" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.864" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.541" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.499" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.421" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="2.748" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.41" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.837" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.498" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.665" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.947" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.959" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.04" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.453" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.89" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="3.858" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.961" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.492" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.091" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.905" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.649" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.753" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.529" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.927" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.466" fill="#B177FF" opacity="0" />
+        <circle cx="0" cy="0" r="2.679" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.249" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.302" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.701" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.936" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.92" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.302" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.844" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.588" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.455" fill="#B177FF" opacity="0" />
+        <circle cx="0" cy="0" r="4.881" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.817" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.679" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.541" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.284" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.476" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.476" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.868" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="1.657" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.733" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="2.759" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.27" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.506" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.55" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.011" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.312" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.919" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.531" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.532" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.858" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="3.943" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.629" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.203" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.98" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.567" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.609" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.106" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.349" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.075" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.488" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="3.351" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.583" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.263" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.565" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.884" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.468" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.89" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.894" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.06" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.057" fill="#B177FF" opacity="0" />
+        <circle cx="0" cy="0" r="4.779" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.675" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.198" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.462" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.37" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.209" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.878" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.33" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.52" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.678" fill="#F3F4F6" opacity="0" />
+        <circle cx="0" cy="0" r="4.843" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.804" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.39" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.219" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.493" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.327" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.038" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.548" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="1.964" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.808" fill="#B177FF" opacity="0" />
+        <circle cx="0" cy="0" r="3.676" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.28" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.928" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.275" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="4.313" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.501" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.938" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.365" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.133" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.56" fill="#B177FF" opacity="0" />
+        <circle cx="0" cy="0" r="3.148" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="2.974" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="2.902" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.445" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="3.472" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.631" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="3.542" fill="#F3F4F6" opacity="0" /><circle cx="0" cy="0" r="1.728" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="4.426" fill="#B177FF" opacity="0" /><circle cx="0" cy="0" r="1.61" fill="#F3F4F6" opacity="0" /></svg>
+      <div data-hf-id="hf-0pd7" id="th-chips"><div data-hf-id="hf-83re" id="th-row"><div class="th-chip" id="th-ch0">How do you know there is a God?</div><div class="th-chip" id="th-ch1">How can the Bible be trusted?</div><div class="th-chip" id="th-ch2">“Unless I see… I will never believe.” <em>John 20:25</em></div></div></div>
+      <div data-hf-id="hf-wf6f" id="th-group">
+        <div data-hf-id="hf-zho8" id="th-ring">
+          <div data-hf-id="hf-21my" id="th-ph">Ask a question here</div>
+          <div data-hf-id="hf-mg4n" id="th-say"><span class="th-w th-w0 th-grad">“My</span> <span class="th-w th-w1 th-grad">Lord,</span> <span class="th-w th-w2 th-grad">my</span> <span class="th-w th-w3 th-grad">God,</span> <span class="th-w th-w4">it's</span> <span class="th-w th-w5">You!”</span></div>
+        </div>
+      </div>
+      <div id="th-small">
+        <div data-hf-id="hf-6yxj" id="th-gk">Ὁ κύριός μου καὶ ὁ θεός μου.</div>
+        <div data-hf-id="hf-211e" id="th-ref">John 20:28</div>
+      </div>
+      <div data-hf-id="hf-9cu6" id="th-scrim" class="th-scrim"></div>
+            <div class="th-ly" id="th-l0" style="top:512px"><span class="th-w th-w0">Thomas</span> <span class="th-w th-w1">knelt</span> <span class="th-w th-w2">and</span> <span class="th-w th-w3">cried</span> <span class="th-w th-w4">aloud,</span></div>
+      <div class="th-ly" id="th-l1" style="top:512px"><span class="th-w th-w0">And</span> <span class="th-w th-w1 th-gw"><span class="th-grad">Jesus</span><span class="th-gu">Jesus</span></span> <span class="th-w th-w2">did</span> <span class="th-w th-w3">not</span> <span class="th-w th-w4">turn</span> <span class="th-w th-w5">him</span> <span class="th-w th-w6">back,</span></div>
+      <div class="th-ly" id="th-l2" style="top:512px"><span class="th-w th-w0">For</span> <span class="th-w th-w1">every</span> <span class="th-w th-w2">word</span> <span class="th-w th-w3">was</span> <span class="th-w th-w4">true.</span></div>
+      <div class="th-ly" id="th-l3" style="top:512px"><span class="th-w th-w0">Come,</span> <span class="th-w th-w1">all</span> <span class="th-w th-w2">who</span> <span class="th-w th-w3">weary,</span> <span class="th-w th-w4">all</span> <span class="th-w th-w5">who</span> <span class="th-w th-w6">stray,</span></div>
+      <div class="th-ref" id="th-l3-ref" style="top:600px">Matthew 11:28</div>
+      <div class="th-ly" id="th-l4" style="top:512px"><span class="th-w th-w0">Repent</span> <span class="th-w th-w1">and</span> <span class="th-w th-w2">look</span> <span class="th-w th-w3">to</span> <span class="th-w th-w4">Him,</span></div>
+      <div class="th-ref" id="th-l4-ref" style="top:600px">Acts 3:19</div>
+      <div class="th-ly" id="th-l5" style="top:512px"><span class="th-w th-w0">His</span> <span class="th-w th-w1">mercy</span> <span class="th-w th-w2">is</span> <span class="th-w th-w3">a</span> <span class="th-w th-w4">rushing</span> <span class="th-w th-w5">stream,</span></div>
+      <div class="th-ref" id="th-l5-ref" style="top:600px">Lamentations 3:22–23</div>
+      <div class="th-ly" id="th-l6" style="top:512px"><span class="th-w th-w0">Whose</span> <span class="th-w th-w1">grace</span> <span class="th-w th-w2">will</span> <span class="th-w th-w3">never</span> <span class="th-w th-w4">dim.</span></div>
+
+    </div>
+    <div data-hf-id="hf-uxjc" class="th-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = {"dur":21.548,"chips":[0.15,0.45,0.8],"drift":-420,"chipsOut":4.078,"ring":2.216,"say":[2.396,2.656,2.936,3.197,3.537,3.757],"gk":3.197,"groupUp":4.178,"groupOut":7.9,"stream0":12.463,"stream":[[0.212,347.661,620.043,3.277,1.295],[-0.599,250.512,1195.895,3.504,1.313],[0.218,276.326,967.747,3.34,0.394],[-0.407,251.521,1157.226,2.567,1.167],[0.058,351.229,342.684,3.414,0.984],[-0.408,329.885,319.585,3.902,0.463],[0.285,158.961,934.523,3.639,1.192],[-0.545,199.392,16.285,3.48,0.183],[-0.213,140.19,483.045,2.176,0.903],[-0.239,209.122,431.417,2.088,1.382],[0.229,208.435,546.688,4.969,1.14],[-0.491,269.21,1052.941,3.07,0.092],[0.745,259.018,915.955,2.337,1.095],[0.092,302.245,444.337,1.947,1.212],[0.608,279.238,1068.896,4.273,0.524],[0.21,286.488,89.432,3.278,1.319],[-0.145,293.604,1028.184,3.336,0.679],[0.446,257.943,584.121,3.592,0.778],[-0.321,255.258,419.974,3.44,0.665],[0.036,344.997,742.99,4.699,0.906],[-0.035,284.013,575.681,4.833,1.155],[0.111,241.675,1167.745,2.589,0.241],[-0.039,195.098,216.698,3.242,0.582],[0.175,275.603,870.459,4.527,0.417],[-0.468,293.619,1212.928,2.098,1.031],[0.411,304.86,870.205,1.728,1.293],[0.108,187.168,1015.642,1.694,0.152],[-0.082,296.62,430.667,3.57,1.194],[-0.414,298.576,143.858,4.324,1.39],[-0.53,160.316,215.634,2.803,0.299],[0.073,160.049,1162.767,4.355,0.412],[-0.2,253.001,994.87,3.982,0.55],[-0.05,191.315,811.671,4.44,0.879],[-0.052,154.313,1172.678,1.962,0.329],[0.121,259.626,545.193,2.345,0.404],[0.025,218.278,345.767,4.973,0.851],[-0.171,152.612,332.735,4.89,0.405],[-0.457,213.97,630.119,4.728,0.478],[-0.003,262.811,1158.361,4.724,0.667],[0.467,308.936,1096.412,4.226,0.331],[-0.086,160.267,483.446,4.497,1.208],[-0.13,232.513,394.767,4.255,0.559],[0.011,160.953,1039.126,3.667,0.785],[0.216,305.384,184.016,3.34,0.256],[0.523,197.977,58.51,1.919,0.338],[-0.365,277.757,899.23,4.839,1.233],[0.406,296.795,925.858,4.677,1.012],[-0.001,154.606,1076.299,3.699,0.45],[0.486,172.033,985,2.423,0.71],[0.324,155.431,671.651,2.367,1.274],[-0.289,354.134,393.646,2.112,0.762],[-0.286,155.835,1021.88,1.994,0.025],[0.069,281.114,891.098,4.75,0.181],[0.278,312.831,94.544,3.548,1.083],[0.502,291.966,935.6,4.119,0.409],[-0.663,244.736,952.891,2.187,0.601],[-0.821,351.758,582.854,2.61,1.393],[-0.347,304.722,402.259,2.931,0.796],[0.115,140.124,290.879,4.299,1.094],[0.151,171.963,1120.016,3.82,1.372],[0.484,179.818,209.401,3.07,0.657],[-0.231,225.297,513.253,3.477,1.338],[0.389,312.195,464.304,3.884,0.38],[-0.206,264.401,219.194,2.495,0.615],[0.265,258.974,413.017,4.29,0.056],[0.226,282.254,10.793,1.701,1.337],[-0.148,351.297,934.209,2.187,1.364],[-0.03,352.16,957.462,4.198,0.426],[-0.384,312.39,1136.94,2.412,0.187],[0.93,320.589,1193.909,3.388,1.134],[0.149,324.104,1074.741,2.964,1.217],[-0.296,185.54,1048.376,3.991,0.345],[-0.373,249.156,1022.064,3.85,0.565],[0.05,321.673,365.119,4.66,1.321],[-0.239,165.353,328.182,2.014,0.289],[0.021,279.771,768.261,1.969,0.949],[-0.017,329.85,266.467,4.07,1.039],[-0.856,308.643,555.796,4.746,0.434],[0.034,235.586,1239.099,3.55,0.839],[-0.683,285.977,1043.752,4.536,0.139],[0.124,330.776,859.492,2.592,1.031],[-0.292,328.512,665.101,3.468,0.586],[0.342,190.73,277.444,1.551,0.006],[-0.155,328.184,360.159,2.967,0.882],[0.046,349.424,168.433,4.535,0.276],[-0.289,228.567,386.764,1.829,0.32],[0.14,216.559,922.563,3.076,0.489],[0.475,249.81,864.725,4.017,1.086],[-0.504,303.495,967.503,2.252,1.035],[-0.33,276.433,977.012,4.009,1.286],[-0.098,244.438,750.439,2.086,0.612],[0.298,290.474,615.983,3.951,1.362],[0.266,224.94,292.475,4.562,1.312],[0.263,254.053,1202.123,4.305,0.466],[-0.109,204.747,620.212,4.706,0.843],[-0.119,284.573,353.401,2.558,0.466],[-0.188,199.857,907.341,3.864,0.384],[-0.104,223.942,404.892,3.541,0.75],[-0.361,141.355,51.66,3.499,0.695],[-0.101,228.37,943.977,2.421,1.28],[-0.64,249.08,791.359,2.748,0.681],[-0.16,238.589,57.202,2.41,1.004],[0.274,230.723,507.996,2.837,0.321],[0.104,207.681,763.858,2.498,0.061],[0.225,232.622,807.861,1.665,0.172],[-0.543,253.434,675.576,3.947,0.491],[0.505,332.671,999.049,3.959,0.423],[0.106,352.479,309.648,2.04,0.214],[0.144,228.695,829.318,4.453,0.657],[0.879,238.662,675.609,4.89,0.848],[0.072,322.868,25.516,3.858,1.289],[-0.042,212.717,768.278,1.961,0.438],[-0.281,184.087,920.386,3.492,1.032],[0.037,308.749,1025.281,2.091,0.608],[0.046,255.125,94.706,4.905,0.885],[-0.11,243.869,19.477,4.649,0.29],[0.205,265.593,102.927,3.753,0.578],[-0.371,294.584,861.651,4.529,1.358],[0.161,218.542,1054.551,2.927,0.294],[0.008,265.798,825.276,4.466,0.861],[0.46,323.702,841.99,2.679,1.272],[-0.652,240.721,570.155,4.249,0.648],[0.113,323.134,262.698,2.302,0.823],[-0.278,218.54,192.881,3.701,0.199],[-0.302,284.014,369.156,2.936,0.886],[-0.426,143.926,738.913,2.92,0.013],[0.392,311.147,1230.287,4.302,0.357],[0.013,223.803,928.259,3.844,1.126],[0.263,345.434,1235.228,2.588,0.255],[-0.061,179.803,1039.885,4.455,1.1],[0.111,239.714,731.629,4.881,0.806],[-0.067,310.862,1061.927,4.817,0.051],[0.324,326.895,510.875,2.679,0.948],[-0.001,258.979,655.591,3.541,0.65],[-0.144,236.729,1004.092,4.284,0.2],[-0.179,193.533,967.403,3.476,0.46],[-0.202,144.37,1098.137,2.476,0.041],[-0.414,231.838,179.819,2.868,0.558],[0.017,283.352,205.369,1.657,1.003],[0.302,345.514,1189.206,4.733,0.104],[0.077,313.393,365.14,2.759,0.593],[-0.265,151.123,1164.652,4.27,0.106],[0.358,194.521,899.973,4.506,0.799],[0.255,305.484,67.464,2.55,1.266],[0.244,344.115,230.816,2.011,1.19],[-0.194,263.266,584.796,4.312,1.254],[-0.378,255.765,542.517,2.919,1.045],[0.123,298.656,516.231,3.531,0.378],[-0.072,300.416,746.515,3.532,0.617],[-0.069,238.036,481.906,4.858,0.77],[-0.194,214.328,1085.386,3.943,1.254],[-0.156,184.182,638.229,4.629,0.772],[0.113,334.324,1055.956,2.203,0.979],[0.296,206.054,351.36,2.98,0.397],[0.558,174.726,462.189,4.567,1.1],[-0.174,285.998,1231.991,3.609,0.798],[0.264,231.734,69.476,2.106,0.318],[-0.281,197.53,85.676,4.349,1.239],[-0.214,230.402,692.932,2.075,0.85],[-0.183,142.413,652.078,4.488,0.439],[-0.713,247.782,266.595,3.351,1.134],[-0.406,155.021,241.055,4.583,0.755],[0.088,195.973,95.066,3.263,0.305],[-0.219,354.927,899.337,3.565,0.238],[-0.336,156.782,968.857,3.884,0.63],[-0.095,197.562,122.832,4.468,1.077],[-0.041,255.128,441.233,1.89,0.68],[0.421,183.629,143.273,3.894,0.937],[0.262,322.712,620.403,3.06,1.264],[0.035,302.45,1155.7,4.057,0.094],[-0.232,303.715,650.867,4.779,0.446],[0.84,320.17,1230.67,2.675,0.376],[0.806,291.23,1152.147,3.198,0.754],[-0.172,304.752,1085.997,2.462,0.255],[0.56,285.42,673.497,2.37,0.637],[-0.188,175.911,1136.077,3.209,0.874],[-0.236,306.713,375.964,1.878,0.579],[0.401,257.927,330.39,2.33,1.212],[-0.086,148.532,754.328,2.52,1.162],[0.278,164.625,1191.904,1.678,0.99],[0.242,219.753,894.057,4.843,0.884],[-0.682,158.273,412.976,3.804,0.955],[-0.421,209.618,668.149,3.39,0.985],[0.008,302.652,1085.826,4.219,0.175],[-0.271,255.669,656.189,3.493,0.986],[-0.445,340.91,1231.853,3.327,0.285],[0.166,159.239,1037.79,4.038,0.347],[-0.097,260.152,1164.521,1.548,0.961],[0.506,246.298,205.982,1.964,1.379],[-0.119,220.491,234.263,3.808,0.238],[-0.003,153.777,708.211,3.676,0.197],[-0.617,358.297,629.185,4.28,0.489],[-0.082,190.685,591.107,2.928,1.163],[-0.157,179.461,97.933,4.275,0.881],[0.277,334.771,747.235,4.313,1.046],[-0.19,144.47,34.079,3.501,0.907],[0.101,151.535,184.014,1.938,0.184],[0.094,247.024,374.555,3.365,0.541],[-0.291,302.546,717.787,2.133,0.619],[0.044,151.099,385.207,1.56,0.803],[0.35,142.967,640.034,3.148,0.505],[0.298,356.367,1256.059,2.974,0.925],[0.082,220.55,994.263,2.902,0.967],[-0.492,244.463,381.358,3.445,0.414],[0.249,261.704,876.148,3.472,0.54],[-0.357,325.778,95.035,1.631,1.321],[-0.703,217.956,985.992,3.542,0.009],[-0.127,353.385,1035.445,1.728,1.142],[-0.097,163.413,582.348,4.426,0.207],[-0.47,140.442,847.165,1.61,0.867]],"db":[-1.626,0.545,2.705,4.864,7.024,9.171,11.331,13.49,15.638,17.798,19.945],"lines":[{"id":"th-l0","in":0.075,"w":[0.495,1.015,1.355,1.556,1.956],"g":[false,false,false,false,false],"ref":null,"demote":null,"out":2.216,"up":92,"ds":0.8},{"id":"th-l1","in":4.178,"w":[4.598,4.838,5.358,5.638,5.878,6.239,6.439],"g":[false,true,false,false,false,false,false],"ref":null,"demote":6.579,"out":8.2,"up":92,"ds":0.8},{"id":"th-l2","in":6.579,"w":[6.699,7.139,7.499,7.8,8.02],"g":[false,false,false,false,false],"ref":null,"demote":8.2,"out":10.391,"up":92,"ds":0.8},{"id":"th-l3","in":8.2,"w":[8.32,8.7,8.88,9.141,9.841,9.981,10.141],"g":[false,false,false,false,false,false,false],"ref":8.5,"demote":10.391,"out":12.353,"up":92,"ds":0.8},{"id":"th-l4","in":10.391,"w":[10.562,11.122,11.302,11.662,12.103],"g":[false,false,false,false,false],"ref":10.691,"demote":12.353,"out":14.674,"up":92,"ds":0.8},{"id":"th-l5","in":12.353,"w":[12.663,12.883,13.604,13.804,13.984,14.424],"g":[false,false,false,false,false,false],"ref":12.653,"demote":14.674,"out":null,"up":92,"ds":0.8},{"id":"th-l6","in":14.674,"w":[14.844,15.045,15.325,15.605,17.766],"g":[false,false,false,false,false],"ref":null,"demote":null,"out":null,"up":92,"ds":0.8}]};
+      // ── shared lyric engine (stamped into every scene by tools/build.mjs) ──
+      const P = "th";
+      const UNSUNG = "#9CA3AF", SUNG = "#FFFFFF";
+      const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+      const smooth = (a, b, x) => { const u = clamp((x - a) / (b - a), 0, 1); return u * u * (3 - 2 * u); };
+      // the pulse after the last listed time (kick pulses): a 25 ms attack (spread over two frames, so a downbeat never
+      // lands as a one-frame flash), peak 1, then falling with time constant tau
+      function kick(t, list, tau) {
+        let b = -1e9;
+        for (const x of list) { if (x <= t) b = x; else break; }
+        const u = t - b, a = 0.025, up = a * Math.log(1 + tau / a);
+        return ((1 - Math.exp(-u / a)) * Math.exp(-u / tau)) / ((1 - Math.exp(-up / a)) * Math.exp(-up / tau));
+      }
+      // cut-the-curve UP seams: the entry continues the previous scene's upward exit
+      function seam(tl, dur, o) {
+        const st = "#" + P + "-stage";
+        if (o.entry) tl.fromTo(st, { y: 230, opacity: 0.35, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.34, ease: "power4.out" }, 0);
+        if (o.exit) {
+          tl.to(st, { y: -230, duration: 0.32, ease: "power4.in" }, dur - 0.32);
+          tl.to(st, { opacity: 0, filter: "blur(8px)", duration: 0.28, ease: "power2.in" }, dur - 0.28);
+        }
+      }
+      // one driver tween: every per-frame effect is a pure function of the scene's local time
+      function drive(tl, dur, fn) {
+        const d = { t: 0 };
+        fn(0);
+        tl.fromTo(d, { t: 0 }, { t: dur, duration: dur, ease: "none", onUpdate: () => fn(d.t) }, 0);
+      }
+      // the gradient drifts slowly through every declaration in the scene
+      function shimmer(tl, dur) {
+        tl.fromTo("#" + P + "-stage ." + P + "-grad", { backgroundPosition: "0% 50%" }, { backgroundPosition: "100% 50%", duration: dur, ease: "none" }, 0);
+      }
+      // verse stair: a line enters, lights word by word as it is sung, steps up and dims when the next arrives, then leaves.
+      // Ordered so no two lines cross: the top line leaves first (0.18 s early), the middle one steps up fast (power3.out),
+      // and the new one rises in 0.06 s behind it.
+      function verse(tl, lines) {
+        lines.forEach((L) => {
+          const el = "#" + L.id;
+          tl.fromTo(el, { autoAlpha: 0, y: 32 }, { autoAlpha: 1, y: 0, duration: 0.36, ease: "power3.out" }, L.in + 0.06);
+          L.w.forEach((t, k) => {
+            const w = el + " ." + P + "-w" + k;
+            if (L.g[k]) {
+              tl.fromTo(w + " ." + P + "-grad", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, t - 0.03);
+              tl.fromTo(w + " ." + P + "-gu", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power1.out" }, t - 0.03);
+            } else tl.fromTo(w, { color: UNSUNG }, { color: SUNG, duration: 0.12, ease: "power1.out" }, t - 0.03);
+          });
+          if (L.ref != null) tl.fromTo(el + "-ref", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "power2.out" }, L.ref);
+          if (L.demote != null) {
+            tl.to(el, { y: -L.up, scale: L.ds, opacity: 0.4, duration: 0.4, ease: "power3.out" }, L.demote);
+            if (L.ref != null) tl.to(el + "-ref", { autoAlpha: 0, duration: 0.16 }, L.demote - 0.08);
+          }
+          if (L.out != null) {
+            tl.to(el, { autoAlpha: 0, y: (L.demote != null ? -L.up : 0) - 36, duration: 0.28, ease: "power2.in" }, L.out - 0.18);
+            if (L.ref != null && L.demote == null) tl.to(el + "-ref", { autoAlpha: 0, duration: 0.25 }, L.out - 0.18);
+          }
+        });
+      }
+      // headline stair: each word arrives on its sung time; the line then steps up to the eyebrow as the next is sung
+      function heads(tl, lines) {
+        lines.forEach((L) => {
+          const el = "#" + L.id;
+          L.w.forEach((t, k) => {
+            const d = L.wd ? L.wd[k] : 0.34;
+            tl.fromTo(el + " ." + P + "-w" + k, { opacity: 0, y: L.rise, filter: "blur(12px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out" }, t - 0.06);
+          });
+          if (L.ref != null) {
+            tl.fromTo(el + "-ref", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.45, ease: "power2.out" }, L.ref);
+            if (L.refOut != null) tl.to(el + "-ref", { autoAlpha: 0, duration: 0.3 }, L.refOut); // chorus refs sit in their own slot and stay long enough to read
+          }
+          if (L.ghost != null) tl.fromTo(el + "-e", { opacity: 0 }, { opacity: 0.14, duration: L.gd, ease: "power1.out" }, L.ghost);
+          if (L.demote != null) {
+            // fast-out step up: the headline has cleared most of the centre before the next line's first word lands
+            tl.to(el, { y: L.dy, scale: L.ds, opacity: 0.62, duration: 0.45, ease: "power3.out" }, L.demote);
+            if (L.ghost != null) tl.to(el + "-e", { opacity: 0, duration: 0.18 }, L.demote - 0.12);
+          }
+          if (L.out != null) {
+            tl.to(el, { autoAlpha: 0, y: (L.demote != null ? L.dy : 0) - 50, duration: 0.25, ease: "power2.in" }, L.out);
+            if (L.demote == null) {
+              if (L.ghost != null) tl.to(el + "-e", { opacity: 0, duration: 0.3 }, L.out);
+            }
+          }
+        });
+      }
+      // a seeded star field: twinkle, bloom from an origin, gather toward a point; data rows [x, y, scale, base, period, phase]
+      function starField(sel, rows) {
+        const els = Array.from(document.querySelectorAll(sel));
+        return (t, o) => {
+          for (let i = 0; i < els.length; i++) {
+            const r = rows[i];
+            let a = r[3] * (0.62 + 0.38 * Math.sin((6.2832 * t) / r[4] + r[5]));
+            if (o.bloom) { const d = Math.hypot(r[0] - o.bloom.x, r[1] - o.bloom.y); a *= clamp((o.bloom.r - d) / 160, 0, 1); }
+            if (o.level != null) a *= o.level;
+            let x = r[0], y = r[1];
+            if (o.gather) { x += (o.gather.x - x) * o.gather.k; y += (o.gather.y - y) * o.gather.k; }
+            els[i].setAttribute("opacity", a.toFixed(3));
+            if (o.gather) els[i].setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") scale(" + r[2] + ")");
+          }
+        };
+      }
+      const tl = gsap.timeline({ paused: true });
+      const glow = document.querySelector("#th-glow");
+      const dots = Array.from(document.querySelectorAll("#th-stream circle"));
+      gsap.set("#th-group", { transformOrigin: "960px 440px" });
+
+      // "Thomas knelt and cried aloud": questions people still ask drift past, the last one his own
+      T.chips.forEach((t, i) => tl.fromTo("#th-ch" + i, { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.45, ease: "power3.out" }, t));
+      tl.fromTo("#th-row", { x: 0 }, { x: T.drift, duration: T.chipsOut + 0.5, ease: "none" }, 0);
+      tl.to("#th-chips", { autoAlpha: 0, y: -30, duration: 0.5, ease: "power2.in" }, T.chipsOut);
+      // the composer, empty, waiting
+      tl.fromTo("#th-ring", { autoAlpha: 0, scale: 0.94 }, { autoAlpha: 1, scale: 1, duration: 0.5, ease: "power3.out" }, T.ring);
+      tl.to("#th-ph", { autoAlpha: 0, duration: 0.18 }, T.say[0] - 0.2);
+      // "My Lord, my God, it's You!" fills it, word by word as sung; the Greek of John 20:28 beneath
+      T.say.forEach((t, k) => tl.fromTo("#th-say .th-w" + k, { opacity: 0, y: 30, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, ease: "power3.out" }, t - 0.06));
+      tl.fromTo("#th-gk", { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "power2.out" }, T.gk);
+      tl.fromTo("#th-ref", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5 }, T.gk + 0.3);
+      // the answer steps up as the verse goes on, and leaves before the invitation
+      // (the Greek and its reference move up with it at full size, so they stay readable above the 28 px floor)
+      tl.to("#th-group", { y: -230, scale: 0.6, opacity: 0.55, duration: 0.6, ease: "power3.inOut" }, T.groupUp);
+      tl.to("#th-small", { y: -296, duration: 0.6, ease: "power3.inOut" }, T.groupUp);
+      tl.to(["#th-group", "#th-small"], { autoAlpha: 0, y: "-=70", duration: 0.5, ease: "power2.in" }, T.groupOut);
+
+      verse(tl, T.lines);
+      shimmer(tl, T.dur);
+      // "His mercy is a rushing stream": light rises from below and keeps building into the final chorus
+      drive(tl, T.dur, (t) => {
+        const lv = smooth(T.stream0, T.stream0 + 2.5, t) * (0.55 + 0.45 * smooth(T.stream0 + 2.5, T.dur, t));
+        const k = kick(t, T.db, 0.3) * smooth(T.stream0, T.dur, t);
+        glow.style.opacity = (0.15 + 0.6 * lv + 0.2 * k).toFixed(3);
+        const spread = 220 + 520 * smooth(T.stream0, T.dur, t);
+        for (let i = 0; i < dots.length; i++) {
+          const d = T.stream[i]; // [u, speed, phase, r, delay]
+          const age = t - T.stream0 - d[4];
+          if (age < 0 || lv <= 0) { dots[i].setAttribute("opacity", "0"); continue; }
+          const y = 1120 - ((age * d[1] + d[2]) % 1260);
+          const x = 960 + d[0] * spread * (0.55 + 0.45 * (1 - y / 1080)) + 26 * Math.sin(age * 1.3 + d[2]);
+          dots[i].setAttribute("cx", x.toFixed(1));
+          dots[i].setAttribute("cy", y.toFixed(1));
+          dots[i].setAttribute("opacity", (lv * clamp((1120 - y) / 220, 0, 1) * clamp(y / 300, 0, 1)).toFixed(3));
+        }
+      });
+      seam(tl, T.dur, { entry: true, exit: true });
+      window.__timelines["thomas"] = tl;
+    })();
+  </script>
+</template>

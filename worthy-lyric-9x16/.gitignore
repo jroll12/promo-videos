@@ -1,0 +1,7 @@
+/.env*
+renders/
+build/stems/
+assets/music/*.wav
+previews/
+*.log
+build/check.json

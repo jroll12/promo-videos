@@ -1,0 +1,268 @@
+<template>
+  <style>
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/inter-greek-400-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/inter-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/inter-greek-500-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/inter-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/inter-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/inter-greek-600-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/inter-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Inter PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-greek-400-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-greek-600-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Noto Sans PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/outfit-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 500; src: url("assets/fonts/outfit-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/outfit-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    @font-face { font-family: "Outfit PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/outfit-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Noto Sans Arabic PV"; font-style: normal; font-weight: 400; src: url("assets/fonts/noto-sans-arabic-arabic-400-normal.woff2") format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1; }
+    @font-face { font-family: "Noto Sans Arabic PV"; font-style: normal; font-weight: 600; src: url("assets/fonts/noto-sans-arabic-arabic-600-normal.woff2") format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1; }
+    /* shared by every scene (stamped by tools/build.mjs; wl is the scene prefix, so ids and classes stay unique across the film) */
+    #root { position: absolute; inset: 0; overflow: hidden; background: #111827; }
+    #root * { box-sizing: border-box; }
+    .wl-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .wl-tex { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: url("assets/texture.png") 0 0 / 1920px 1080px no-repeat; pointer-events: none; }
+    /* the violet: lifted brand gradient (#4700F6 fails contrast at reading sizes), drawn into the glyphs */
+    .wl-grad { background-image: linear-gradient(90deg, #7137FF 0%, #B177FF 25%, #8B5CFF 50%, #B177FF 75%, #7137FF 100%); background-size: 200% 100%; background-position: 0% 50%; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+    /* verse lines: Inter, the line being sung lights word by word (gray to white; declarations gray to violet) */
+    .wl-ly { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font: 400 60px/72px "Inter PV"; color: #9CA3AF; transform-origin: 50% 50%; }
+    .wl-ly .wl-w { display: inline-block; }
+    .wl-gw { position: relative; font-weight: 600; }
+    .wl-gw .wl-grad { opacity: 0; }
+    .wl-gu { position: absolute; left: 0; top: 0; color: #9CA3AF; }
+    .wl-ref { position: absolute; left: 0; width: 1920px; text-align: center; font: 400 30px/36px "Inter PV"; letter-spacing: 0.02em; color: #9CA3AF; }
+    /* headlines: Outfit, declarations of who Jesus is */
+    .wl-hd { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font-family: "Outfit PV"; font-weight: 600; line-height: 1.04; color: #FFFFFF; transform-origin: 50% 50%; }
+    .wl-hd .wl-w { display: inline-block; }
+    .wl-glow { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(113, 55, 255, 0.36) 0%, rgba(113, 55, 255, 0.13) 46%, rgba(113, 55, 255, 0) 100%); }
+    .wl-scrim { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(17, 24, 39, 0.9) 0%, rgba(17, 24, 39, 0.7) 48%, rgba(17, 24, 39, 0) 100%); }
+    .wl-field { position: absolute; overflow: visible; }
+    /* verse line art: one stroke weight, one ink, drawn on as the line is sung (never filled); a wide faint copy is the glow */
+    /* Verse 3, half-time and gray only: the wall our sin built, brick by hairline brick, until "He rose" */
+    #wl-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
+    #wl-top { position: absolute; left: 360px; top: -520px; width: 1200px; height: 900px; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(229, 231, 235, 0.3) 0%, rgba(229, 231, 235, 0.1) 40%, rgba(229, 231, 235, 0) 72%); }
+    #wl-light { position: absolute; left: 160px; top: -60px; width: 1600px; height: 1200px; transform-origin: 50% 50%; background: linear-gradient(90deg, rgba(113, 55, 255, 0) 0%, rgba(113, 55, 255, 0.35) 30%, rgba(177, 119, 255, 0.75) 44%, rgba(244, 238, 255, 0.95) 50%, rgba(177, 119, 255, 0.75) 56%, rgba(113, 55, 255, 0.35) 70%, rgba(113, 55, 255, 0) 100%); }
+    .wl-half { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .wl-b { position: absolute; width: 150px; height: 60px; border-radius: 6px; background: #1A2332; box-shadow: inset 0 0 0 2px #4B5563; }
+    #wl-crack { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    #wl-crack path { fill: none; stroke: #B177FF; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+    #wl-dark { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #05070C; opacity: 0; }
+    #wl-scrim { left: 160px; top: 300px; width: 1600px; height: 520px; }
+  </style>
+  <div data-hf-id="hf-7lsv" id="root" data-composition-id="wall" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-6t5e" id="wl-stage" class="wl-stage">
+      <div data-hf-id="hf-33fa" id="wl-cam">
+        <div data-hf-id="hf-9d72" id="wl-top"></div>
+        <div data-hf-id="hf-76zr" id="wl-light"></div>
+        <div data-hf-id="hf-eju4" id="wl-left" class="wl-half"><div class="wl-b" id="wl-b0" style="left:-40px;top:1016px"></div><div class="wl-b" id="wl-b1" style="left:118px;top:1016px"></div><div class="wl-b" id="wl-b2" style="left:276px;top:1016px"></div><div class="wl-b" id="wl-b3" style="left:434px;top:1016px"></div>
+        <div class="wl-b" id="wl-b4" style="left:592px;top:1016px"></div><div class="wl-b" id="wl-b5" style="left:750px;top:1016px"></div><div class="wl-b" id="wl-b6" style="left:-119px;top:948px"></div><div class="wl-b" id="wl-b7" style="left:39px;top:948px"></div>
+        <div class="wl-b" id="wl-b8" style="left:197px;top:948px"></div><div class="wl-b" id="wl-b9" style="left:355px;top:948px"></div><div class="wl-b" id="wl-b10" style="left:513px;top:948px"></div><div class="wl-b" id="wl-b11" style="left:671px;top:948px"></div>
+        <div class="wl-b" id="wl-b12" style="left:829px;top:948px"></div><div class="wl-b" id="wl-b13" style="left:-40px;top:880px"></div><div class="wl-b" id="wl-b14" style="left:118px;top:880px"></div><div class="wl-b" id="wl-b15" style="left:276px;top:880px"></div>
+        <div class="wl-b" id="wl-b16" style="left:434px;top:880px"></div><div class="wl-b" id="wl-b17" style="left:592px;top:880px"></div><div class="wl-b" id="wl-b18" style="left:750px;top:880px"></div><div class="wl-b" id="wl-b19" style="left:-119px;top:812px"></div>
+        <div class="wl-b" id="wl-b20" style="left:39px;top:812px"></div><div class="wl-b" id="wl-b21" style="left:197px;top:812px"></div><div class="wl-b" id="wl-b22" style="left:355px;top:812px"></div><div class="wl-b" id="wl-b23" style="left:513px;top:812px"></div>
+        <div class="wl-b" id="wl-b24" style="left:671px;top:812px"></div><div class="wl-b" id="wl-b25" style="left:829px;top:812px"></div><div class="wl-b" id="wl-b26" style="left:-40px;top:744px"></div><div class="wl-b" id="wl-b27" style="left:118px;top:744px"></div>
+        <div class="wl-b" id="wl-b28" style="left:276px;top:744px"></div><div class="wl-b" id="wl-b29" style="left:434px;top:744px"></div><div class="wl-b" id="wl-b30" style="left:592px;top:744px"></div><div class="wl-b" id="wl-b31" style="left:750px;top:744px"></div>
+        <div class="wl-b" id="wl-b32" style="left:-119px;top:676px"></div><div class="wl-b" id="wl-b33" style="left:39px;top:676px"></div><div class="wl-b" id="wl-b34" style="left:197px;top:676px"></div><div class="wl-b" id="wl-b35" style="left:355px;top:676px"></div>
+        <div class="wl-b" id="wl-b36" style="left:513px;top:676px"></div><div class="wl-b" id="wl-b37" style="left:671px;top:676px"></div><div class="wl-b" id="wl-b38" style="left:829px;top:676px"></div><div class="wl-b" id="wl-b39" style="left:-40px;top:608px"></div>
+        <div class="wl-b" id="wl-b40" style="left:118px;top:608px"></div><div class="wl-b" id="wl-b41" style="left:276px;top:608px"></div><div class="wl-b" id="wl-b42" style="left:434px;top:608px"></div><div class="wl-b" id="wl-b43" style="left:592px;top:608px"></div>
+        <div class="wl-b" id="wl-b44" style="left:750px;top:608px"></div><div class="wl-b" id="wl-b45" style="left:-119px;top:540px"></div><div class="wl-b" id="wl-b46" style="left:39px;top:540px"></div><div class="wl-b" id="wl-b47" style="left:197px;top:540px"></div>
+        <div class="wl-b" id="wl-b48" style="left:355px;top:540px"></div><div class="wl-b" id="wl-b49" style="left:513px;top:540px"></div><div class="wl-b" id="wl-b50" style="left:671px;top:540px"></div><div class="wl-b" id="wl-b51" style="left:829px;top:540px"></div>
+        <div class="wl-b" id="wl-b52" style="left:-40px;top:472px"></div><div class="wl-b" id="wl-b53" style="left:118px;top:472px"></div><div class="wl-b" id="wl-b54" style="left:276px;top:472px"></div><div class="wl-b" id="wl-b55" style="left:434px;top:472px"></div>
+        <div class="wl-b" id="wl-b56" style="left:592px;top:472px"></div><div class="wl-b" id="wl-b57" style="left:750px;top:472px"></div><div class="wl-b" id="wl-b58" style="left:-119px;top:404px"></div><div class="wl-b" id="wl-b59" style="left:39px;top:404px"></div>
+        <div class="wl-b" id="wl-b60" style="left:197px;top:404px"></div><div class="wl-b" id="wl-b61" style="left:355px;top:404px"></div><div class="wl-b" id="wl-b62" style="left:513px;top:404px"></div><div class="wl-b" id="wl-b63" style="left:671px;top:404px"></div>
+        <div class="wl-b" id="wl-b64" style="left:829px;top:404px"></div><div class="wl-b" id="wl-b65" style="left:-40px;top:336px"></div><div class="wl-b" id="wl-b66" style="left:118px;top:336px"></div><div class="wl-b" id="wl-b67" style="left:276px;top:336px"></div>
+        <div class="wl-b" id="wl-b68" style="left:434px;top:336px"></div><div class="wl-b" id="wl-b69" style="left:592px;top:336px"></div><div class="wl-b" id="wl-b70" style="left:750px;top:336px"></div><div class="wl-b" id="wl-b71" style="left:-119px;top:268px"></div>
+        <div class="wl-b" id="wl-b72" style="left:39px;top:268px"></div><div class="wl-b" id="wl-b73" style="left:197px;top:268px"></div><div class="wl-b" id="wl-b74" style="left:355px;top:268px"></div><div class="wl-b" id="wl-b75" style="left:513px;top:268px"></div>
+        <div class="wl-b" id="wl-b76" style="left:671px;top:268px"></div><div class="wl-b" id="wl-b77" style="left:829px;top:268px"></div><div class="wl-b" id="wl-b78" style="left:-40px;top:200px"></div><div class="wl-b" id="wl-b79" style="left:118px;top:200px"></div>
+        <div class="wl-b" id="wl-b80" style="left:276px;top:200px"></div><div class="wl-b" id="wl-b81" style="left:434px;top:200px"></div><div class="wl-b" id="wl-b82" style="left:592px;top:200px"></div><div class="wl-b" id="wl-b83" style="left:750px;top:200px"></div>
+        <div class="wl-b" id="wl-b84" style="left:-119px;top:132px"></div><div class="wl-b" id="wl-b85" style="left:39px;top:132px"></div><div class="wl-b" id="wl-b86" style="left:197px;top:132px"></div><div class="wl-b" id="wl-b87" style="left:355px;top:132px"></div>
+        <div class="wl-b" id="wl-b88" style="left:513px;top:132px"></div><div class="wl-b" id="wl-b89" style="left:671px;top:132px"></div><div class="wl-b" id="wl-b90" style="left:829px;top:132px"></div><div class="wl-b" id="wl-b91" style="left:-40px;top:64px"></div>
+        <div class="wl-b" id="wl-b92" style="left:118px;top:64px"></div><div class="wl-b" id="wl-b93" style="left:276px;top:64px"></div><div class="wl-b" id="wl-b94" style="left:434px;top:64px"></div><div class="wl-b" id="wl-b95" style="left:592px;top:64px"></div>
+        <div class="wl-b" id="wl-b96" style="left:750px;top:64px"></div><div class="wl-b" id="wl-b97" style="left:-119px;top:-4px"></div><div class="wl-b" id="wl-b98" style="left:39px;top:-4px"></div><div class="wl-b" id="wl-b99" style="left:197px;top:-4px"></div>
+        <div class="wl-b" id="wl-b100" style="left:355px;top:-4px"></div><div class="wl-b" id="wl-b101" style="left:513px;top:-4px"></div><div class="wl-b" id="wl-b102" style="left:671px;top:-4px"></div><div class="wl-b" id="wl-b103" style="left:829px;top:-4px"></div></div>
+        <div data-hf-id="hf-qvur" id="wl-right" class="wl-half"><div class="wl-b" id="wl-b104" style="left:908px;top:1016px"></div><div class="wl-b" id="wl-b105" style="left:1066px;top:1016px"></div><div class="wl-b" id="wl-b106" style="left:1224px;top:1016px"></div><div class="wl-b" id="wl-b107" style="left:1382px;top:1016px"></div>
+        <div class="wl-b" id="wl-b108" style="left:1540px;top:1016px"></div><div class="wl-b" id="wl-b109" style="left:1698px;top:1016px"></div><div class="wl-b" id="wl-b110" style="left:1856px;top:1016px"></div><div class="wl-b" id="wl-b111" style="left:987px;top:948px"></div>
+        <div class="wl-b" id="wl-b112" style="left:1145px;top:948px"></div><div class="wl-b" id="wl-b113" style="left:1303px;top:948px"></div><div class="wl-b" id="wl-b114" style="left:1461px;top:948px"></div><div class="wl-b" id="wl-b115" style="left:1619px;top:948px"></div>
+        <div class="wl-b" id="wl-b116" style="left:1777px;top:948px"></div><div class="wl-b" id="wl-b117" style="left:1935px;top:948px"></div><div class="wl-b" id="wl-b118" style="left:908px;top:880px"></div><div class="wl-b" id="wl-b119" style="left:1066px;top:880px"></div>
+        <div class="wl-b" id="wl-b120" style="left:1224px;top:880px"></div><div class="wl-b" id="wl-b121" style="left:1382px;top:880px"></div><div class="wl-b" id="wl-b122" style="left:1540px;top:880px"></div><div class="wl-b" id="wl-b123" style="left:1698px;top:880px"></div>
+        <div class="wl-b" id="wl-b124" style="left:1856px;top:880px"></div><div class="wl-b" id="wl-b125" style="left:987px;top:812px"></div><div class="wl-b" id="wl-b126" style="left:1145px;top:812px"></div><div class="wl-b" id="wl-b127" style="left:1303px;top:812px"></div>
+        <div class="wl-b" id="wl-b128" style="left:1461px;top:812px"></div><div class="wl-b" id="wl-b129" style="left:1619px;top:812px"></div><div class="wl-b" id="wl-b130" style="left:1777px;top:812px"></div><div class="wl-b" id="wl-b131" style="left:1935px;top:812px"></div>
+        <div class="wl-b" id="wl-b132" style="left:908px;top:744px"></div><div class="wl-b" id="wl-b133" style="left:1066px;top:744px"></div><div class="wl-b" id="wl-b134" style="left:1224px;top:744px"></div><div class="wl-b" id="wl-b135" style="left:1382px;top:744px"></div>
+        <div class="wl-b" id="wl-b136" style="left:1540px;top:744px"></div><div class="wl-b" id="wl-b137" style="left:1698px;top:744px"></div><div class="wl-b" id="wl-b138" style="left:1856px;top:744px"></div><div class="wl-b" id="wl-b139" style="left:987px;top:676px"></div>
+        <div class="wl-b" id="wl-b140" style="left:1145px;top:676px"></div><div class="wl-b" id="wl-b141" style="left:1303px;top:676px"></div><div class="wl-b" id="wl-b142" style="left:1461px;top:676px"></div><div class="wl-b" id="wl-b143" style="left:1619px;top:676px"></div>
+        <div class="wl-b" id="wl-b144" style="left:1777px;top:676px"></div><div class="wl-b" id="wl-b145" style="left:1935px;top:676px"></div><div class="wl-b" id="wl-b146" style="left:908px;top:608px"></div><div class="wl-b" id="wl-b147" style="left:1066px;top:608px"></div>
+        <div class="wl-b" id="wl-b148" style="left:1224px;top:608px"></div><div class="wl-b" id="wl-b149" style="left:1382px;top:608px"></div><div class="wl-b" id="wl-b150" style="left:1540px;top:608px"></div><div class="wl-b" id="wl-b151" style="left:1698px;top:608px"></div>
+        <div class="wl-b" id="wl-b152" style="left:1856px;top:608px"></div><div class="wl-b" id="wl-b153" style="left:987px;top:540px"></div><div class="wl-b" id="wl-b154" style="left:1145px;top:540px"></div><div class="wl-b" id="wl-b155" style="left:1303px;top:540px"></div>
+        <div class="wl-b" id="wl-b156" style="left:1461px;top:540px"></div><div class="wl-b" id="wl-b157" style="left:1619px;top:540px"></div><div class="wl-b" id="wl-b158" style="left:1777px;top:540px"></div><div class="wl-b" id="wl-b159" style="left:1935px;top:540px"></div>
+        <div class="wl-b" id="wl-b160" style="left:908px;top:472px"></div><div class="wl-b" id="wl-b161" style="left:1066px;top:472px"></div><div class="wl-b" id="wl-b162" style="left:1224px;top:472px"></div><div class="wl-b" id="wl-b163" style="left:1382px;top:472px"></div>
+        <div class="wl-b" id="wl-b164" style="left:1540px;top:472px"></div><div class="wl-b" id="wl-b165" style="left:1698px;top:472px"></div><div class="wl-b" id="wl-b166" style="left:1856px;top:472px"></div><div class="wl-b" id="wl-b167" style="left:987px;top:404px"></div>
+        <div class="wl-b" id="wl-b168" style="left:1145px;top:404px"></div><div class="wl-b" id="wl-b169" style="left:1303px;top:404px"></div><div class="wl-b" id="wl-b170" style="left:1461px;top:404px"></div><div class="wl-b" id="wl-b171" style="left:1619px;top:404px"></div>
+        <div class="wl-b" id="wl-b172" style="left:1777px;top:404px"></div><div class="wl-b" id="wl-b173" style="left:1935px;top:404px"></div><div class="wl-b" id="wl-b174" style="left:908px;top:336px"></div><div class="wl-b" id="wl-b175" style="left:1066px;top:336px"></div>
+        <div class="wl-b" id="wl-b176" style="left:1224px;top:336px"></div><div class="wl-b" id="wl-b177" style="left:1382px;top:336px"></div><div class="wl-b" id="wl-b178" style="left:1540px;top:336px"></div><div class="wl-b" id="wl-b179" style="left:1698px;top:336px"></div>
+        <div class="wl-b" id="wl-b180" style="left:1856px;top:336px"></div><div class="wl-b" id="wl-b181" style="left:987px;top:268px"></div><div class="wl-b" id="wl-b182" style="left:1145px;top:268px"></div><div class="wl-b" id="wl-b183" style="left:1303px;top:268px"></div>
+        <div class="wl-b" id="wl-b184" style="left:1461px;top:268px"></div><div class="wl-b" id="wl-b185" style="left:1619px;top:268px"></div><div class="wl-b" id="wl-b186" style="left:1777px;top:268px"></div><div class="wl-b" id="wl-b187" style="left:1935px;top:268px"></div>
+        <div class="wl-b" id="wl-b188" style="left:908px;top:200px"></div><div class="wl-b" id="wl-b189" style="left:1066px;top:200px"></div><div class="wl-b" id="wl-b190" style="left:1224px;top:200px"></div><div class="wl-b" id="wl-b191" style="left:1382px;top:200px"></div>
+        <div class="wl-b" id="wl-b192" style="left:1540px;top:200px"></div><div class="wl-b" id="wl-b193" style="left:1698px;top:200px"></div><div class="wl-b" id="wl-b194" style="left:1856px;top:200px"></div><div class="wl-b" id="wl-b195" style="left:987px;top:132px"></div>
+        <div class="wl-b" id="wl-b196" style="left:1145px;top:132px"></div><div class="wl-b" id="wl-b197" style="left:1303px;top:132px"></div><div class="wl-b" id="wl-b198" style="left:1461px;top:132px"></div><div class="wl-b" id="wl-b199" style="left:1619px;top:132px"></div>
+        <div class="wl-b" id="wl-b200" style="left:1777px;top:132px"></div><div class="wl-b" id="wl-b201" style="left:1935px;top:132px"></div><div class="wl-b" id="wl-b202" style="left:908px;top:64px"></div><div class="wl-b" id="wl-b203" style="left:1066px;top:64px"></div>
+        <div class="wl-b" id="wl-b204" style="left:1224px;top:64px"></div><div class="wl-b" id="wl-b205" style="left:1382px;top:64px"></div><div class="wl-b" id="wl-b206" style="left:1540px;top:64px"></div><div class="wl-b" id="wl-b207" style="left:1698px;top:64px"></div>
+        <div class="wl-b" id="wl-b208" style="left:1856px;top:64px"></div><div class="wl-b" id="wl-b209" style="left:987px;top:-4px"></div><div class="wl-b" id="wl-b210" style="left:1145px;top:-4px"></div><div class="wl-b" id="wl-b211" style="left:1303px;top:-4px"></div>
+        <div class="wl-b" id="wl-b212" style="left:1461px;top:-4px"></div><div class="wl-b" id="wl-b213" style="left:1619px;top:-4px"></div><div class="wl-b" id="wl-b214" style="left:1777px;top:-4px"></div><div class="wl-b" id="wl-b215" style="left:1935px;top:-4px"></div></div>
+        <svg data-hf-id="hf-cuxh" id="wl-crack" viewBox="0 0 1920 1080" data-layout-ignore><path data-hf-id="hf-t77y" id="wl-path" pathLength="1" d="M 983 -12 V 60 H 904 V 128 H 983 V 196 H 904 V 264 H 983 V 332 H 904 V 400 H 983 V 468 H 904 V 536 H 983 V 604 H 904 V 672 H 983 V 740 H 904 V 808 H 983 V 876 H 904 V 944 H 983 V 1012 H 904 V 1080 V 1090" /></svg>
+      </div>
+      <div data-hf-id="hf-55eh" id="wl-dark"></div>
+      <div data-hf-id="hf-ztke" id="wl-scrim" class="wl-scrim"></div>
+            <div class="wl-ly" id="wl-l0" style="top:512px"><span class="wl-w wl-w0">We</span> <span class="wl-w wl-w1">could</span> <span class="wl-w wl-w2">not</span> <span class="wl-w wl-w3">climb</span> <span class="wl-w wl-w4">to</span> <span class="wl-w wl-w5">reach</span> <span class="wl-w wl-w6">His</span> <span class="wl-w wl-w7">throne,</span></div>
+      <div class="wl-ly" id="wl-l1" style="top:512px"><span class="wl-w wl-w0">Our</span> <span class="wl-w wl-w1">sin</span> <span class="wl-w wl-w2">had</span> <span class="wl-w wl-w3">built</span> <span class="wl-w wl-w4">a</span> <span class="wl-w wl-w5">wall,</span></div>
+      <div class="wl-ref" id="wl-l1-ref" style="top:600px">Isaiah 59:2</div>
+      <div class="wl-ly" id="wl-l2" style="top:512px"><span class="wl-w wl-w0">For</span> <span class="wl-w wl-w1">holy</span> <span class="wl-w wl-w2">God</span> <span class="wl-w wl-w3">must</span> <span class="wl-w wl-w4">judge</span> <span class="wl-w wl-w5">all</span> <span class="wl-w wl-w6">wrong,</span></div>
+      <div class="wl-ly" id="wl-l3" style="top:512px"><span class="wl-w wl-w0">And</span> <span class="wl-w wl-w1">we</span> <span class="wl-w wl-w2">have</span> <span class="wl-w wl-w3">sinned,</span> <span class="wl-w wl-w4">each</span> <span class="wl-w wl-w5">one,</span> <span class="wl-w wl-w6">each</span> <span class="wl-w wl-w7">all.</span></div>
+      <div class="wl-ref" id="wl-l3-ref" style="top:600px">Romans 3:23</div>
+      <div class="wl-ly" id="wl-l4" style="top:512px"><span class="wl-w wl-w0">But</span> <span class="wl-w wl-w1">Jesus</span> <span class="wl-w wl-w2">lived</span> <span class="wl-w wl-w3">the</span> <span class="wl-w wl-w4">life</span> <span class="wl-w wl-w5">we</span> <span class="wl-w wl-w6">couldn't,</span></div>
+      <div class="wl-ly" id="wl-l5" style="top:512px"><span class="wl-w wl-w0">He</span> <span class="wl-w wl-w1">bore</span> <span class="wl-w wl-w2">the</span> <span class="wl-w wl-w3">wrath</span> <span class="wl-w wl-w4">we</span> <span class="wl-w wl-w5">earned,</span></div>
+      <div class="wl-ref" id="wl-l5-ref" style="top:600px">2 Corinthians 5:21</div>
+      <div class="wl-ly" id="wl-l6" style="top:512px"><span class="wl-w wl-w0">He</span> <span class="wl-w wl-w1">died,</span> <span class="wl-w wl-w2">was</span> <span class="wl-w wl-w3">buried,</span> <span class="wl-w wl-w4">and</span> <span class="wl-w wl-w5 wl-gw"><span class="wl-grad">He</span><span class="wl-gu">He</span></span> <span class="wl-w wl-w6 wl-gw"><span class="wl-grad">rose,</span><span class="wl-gu">rose,</span></span></div>
+      <div class="wl-ref" id="wl-l6-ref" style="top:600px">1 Corinthians 15:3–4</div>
+      <div class="wl-ly" id="wl-l7" style="top:512px"><span class="wl-w wl-w0">And</span> <span class="wl-w wl-w1">now</span> <span class="wl-w wl-w2">the</span> <span class="wl-w wl-w3">way</span> <span class="wl-w wl-w4">has</span> <span class="wl-w wl-w5">turned.</span></div>
+
+    </div>
+    <div data-hf-id="hf-m3rp" class="wl-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = {"dur":31.545,"bricks":[5.885,6.081,5.931,6.146,5.78,6.047,6.525,6.687,6.279,6.706,6.555,6.394,6.592,7.115,6.898,7.167,6.92,7.22,7.234,7.596,7.805,7.637,7.754,7.779,7.846,7.823,8.097,8.006,7.965,8.139,7.988,8.087,8.764,8.583,8.556,8.576,8.765,8.581,8.865,9.877,9.883,10.088,9.712,9.929,10.096,10.793,10.879,10.702,10.372,10.436,10.586,10.566,11.446,11.208,11.361,11.72,11.5,11.52,12.042,12.206,11.97,12.206,12.422,12.258,11.97,13.018,12.708,12.762,12.741,12.747,12.989,13.566,14.013,13.98,13.941,13.587,13.674,13.409,14.43,14.558,14.633,14.389,14.399,14.363,15.226,15.407,15.143,15.214,15.443,15.01,15.542,16.252,16.416,16.257,16.422,15.815,16.034,16.681,17.013,16.878,16.841,16.913,16.614,16.613,5.745,6.146,5.765,5.833,6.141,5.788,5.927,6.447,6.418,6.43,6.609,6.375,6.701,6.311,7.295,7.113,6.969,7.173,7.177,7.003,7.2,7.792,7.841,7.552,7.832,7.801,7.833,7.626,8.059,8.082,8.408,8.243,7.972,8.026,8.184,8.631,8.709,8.563,8.766,8.693,8.644,8.51,9.722,9.498,10.016,10.002,9.941,10.111,10.012,10.816,10.456,10.559,10.788,10.395,10.81,10.569,11.168,11.372,11.656,11.677,11.526,11.167,11.65,12.06,12.314,12.182,12.147,12.277,12.313,12.051,13.293,13.044,13.299,13.096,12.859,12.908,13.246,13.934,13.583,13.453,13.606,13.607,13.89,13.445,14.68,14.364,14.786,14.752,14.742,14.519,14.76,15.305,15.383,15.013,15.426,15.616,15.53,15.508,16.184,16.169,16.432,15.927,15.978,16.142,16.415,17.069,17.24,16.787,17.212,17.061,16.681,16.683],"push1":17.811,"wrath":20.912,"died":22.814,"buried":23.354,"rose":24.435,"open0":25.515,"open1":31.145,"lines":[{"id":"wl-l0","in":0.339,"w":[0.759,0.999,1.319,1.58,2.46,2.74,3.181,3.481],"g":[false,false,false,false,false,false,false,false],"ref":null,"demote":5.302,"out":9.065,"up":92,"ds":0.8},{"id":"wl-l1","in":5.302,"w":[5.722,5.922,6.503,7.063,7.624,7.804],"g":[false,false,false,false,false,false],"ref":5.602,"demote":9.065,"out":12.947,"up":92,"ds":0.8},{"id":"wl-l2","in":9.065,"w":[9.485,9.785,10.325,11.106,11.406,12.107,12.207],"g":[false,false,false,false,false,false,false],"ref":null,"demote":12.947,"out":17.791,"up":92,"ds":0.8},{"id":"wl-l3","in":12.947,"w":[13.367,13.608,13.868,14.368,15.109,15.829,16.249,16.83],"g":[false,false,false,false,false,false,false,false],"ref":13.247,"demote":17.791,"out":20.492,"up":92,"ds":0.8},{"id":"wl-l4","in":17.791,"w":[18.211,18.491,19.051,19.351,19.471,19.872,20.072],"g":[false,false,false,false,false,false,false],"ref":null,"demote":20.492,"out":22.494,"up":92,"ds":0.8},{"id":"wl-l5","in":20.492,"w":[20.912,21.173,21.473,21.593,22.013,22.373],"g":[false,false,false,false,false,false],"ref":20.792,"demote":22.494,"out":24.675,"up":92,"ds":0.8},{"id":"wl-l6","in":22.494,"w":[22.614,22.814,23.134,23.354,24.075,24.235,24.435],"g":[false,false,false,false,false,true,true],"ref":22.794,"demote":24.675,"out":null,"up":92,"ds":0.8},{"id":"wl-l7","in":24.675,"w":[24.795,24.995,25.275,25.515,26.656,27.697],"g":[false,false,false,false,false,false],"ref":null,"demote":null,"out":null,"up":92,"ds":0.8}]};
+      // ── shared lyric engine (stamped into every scene by tools/build.mjs) ──
+      const P = "wl";
+      const UNSUNG = "#9CA3AF", SUNG = "#FFFFFF";
+      const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+      const smooth = (a, b, x) => { const u = clamp((x - a) / (b - a), 0, 1); return u * u * (3 - 2 * u); };
+      // the pulse after the last listed time (kick pulses): a 25 ms attack (spread over two frames, so a downbeat never
+      // lands as a one-frame flash), peak 1, then falling with time constant tau
+      function kick(t, list, tau) {
+        let b = -1e9;
+        for (const x of list) { if (x <= t) b = x; else break; }
+        const u = t - b, a = 0.025, up = a * Math.log(1 + tau / a);
+        return ((1 - Math.exp(-u / a)) * Math.exp(-u / tau)) / ((1 - Math.exp(-up / a)) * Math.exp(-up / tau));
+      }
+      // cut-the-curve UP seams: the entry continues the previous scene's upward exit
+      function seam(tl, dur, o) {
+        const st = "#" + P + "-stage";
+        if (o.entry) tl.fromTo(st, { y: 230, opacity: 0.35, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.34, ease: "power4.out" }, 0);
+        if (o.exit) {
+          tl.to(st, { y: -230, duration: 0.32, ease: "power4.in" }, dur - 0.32);
+          tl.to(st, { opacity: 0, filter: "blur(8px)", duration: 0.28, ease: "power2.in" }, dur - 0.28);
+        }
+      }
+      // one driver tween: every per-frame effect is a pure function of the scene's local time
+      function drive(tl, dur, fn) {
+        const d = { t: 0 };
+        fn(0);
+        tl.fromTo(d, { t: 0 }, { t: dur, duration: dur, ease: "none", onUpdate: () => fn(d.t) }, 0);
+      }
+      // the gradient drifts slowly through every declaration in the scene
+      function shimmer(tl, dur) {
+        tl.fromTo("#" + P + "-stage ." + P + "-grad", { backgroundPosition: "0% 50%" }, { backgroundPosition: "100% 50%", duration: dur, ease: "none" }, 0);
+      }
+      // verse stair: a line enters, lights word by word as it is sung, steps up and dims when the next arrives, then leaves.
+      // Ordered so no two lines cross: the top line leaves first (0.18 s early), the middle one steps up fast (power3.out),
+      // and the new one rises in 0.06 s behind it.
+      function verse(tl, lines) {
+        lines.forEach((L) => {
+          const el = "#" + L.id;
+          tl.fromTo(el, { autoAlpha: 0, y: 32 }, { autoAlpha: 1, y: 0, duration: 0.36, ease: "power3.out" }, L.in + 0.06);
+          L.w.forEach((t, k) => {
+            const w = el + " ." + P + "-w" + k;
+            if (L.g[k]) {
+              tl.fromTo(w + " ." + P + "-grad", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, t - 0.03);
+              tl.fromTo(w + " ." + P + "-gu", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power1.out" }, t - 0.03);
+            } else tl.fromTo(w, { color: UNSUNG }, { color: SUNG, duration: 0.12, ease: "power1.out" }, t - 0.03);
+          });
+          if (L.ref != null) tl.fromTo(el + "-ref", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "power2.out" }, L.ref);
+          if (L.demote != null) {
+            tl.to(el, { y: -L.up, scale: L.ds, opacity: 0.4, duration: 0.4, ease: "power3.out" }, L.demote);
+            if (L.ref != null) tl.to(el + "-ref", { autoAlpha: 0, duration: 0.16 }, L.demote - 0.08);
+          }
+          if (L.out != null) {
+            tl.to(el, { autoAlpha: 0, y: (L.demote != null ? -L.up : 0) - 36, duration: 0.28, ease: "power2.in" }, L.out - 0.18);
+            if (L.ref != null && L.demote == null) tl.to(el + "-ref", { autoAlpha: 0, duration: 0.25 }, L.out - 0.18);
+          }
+        });
+      }
+      // headline stair: each word arrives on its sung time; the line then steps up to the eyebrow as the next is sung
+      function heads(tl, lines) {
+        lines.forEach((L) => {
+          const el = "#" + L.id;
+          L.w.forEach((t, k) => {
+            const d = L.wd ? L.wd[k] : 0.34;
+            tl.fromTo(el + " ." + P + "-w" + k, { opacity: 0, y: L.rise, filter: "blur(12px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out" }, t - 0.06);
+          });
+          if (L.ref != null) {
+            tl.fromTo(el + "-ref", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.45, ease: "power2.out" }, L.ref);
+            if (L.refOut != null) tl.to(el + "-ref", { autoAlpha: 0, duration: 0.3 }, L.refOut); // chorus refs sit in their own slot and stay long enough to read
+          }
+          if (L.ghost != null) tl.fromTo(el + "-e", { opacity: 0 }, { opacity: 0.14, duration: L.gd, ease: "power1.out" }, L.ghost);
+          if (L.demote != null) {
+            // fast-out step up: the headline has cleared most of the centre before the next line's first word lands
+            tl.to(el, { y: L.dy, scale: L.ds, opacity: 0.62, duration: 0.45, ease: "power3.out" }, L.demote);
+            if (L.ghost != null) tl.to(el + "-e", { opacity: 0, duration: 0.18 }, L.demote - 0.12);
+          }
+          if (L.out != null) {
+            tl.to(el, { autoAlpha: 0, y: (L.demote != null ? L.dy : 0) - 50, duration: 0.25, ease: "power2.in" }, L.out);
+            if (L.demote == null) {
+              if (L.ghost != null) tl.to(el + "-e", { opacity: 0, duration: 0.3 }, L.out);
+            }
+          }
+        });
+      }
+      // a seeded star field: twinkle, bloom from an origin, gather toward a point; data rows [x, y, scale, base, period, phase]
+      function starField(sel, rows) {
+        const els = Array.from(document.querySelectorAll(sel));
+        return (t, o) => {
+          for (let i = 0; i < els.length; i++) {
+            const r = rows[i];
+            let a = r[3] * (0.62 + 0.38 * Math.sin((6.2832 * t) / r[4] + r[5]));
+            if (o.bloom) { const d = Math.hypot(r[0] - o.bloom.x, r[1] - o.bloom.y); a *= clamp((o.bloom.r - d) / 160, 0, 1); }
+            if (o.level != null) a *= o.level;
+            let x = r[0], y = r[1];
+            if (o.gather) { x += (o.gather.x - x) * o.gather.k; y += (o.gather.y - y) * o.gather.k; }
+            els[i].setAttribute("opacity", a.toFixed(3));
+            if (o.gather) els[i].setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") scale(" + r[2] + ")");
+          }
+        };
+      }
+      const tl = gsap.timeline({ paused: true });
+
+      // the wall builds from the ground up while the verse names it, one row band per line
+      T.bricks.forEach((t, i) => tl.fromTo("#wl-b" + i, { opacity: 0, y: -26 }, { opacity: 1, y: 0, duration: 0.34, ease: "power2.out" }, t));
+      // a slow camera (half-time), pushing in through "lived the life we couldn't"
+      tl.fromTo("#wl-cam", { scale: 1 }, { scale: 1.06, duration: T.push1 - 0.5, ease: "sine.inOut" }, 0.5);
+      tl.to("#wl-cam", { scale: 1.16, duration: T.rose - T.push1, ease: "sine.inOut" }, T.push1);
+      // "He bore the wrath we earned", "died", "buried": the frame darkens
+      tl.fromTo("#wl-dark", { opacity: 0 }, { opacity: 0.32, duration: 1.2, ease: "power1.inOut" }, T.wrath);
+      tl.to("#wl-dark", { opacity: 0.5, duration: 0.5, ease: "power1.out" }, T.died);
+      tl.to("#wl-dark", { opacity: 0.62, duration: 0.5, ease: "power1.out" }, T.buried);
+      // "and He rose": a violet crack runs down the wall's joints, the halves part, and light comes through
+      tl.fromTo("#wl-path", { strokeDashoffset: 1 }, { strokeDashoffset: 0, autoRound: false, duration: 0.36, ease: "power2.in" }, T.rose - 0.06);
+      tl.fromTo("#wl-light", { scaleX: 0, opacity: 0 }, { scaleX: 0.06, opacity: 1, duration: 0.4, ease: "power2.out" }, T.rose + 0.25);
+      tl.to("#wl-dark", { opacity: 0, duration: 2.2, ease: "power2.out" }, T.rose + 0.25);
+      tl.to("#wl-left", { x: -46, duration: 0.5, ease: "power3.out" }, T.rose + 0.3);
+      tl.to("#wl-right", { x: 46, duration: 0.5, ease: "power3.out" }, T.rose + 0.3);
+      tl.to("#wl-crack", { opacity: 0, duration: 0.8, ease: "power1.in" }, T.rose + 0.8);
+      tl.to("#wl-cam", { scale: 1, duration: T.dur - T.rose - 0.9, ease: "sine.inOut" }, T.rose + 0.6);
+      // "and now the way has turned": the way opens wide through the held note
+      tl.to("#wl-left", { x: -1100, duration: T.open1 - T.open0, ease: "power2.inOut" }, T.open0);
+      tl.to("#wl-right", { x: 1100, duration: T.open1 - T.open0, ease: "power2.inOut" }, T.open0);
+      tl.to("#wl-light", { scaleX: 1, duration: T.open1 - T.open0, ease: "power2.inOut" }, T.open0);
+      tl.to("#wl-top", { opacity: 0, duration: 1.2 }, T.rose + 0.4);
+
+      verse(tl, T.lines);
+      shimmer(tl, T.dur);
+      seam(tl, T.dur, { entry: true, exit: true });
+      window.__timelines["wall"] = tl;
+    })();
+  </script>
+</template>

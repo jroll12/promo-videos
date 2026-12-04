@@ -1,0 +1,21 @@
+    /* shared by every scene (stamped by tools/build.mjs; __P__ is the scene prefix, so ids and classes stay unique across the film) */
+    #root { position: absolute; inset: 0; overflow: hidden; background: #111827; }
+    #root * { box-sizing: border-box; }
+    .__P__-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .__P__-tex { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: url("assets/texture.png") 0 0 / 1920px 1080px no-repeat; pointer-events: none; }
+    /* the violet: lifted brand gradient (#4700F6 fails contrast at reading sizes), drawn into the glyphs */
+    .__P__-grad { background-image: linear-gradient(90deg, #7137FF 0%, #B177FF 25%, #8B5CFF 50%, #B177FF 75%, #7137FF 100%); background-size: 200% 100%; background-position: 0% 50%; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+    /* verse lines: Inter, the line being sung lights word by word (gray to white; declarations gray to violet) */
+    .__P__-ly { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font: 400 60px/72px "Inter PV"; color: #9CA3AF; transform-origin: 50% 50%; }
+    .__P__-ly .__P__-w { display: inline-block; }
+    .__P__-gw { position: relative; font-weight: 600; }
+    .__P__-gw .__P__-grad { opacity: 0; }
+    .__P__-gu { position: absolute; left: 0; top: 0; color: #9CA3AF; }
+    .__P__-ref { position: absolute; left: 0; width: 1920px; text-align: center; font: 400 30px/36px "Inter PV"; letter-spacing: 0.02em; color: #9CA3AF; }
+    /* headlines: Outfit, declarations of who Jesus is */
+    .__P__-hd { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font-family: "Outfit PV"; font-weight: 600; line-height: 1.04; color: #FFFFFF; transform-origin: 50% 50%; }
+    .__P__-hd .__P__-w { display: inline-block; }
+    .__P__-glow { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(113, 55, 255, 0.36) 0%, rgba(113, 55, 255, 0.13) 46%, rgba(113, 55, 255, 0) 100%); }
+    .__P__-scrim { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(17, 24, 39, 0.9) 0%, rgba(17, 24, 39, 0.7) 48%, rgba(17, 24, 39, 0) 100%); }
+    .__P__-field { position: absolute; overflow: visible; }
+    /* verse line art: one stroke weight, one ink, drawn on as the line is sung (never filled); a wide faint copy is the glow */

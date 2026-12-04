@@ -1,0 +1,60 @@
+<template>
+  <style>
+    /*{{FONTS}}*/
+    /*{{CSS}}*/
+    /* Verse 1: the first star blooms on "stars"; every line sung at the centre of the frame */
+    #cr-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
+    #cr-field { left: -400px; top: -300px; width: 2720px; height: 1680px; }
+    #cr-scrim { left: 160px; top: 300px; width: 1600px; height: 520px; }
+    #cr-spark { position: absolute; width: 200px; height: 200px; overflow: visible; }
+  </style>
+  <div data-hf-id="hf-l0py" id="root" data-composition-id="creation" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-r12a" id="cr-stage" class="cr-stage">
+      <div data-hf-id="hf-0qmk" id="cr-cam">
+        <svg data-hf-id="hf-fps2" id="cr-field" class="cr-field" viewBox="-400 -300 2720 1680" data-layout-ignore>
+          <defs data-hf-id="hf-mh0t"><path data-hf-id="hf-8gxn" id="cr-spk" d="M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z" /></defs>
+          <g data-hf-id="hf-syix" id="cr-dots"><!--{{DOTS}}--></g>
+          <g data-hf-id="hf-2v6o" id="cr-stars"><!--{{STARS}}--></g>
+          <g data-hf-id="hf-irvi" id="cr-cons"><!--{{CONS}}--></g>
+        </svg>
+      </div>
+      <div data-hf-id="hf-o1s2" id="cr-scrim" class="cr-scrim"></div>
+      <svg data-hf-id="hf-jz9d" id="cr-spark" viewBox="-100 -100 200 200" data-layout-ignore><path data-hf-id="hf-0q2e" d="M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z" transform="scale(90)" fill="#B177FF" /><circle data-hf-id="hf-396j" r="10" fill="#FFFFFF" /></svg>
+      <!--{{LINES}}-->
+    </div>
+    <div data-hf-id="hf-rqz3" class="cr-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = /*{{T}}*/ {};
+      /*{{LIB}}*/
+      const tl = gsap.timeline({ paused: true });
+      const dots = document.querySelector("#cr-dots");
+      const field = starField("#cr-field .cr-s", T.stars);
+      gsap.set("#cr-spark", { left: T.sx - 100, top: T.sy - 100, scale: 0, opacity: 0 });
+
+      // "Before the stars": the first star blooms, and the field opens out from it
+      tl.fromTo("#cr-spark", { scale: 0, opacity: 1, rotation: -60 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.55, ease: "back.out(2.2)" }, T.spark);
+      tl.to("#cr-spark", { scale: 0.18, opacity: 0, duration: 1.4, ease: "power2.in" }, T.spark + 0.75);
+
+      // "All things were made by His command": the constellation's stars arrive; "not one thing stands apart": they join
+      T.cons.forEach((c, i) => tl.fromTo("#cr-cs" + i, { scale: 0 }, { scale: 1, duration: 0.45, ease: "back.out(2)", svgOrigin: "0 0" }, T.consIn + i * 0.08));
+      tl.to("#cr-cons", { opacity: 0, duration: 0.8, ease: "power1.in" }, T.consOut);
+
+      verse(tl, T.lines);
+      // pre-chorus: the camera rushes into the field toward the chorus
+      tl.fromTo("#cr-cam", { scale: 1 }, { scale: 2.3, duration: T.dur - T.pre, ease: "power2.in" }, T.pre);
+
+      shimmer(tl, T.dur);
+      drive(tl, T.dur, (t) => {
+        const R = t < T.spark ? -400 : 2600 * (1 - Math.exp(-(t - T.spark) / 0.9));
+        const g = 0.34 * smooth(T.gather0, T.gather1, t);
+        const lvl = 1 + 0.7 * kick(t, T.beats, 0.22) * smooth(T.pre - 0.6, T.pre, t);
+        field(t, { bloom: { x: T.sx, y: T.sy, r: R }, gather: { x: 960, y: 400, k: g }, level: lvl });
+        dots.setAttribute("opacity", (smooth(T.spark + 0.2, T.spark + 2.4, t) * (1 - g)).toFixed(3));
+      });
+      seam(tl, T.dur, { entry: true, exit: true });
+      window.__timelines["creation"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,94 @@
+<template>
+  <style>
+    /*{{FONTS}}*/
+    /*{{CSS}}*/
+    /* Verse 2: one star leaves the field and comes down to a single warm point; the Infinite becomes a child */
+    #ic-field { left: 0; top: 0; width: 1920px; height: 1080px; }
+    #ic-rain { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+    #ic-rain svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #ic-rays { position: absolute; width: 2400px; height: 2400px; transform-origin: 50% 50%; }
+    #ic-warm { position: absolute; width: 900px; height: 900px; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(255, 244, 228, 0.95) 0%, rgba(255, 232, 205, 0.4) 6%, rgba(177, 119, 255, 0.22) 22%, rgba(113, 55, 255, 0.1) 45%, rgba(113, 55, 255, 0) 70%); }
+    #ic-full { position: absolute; width: 2200px; height: 2200px; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(177, 119, 255, 0.34) 0%, rgba(113, 55, 255, 0.16) 35%, rgba(113, 55, 255, 0) 70%); }
+    #ic-star { position: absolute; width: 120px; height: 120px; overflow: visible; }
+    #ic-scrim { left: 160px; top: 300px; width: 1600px; height: 520px; }
+    #ic-inf { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font: 600 250px/260px "Outfit PV"; transform-origin: 50% 50%; }
+    #ic-inf .ic-w { display: inline-block; }
+    #ic-child { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; font: 400 44px/52px "Inter PV"; color: #9CA3AF; }
+    #ic-child .ic-w { display: inline-block; }
+  </style>
+  <div data-hf-id="hf-4yot" id="root" data-composition-id="incarnation" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-ckhy" id="ic-stage" class="ic-stage">
+      <svg data-hf-id="hf-uzs0" id="ic-field" class="ic-field" viewBox="0 0 1920 1080" data-layout-ignore>
+        <defs data-hf-id="hf-mh0t"><path data-hf-id="hf-5sjo" id="ic-spk" d="M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z" /></defs>
+        <g data-hf-id="hf-pkdn" id="ic-stars"><!--{{STARS}}--></g>
+      </svg>
+      <div data-hf-id="hf-1vj5" id="ic-full"></div>
+      <svg data-hf-id="hf-lhbq" id="ic-rays" viewBox="-1200 -1200 2400 2400" data-layout-ignore><!--{{RAYS}}--></svg>
+      <div data-hf-id="hf-okyd" id="ic-warm"></div>
+      <div data-hf-id="hf-uo3s" id="ic-rain"><svg data-hf-id="hf-uzj3" viewBox="0 0 1920 1080" data-layout-ignore><!--{{RAIN}}--></svg></div>
+      <svg data-hf-id="hf-dm1x" id="ic-star" viewBox="-60 -60 120 120" data-layout-ignore><path data-hf-id="hf-fsoa" d="M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z" transform="scale(46)" fill="#E9DDFF" /><circle data-hf-id="hf-dxeu" r="6" fill="#FFFFFF" /></svg>
+      <div data-hf-id="hf-d506" id="ic-scrim" class="ic-scrim"></div>
+      <div data-hf-id="hf-5hff" id="ic-inf"><!--{{INF}}--></div>
+      <div data-hf-id="hf-m98g" id="ic-child"><!--{{CHILD}}--></div>
+      <!--{{LINES}}-->
+    </div>
+    <div data-hf-id="hf-lig4" class="ic-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = /*{{T}}*/ {};
+      /*{{LIB}}*/
+      const tl = gsap.timeline({ paused: true });
+      const field = starField("#ic-field .ic-s", T.stars);
+      const drops = Array.from(document.querySelectorAll("#ic-rain line"));
+      const rain = document.querySelector("#ic-rain");
+      const P0 = T.point;
+      gsap.set("#ic-warm", { left: P0[0] - 450, top: P0[1] - 450, scale: 0, opacity: 0 });
+      gsap.set("#ic-full", { left: P0[0] - 1100, top: P0[1] - 1100, scale: 0.2, opacity: 0 });
+      gsap.set("#ic-rays", { left: P0[0] - 1200, top: P0[1] - 1200, opacity: 0 });
+      gsap.set("#ic-inf", { top: T.infTop, transformOrigin: P0[0] + "px " + (P0[1] - T.infTop) + "px" });
+      gsap.set("#ic-child", { top: T.childTop });
+
+      // "He left His glory, took our frame": one star leaves the field and falls, slowly, to one place
+      gsap.set("#ic-star", { left: T.from[0] - 60, top: T.from[1] - 60 });
+      tl.fromTo("#ic-star", { x: 0 }, { x: P0[0] - T.from[0], duration: T.land - T.fall, ease: "sine.inOut" }, T.fall);
+      tl.fromTo("#ic-star", { y: 0 }, { y: P0[1] - T.from[1], duration: T.land - T.fall, ease: "power2.in" }, T.fall);
+      tl.fromTo("#ic-star", { scale: 0.5, rotation: 0, opacity: 0.9 }, { scale: 0.85, rotation: 90, opacity: 1, duration: T.land - T.fall, ease: "none" }, T.fall);
+      // "a baby in the hay": it lands as a small warm light
+      tl.to("#ic-star", { scale: 0.3, opacity: 0, duration: 0.5, ease: "power2.in" }, T.land);
+      tl.fromTo("#ic-warm", { scale: 0, opacity: 0 }, { scale: 0.42, opacity: 1, duration: 0.9, ease: "power3.out" }, T.land - 0.1);
+
+      // "The Infinite became a child": the biggest words in the film, then they shrink into the warm point
+      T.inf.forEach((t, k) => tl.fromTo("#ic-inf .ic-w" + k, { opacity: 0, y: 60, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "power3.out" }, t - 0.06));
+      tl.to("#ic-inf", { scale: 0.012, opacity: 0, duration: 0.85, ease: "power3.in" }, T.shrink);
+      tl.to("#ic-warm", { scale: 0.6, duration: 0.3, ease: "power2.out" }, T.shrink + 0.8);
+      tl.to("#ic-warm", { scale: 0.46, duration: 0.6, ease: "power2.inOut" }, T.shrink + 1.1);
+      tl.fromTo("#ic-child", { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.child[0] - 0.4);
+      T.child.forEach((t, k) => tl.fromTo("#ic-child .ic-w" + k, { color: UNSUNG }, { color: SUNG, duration: 0.12 }, t - 0.03));
+      tl.to("#ic-child", { autoAlpha: 0, y: -30, duration: 0.3, ease: "power2.in" }, T.childOut);
+
+      // "The fullness of the Godhead dwelt": the light fills the frame
+      tl.fromTo("#ic-full", { scale: 0.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 2.2, ease: "power2.out" }, T.fullness);
+      // "The radiance of the Father's light": rays
+      tl.fromTo("#ic-rays", { opacity: 0, rotation: -8 }, { opacity: 1, rotation: 0, duration: 1.4, ease: "power2.out" }, T.radiance);
+      tl.to("#ic-rays", { rotation: 10, duration: T.dur - T.radiance - 1.4, ease: "none" }, T.radiance + 1.4);
+
+      verse(tl, T.lines);
+      shimmer(tl, T.dur);
+      drive(tl, T.dur, (t) => {
+        field(t, { level: 1 - 0.55 * smooth(T.fullness, T.fullness + 2, t) });
+        // hairline rain from "In Him, in bodily form"; it stops dead on "storm" and the drops fade where they hang
+        const tr = Math.min(t, T.storm);
+        const lv = smooth(T.rain0, T.rain0 + 1.6, t) * (1 - smooth(T.storm, T.storm + 0.7, t));
+        rain.style.opacity = lv.toFixed(3);
+        if (lv > 0) for (let i = 0; i < drops.length; i++) {
+          const d = T.rain[i]; // [x, y0, speed, len]
+          const y = ((d[1] + tr * d[2]) % 1300) - 120;
+          drops[i].setAttribute("transform", "translate(" + (d[0] + y * 0.21).toFixed(1) + " " + y.toFixed(1) + ")");
+        }
+      });
+      seam(tl, T.dur, { entry: true, exit: true });
+      window.__timelines["incarnation"] = tl;
+    })();
+  </script>
+</template>

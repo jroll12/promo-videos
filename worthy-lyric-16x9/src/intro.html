@@ -1,0 +1,40 @@
+<template>
+  <style>
+    /*{{FONTS}}*/
+    /*{{CSS}}*/
+    /* intro: frame 0 is the title (the thumbnail), alone, breathing on the downbeats */
+    #it-glow { left: 210px; top: 120px; width: 1500px; height: 860px; }
+    #it-tw { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
+    #it-title { position: absolute; left: 0; top: 474px; width: 1920px; text-align: center; white-space: nowrap; font: 600 128px/133px "Outfit PV"; }
+    #it-title span { display: inline-block; padding: 0 0.04em; }
+  </style>
+  <div data-hf-id="hf-ypfn" id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-9peq" id="it-stage" class="it-stage">
+      <div data-hf-id="hf-soqc" id="it-glow" class="it-glow"></div>
+      <div data-hf-id="hf-nves" id="it-tw">
+        <div data-hf-id="hf-q46z" id="it-title"><span data-hf-id="hf-3qkq" class="it-grad">Worthy Is the Son of God</span></div>
+      </div>
+    </div>
+    <div data-hf-id="hf-jam3" class="it-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = /*{{T}}*/ {};
+      /*{{LIB}}*/
+      const tl = gsap.timeline({ paused: true });
+      const glow = document.querySelector("#it-glow");
+
+      // the title holds from frame 0 and drifts in on a slow push
+      tl.fromTo("#it-tw", { scale: 1 }, { scale: 1.035, duration: T.dur, ease: "none" }, 0);
+
+      shimmer(tl, T.dur);
+      drive(tl, T.dur, (t) => {
+        const k = kick(t, T.db, 0.5);
+        glow.style.opacity = (0.55 + 0.25 * Math.sin(t * 0.9) + 0.2 * k).toFixed(3);
+        glow.style.transform = "scale(" + (1 + 0.03 * Math.sin(t * 0.6)).toFixed(4) + ")";
+      });
+      seam(tl, T.dur, { exit: true });
+      window.__timelines["intro"] = tl;
+    })();
+  </script>
+</template>

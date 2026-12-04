@@ -1,0 +1,125 @@
+{
+  "fps": 30,
+  "seams": [
+    {
+      "id": "intro→creation",
+      "cut": 7.384,
+      "technique": "cut-the-curve UP",
+      "exit": {
+        "selector": "#it-stage",
+        "axis": "y",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#cr-stage",
+        "axis": "y",
+        "dir": -1
+      }
+    },
+    {
+      "id": "creation→c1",
+      "cut": 30.836,
+      "technique": "cut-the-curve UP",
+      "exit": {
+        "selector": "#cr-stage",
+        "axis": "y",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#c1-stage",
+        "axis": "y",
+        "dir": -1
+      }
+    },
+    {
+      "id": "c1→incarnation",
+      "cut": 57.493,
+      "technique": "cut-the-curve UP",
+      "exit": {
+        "selector": "#c1-stage",
+        "axis": "y",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#ic-stage",
+        "axis": "y",
+        "dir": -1
+      }
+    },
+    {
+      "id": "incarnation→c2",
+      "cut": 77.392,
+      "technique": "cut-the-curve UP",
+      "exit": {
+        "selector": "#ic-stage",
+        "axis": "y",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#c2-stage",
+        "axis": "y",
+        "dir": -1
+      }
+    },
+    {
+      "id": "c2→wall",
+      "cut": 102.69,
+      "technique": "cut-the-curve UP",
+      "exit": {
+        "selector": "#c2-stage",
+        "axis": "y",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#wl-stage",
+        "axis": "y",
+        "dir": -1
+      }
+    },
+    {
+      "id": "wall→thomas",
+      "cut": 134.235,
+      "technique": "cut-the-curve UP",
+      "exit": {
+        "selector": "#wl-stage",
+        "axis": "y",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#th-stage",
+        "axis": "y",
+        "dir": -1
+      }
+    },
+    {
+      "id": "thomas→fc",
+      "cut": 155.783,
+      "technique": "cut-the-curve UP",
+      "exit": {
+        "selector": "#th-stage",
+        "axis": "y",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#fc-stage",
+        "axis": "y",
+        "dir": -1
+      }
+    },
+    {
+      "id": "fc→end",
+      "cut": 192.226,
+      "technique": "cut-the-curve UP",
+      "exit": {
+        "selector": "#fc-stage",
+        "axis": "y",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#en-stage",
+        "axis": "y",
+        "dir": -1
+      }
+    }
+  ]
+}

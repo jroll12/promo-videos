@@ -1,0 +1,20 @@
+{
+  "fps": 30,
+  "seams": [
+    {
+      "id": "fc→end",
+      "cut": 36.443,
+      "technique": "cut-the-curve UP",
+      "exit": {
+        "selector": "#fc-stage",
+        "axis": "y",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#en-stage",
+        "axis": "y",
+        "dir": -1
+      }
+    }
+  ]
+}

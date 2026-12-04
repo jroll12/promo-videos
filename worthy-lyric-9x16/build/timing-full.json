@@ -1,0 +1,2594 @@
+{
+ "source": "assets/music/song.wav (vocal stem)",
+ "method": "wav2vec2 base 960h CTC forced alignment, global",
+ "duration": 211.85,
+ "fps": 49.967,
+ "lines": [
+  {
+   "id": "V1.1",
+   "text": "Before the stars were hung in space,",
+   "start": 9.286,
+   "end": 11.568,
+   "words": [
+    {
+     "w": "Before",
+     "start": 9.286,
+     "end": 9.787,
+     "score": 0.903
+    },
+    {
+     "w": "the",
+     "start": 9.887,
+     "end": 9.947,
+     "score": 0.997
+    },
+    {
+     "w": "stars",
+     "start": 10.047,
+     "end": 10.427,
+     "score": 0.941
+    },
+    {
+     "w": "were",
+     "start": 10.487,
+     "end": 10.627,
+     "score": 0.956
+    },
+    {
+     "w": "hung",
+     "start": 10.707,
+     "end": 10.867,
+     "score": 0.994
+    },
+    {
+     "w": "in",
+     "start": 10.947,
+     "end": 11.007,
+     "score": 0.86
+    },
+    {
+     "w": "space,",
+     "start": 11.127,
+     "end": 11.568,
+     "score": 0.967
+    }
+   ]
+  },
+  {
+   "id": "V1.2",
+   "text": "Before the dawn of time,",
+   "start": 11.668,
+   "end": 13.249,
+   "words": [
+    {
+     "w": "Before",
+     "start": 11.668,
+     "end": 12.028,
+     "score": 0.997
+    },
+    {
+     "w": "the",
+     "start": 12.108,
+     "end": 12.168,
+     "score": 0.637
+    },
+    {
+     "w": "dawn",
+     "start": 12.248,
+     "end": 12.628,
+     "score": 0.991
+    },
+    {
+     "w": "of",
+     "start": 12.728,
+     "end": 12.769,
+     "score": 0.997
+    },
+    {
+     "w": "time,",
+     "start": 12.889,
+     "end": 13.249,
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": "V1.3",
+   "text": "The Word was there with God above,",
+   "start": 13.769,
+   "end": 15.911,
+   "words": [
+    {
+     "w": "The",
+     "start": 13.769,
+     "end": 13.869,
+     "score": 0.94
+    },
+    {
+     "w": "Word",
+     "start": 13.969,
+     "end": 14.29,
+     "score": 0.967
+    },
+    {
+     "w": "was",
+     "start": 14.37,
+     "end": 14.51,
+     "score": 0.976
+    },
+    {
+     "w": "there",
+     "start": 14.61,
+     "end": 14.85,
+     "score": 0.989
+    },
+    {
+     "w": "with",
+     "start": 14.91,
+     "end": 15.05,
+     "score": 0.941
+    },
+    {
+     "w": "God",
+     "start": 15.17,
+     "end": 15.45,
+     "score": 0.98
+    },
+    {
+     "w": "above,",
+     "start": 15.55,
+     "end": 15.911,
+     "score": 0.997
+    }
+   ]
+  },
+  {
+   "id": "V1.4",
+   "text": "Himself both God and Light.",
+   "start": 16.031,
+   "end": 17.632,
+   "words": [
+    {
+     "w": "Himself",
+     "start": 16.031,
+     "end": 16.431,
+     "score": 0.987
+    },
+    {
+     "w": "both",
+     "start": 16.551,
+     "end": 16.731,
+     "score": 0.999
+    },
+    {
+     "w": "God",
+     "start": 16.851,
+     "end": 17.131,
+     "score": 0.739
+    },
+    {
+     "w": "and",
+     "start": 17.211,
+     "end": 17.292,
+     "score": 0.949
+    },
+    {
+     "w": "Light.",
+     "start": 17.392,
+     "end": 17.632,
+     "score": 0.858
+    }
+   ]
+  },
+  {
+   "id": "V1.5",
+   "text": "All things were made by His command,",
+   "start": 18.292,
+   "end": 20.414,
+   "words": [
+    {
+     "w": "All",
+     "start": 18.292,
+     "end": 18.412,
+     "score": 0.995
+    },
+    {
+     "w": "things",
+     "start": 18.512,
+     "end": 18.773,
+     "score": 0.979
+    },
+    {
+     "w": "were",
+     "start": 18.813,
+     "end": 18.913,
+     "score": 0.95
+    },
+    {
+     "w": "made",
+     "start": 18.953,
+     "end": 19.273,
+     "score": 0.949
+    },
+    {
+     "w": "by",
+     "start": 19.373,
+     "end": 19.573,
+     "score": 0.981
+    },
+    {
+     "w": "His",
+     "start": 19.693,
+     "end": 19.813,
+     "score": 0.996
+    },
+    {
+     "w": "command,",
+     "start": 19.913,
+     "end": 20.414,
+     "score": 0.97
+    }
+   ]
+  },
+  {
+   "id": "V1.6",
+   "text": "Not one thing stands apart,",
+   "start": 20.514,
+   "end": 22.135,
+   "words": [
+    {
+     "w": "Not",
+     "start": 20.514,
+     "end": 20.674,
+     "score": 0.932
+    },
+    {
+     "w": "one",
+     "start": 20.834,
+     "end": 20.914,
+     "score": 0.995
+    },
+    {
+     "w": "thing",
+     "start": 20.994,
+     "end": 21.154,
+     "score": 0.984
+    },
+    {
+     "w": "stands",
+     "start": 21.234,
+     "end": 21.614,
+     "score": 0.981
+    },
+    {
+     "w": "apart,",
+     "start": 21.694,
+     "end": 22.135,
+     "score": 0.663
+    }
+   ]
+  },
+  {
+   "id": "V1.7",
+   "text": "The Maker of the earth and sky",
+   "start": 22.735,
+   "end": 24.857,
+   "words": [
+    {
+     "w": "The",
+     "start": 22.735,
+     "end": 22.835,
+     "score": 0.971
+    },
+    {
+     "w": "Maker",
+     "start": 22.995,
+     "end": 23.456,
+     "score": 0.972
+    },
+    {
+     "w": "of",
+     "start": 23.656,
+     "end": 23.696,
+     "score": 0.78
+    },
+    {
+     "w": "the",
+     "start": 23.836,
+     "end": 23.936,
+     "score": 0.992
+    },
+    {
+     "w": "earth",
+     "start": 24.056,
+     "end": 24.236,
+     "score": 0.966
+    },
+    {
+     "w": "and",
+     "start": 24.356,
+     "end": 24.456,
+     "score": 0.613
+    },
+    {
+     "w": "sky",
+     "start": 24.576,
+     "end": 24.857,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "V1.8",
+   "text": "Holds every world and heart.",
+   "start": 24.957,
+   "end": 26.898,
+   "words": [
+    {
+     "w": "Holds",
+     "start": 24.957,
+     "end": 25.237,
+     "score": 0.973
+    },
+    {
+     "w": "every",
+     "start": 25.397,
+     "end": 25.617,
+     "score": 0.978
+    },
+    {
+     "w": "world",
+     "start": 25.757,
+     "end": 26.157,
+     "score": 0.956
+    },
+    {
+     "w": "and",
+     "start": 26.338,
+     "end": 26.438,
+     "score": 0.856
+    },
+    {
+     "w": "heart.",
+     "start": 26.618,
+     "end": 26.898,
+     "score": 0.867
+    }
+   ]
+  },
+  {
+   "id": "C1.1",
+   "text": "Worthy is the Son of God,",
+   "start": 31.301,
+   "end": 33.442,
+   "words": [
+    {
+     "w": "Worthy",
+     "start": 31.301,
+     "end": 31.841,
+     "score": 0.417
+    },
+    {
+     "w": "is",
+     "start": 32.061,
+     "end": 32.121,
+     "score": 0.968
+    },
+    {
+     "w": "the",
+     "start": 32.201,
+     "end": 32.302,
+     "score": 0.907
+    },
+    {
+     "w": "Son",
+     "start": 32.442,
+     "end": 32.722,
+     "score": 0.938
+    },
+    {
+     "w": "of",
+     "start": 32.842,
+     "end": 32.882,
+     "score": 0.982
+    },
+    {
+     "w": "God,",
+     "start": 33.022,
+     "end": 33.442,
+     "score": 0.972
+    }
+   ]
+  },
+  {
+   "id": "C1.2",
+   "text": "Jesus, Lord of all!",
+   "start": 33.582,
+   "end": 34.923,
+   "words": [
+    {
+     "w": "Jesus,",
+     "start": 33.582,
+     "end": 34.003,
+     "score": 0.277
+    },
+    {
+     "w": "Lord",
+     "start": 34.063,
+     "end": 34.443,
+     "score": 0.725
+    },
+    {
+     "w": "of",
+     "start": 34.503,
+     "end": 34.543,
+     "score": 0.922
+    },
+    {
+     "w": "all!",
+     "start": 34.763,
+     "end": 34.923,
+     "score": 0.942
+    }
+   ]
+  },
+  {
+   "id": "C1.3",
+   "text": "Born in flesh, yet King of kings,",
+   "start": 35.804,
+   "end": 37.725,
+   "words": [
+    {
+     "w": "Born",
+     "start": 35.804,
+     "end": 36.084,
+     "score": 0.655
+    },
+    {
+     "w": "in",
+     "start": 36.184,
+     "end": 36.224,
+     "score": 0.558
+    },
+    {
+     "w": "flesh,",
+     "start": 36.324,
+     "end": 36.604,
+     "score": 0.493
+    },
+    {
+     "w": "yet",
+     "start": 36.644,
+     "end": 36.825,
+     "score": 0.048
+    },
+    {
+     "w": "King",
+     "start": 36.905,
+     "end": 37.205,
+     "score": 0.885
+    },
+    {
+     "w": "of",
+     "start": 37.305,
+     "end": 37.345,
+     "score": 0.981
+    },
+    {
+     "w": "kings,",
+     "start": 37.445,
+     "end": 37.725,
+     "score": 0.665
+    }
+   ]
+  },
+  {
+   "id": "C1.4",
+   "text": "Before Him we will fall.",
+   "start": 37.785,
+   "end": 39.426,
+   "words": [
+    {
+     "w": "Before",
+     "start": 37.785,
+     "end": 38.286,
+     "score": 0.894
+    },
+    {
+     "w": "Him",
+     "start": 38.346,
+     "end": 38.466,
+     "score": 0.978
+    },
+    {
+     "w": "we",
+     "start": 38.586,
+     "end": 38.726,
+     "score": 0.907
+    },
+    {
+     "w": "will",
+     "start": 38.846,
+     "end": 39.026,
+     "score": 0.926
+    },
+    {
+     "w": "fall.",
+     "start": 39.126,
+     "end": 39.426,
+     "score": 0.946
+    }
+   ]
+  },
+  {
+   "id": "C1.5",
+   "text": "Fully God and fully man,",
+   "start": 40.227,
+   "end": 42.188,
+   "words": [
+    {
+     "w": "Fully",
+     "start": 40.227,
+     "end": 40.567,
+     "score": 0.948
+    },
+    {
+     "w": "God",
+     "start": 40.667,
+     "end": 41.087,
+     "score": 0.946
+    },
+    {
+     "w": "and",
+     "start": 41.167,
+     "end": 41.247,
+     "score": 0.859
+    },
+    {
+     "w": "fully",
+     "start": 41.348,
+     "end": 41.648,
+     "score": 0.978
+    },
+    {
+     "w": "man,",
+     "start": 41.768,
+     "end": 42.188,
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": "C1.6",
+   "text": "Emmanuel, the Way,",
+   "start": 42.288,
+   "end": 43.769,
+   "words": [
+    {
+     "w": "Emmanuel,",
+     "start": 42.288,
+     "end": 43.229,
+     "score": 0.421
+    },
+    {
+     "w": "the",
+     "start": 43.349,
+     "end": 43.429,
+     "score": 0.932
+    },
+    {
+     "w": "Way,",
+     "start": 43.569,
+     "end": 43.769,
+     "score": 0.845
+    }
+   ]
+  },
+  {
+   "id": "C1.7",
+   "text": "Let every tongue and every tribe",
+   "start": 43.889,
+   "end": 46.151,
+   "words": [
+    {
+     "w": "Let",
+     "start": 43.889,
+     "end": 44.169,
+     "score": 0.499
+    },
+    {
+     "w": "every",
+     "start": 44.35,
+     "end": 44.55,
+     "score": 0.968
+    },
+    {
+     "w": "tongue",
+     "start": 44.67,
+     "end": 45.11,
+     "score": 0.585
+    },
+    {
+     "w": "and",
+     "start": 45.21,
+     "end": 45.27,
+     "score": 0.695
+    },
+    {
+     "w": "every",
+     "start": 45.47,
+     "end": 45.65,
+     "score": 0.976
+    },
+    {
+     "w": "tribe",
+     "start": 45.771,
+     "end": 46.151,
+     "score": 0.286
+    }
+   ]
+  },
+  {
+   "id": "C1.8",
+   "text": "Declare it: Christ is God today!",
+   "start": 46.211,
+   "end": 49.113,
+   "words": [
+    {
+     "w": "Declare",
+     "start": 46.211,
+     "end": 46.671,
+     "score": 0.777
+    },
+    {
+     "w": "it:",
+     "start": 46.731,
+     "end": 46.771,
+     "score": 0.185
+    },
+    {
+     "w": "Christ",
+     "start": 46.871,
+     "end": 47.472,
+     "score": 0.614
+    },
+    {
+     "w": "is",
+     "start": 47.772,
+     "end": 47.872,
+     "score": 0.727
+    },
+    {
+     "w": "God",
+     "start": 48.032,
+     "end": 48.512,
+     "score": 0.925
+    },
+    {
+     "w": "today!",
+     "start": 48.592,
+     "end": 49.113,
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": "C1.9",
+   "text": "Christ is God today!",
+   "start": 52.195,
+   "end": 53.896,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 52.195,
+     "end": 52.675,
+     "score": 0.834
+    },
+    {
+     "w": "is",
+     "start": 52.855,
+     "end": 52.935,
+     "score": 0.962
+    },
+    {
+     "w": "God",
+     "start": 53.015,
+     "end": 53.215,
+     "score": 0.316
+    },
+    {
+     "w": "today!",
+     "start": 53.296,
+     "end": 53.896,
+     "score": 0.886
+    }
+   ]
+  },
+  {
+   "id": "V2.1",
+   "text": "He left His glory, took our frame,",
+   "start": 58.259,
+   "end": 60.56,
+   "words": [
+    {
+     "w": "He",
+     "start": 58.259,
+     "end": 58.379,
+     "score": 0.999
+    },
+    {
+     "w": "left",
+     "start": 58.539,
+     "end": 58.779,
+     "score": 0.998
+    },
+    {
+     "w": "His",
+     "start": 58.859,
+     "end": 58.979,
+     "score": 0.933
+    },
+    {
+     "w": "glory,",
+     "start": 59.039,
+     "end": 59.48,
+     "score": 0.977
+    },
+    {
+     "w": "took",
+     "start": 59.6,
+     "end": 59.78,
+     "score": 0.746
+    },
+    {
+     "w": "our",
+     "start": 59.94,
+     "end": 60.02,
+     "score": 0.848
+    },
+    {
+     "w": "frame,",
+     "start": 60.18,
+     "end": 60.56,
+     "score": 0.979
+    }
+   ]
+  },
+  {
+   "id": "V2.2",
+   "text": "A baby in the hay,",
+   "start": 60.7,
+   "end": 62.121,
+   "words": [
+    {
+     "w": "A",
+     "start": 60.7,
+     "end": 60.72,
+     "score": 0.662
+    },
+    {
+     "w": "baby",
+     "start": 60.781,
+     "end": 61.161,
+     "score": 0.482
+    },
+    {
+     "w": "in",
+     "start": 61.381,
+     "end": 61.441,
+     "score": 0.668
+    },
+    {
+     "w": "the",
+     "start": 61.621,
+     "end": 61.761,
+     "score": 0.87
+    },
+    {
+     "w": "hay,",
+     "start": 61.841,
+     "end": 62.121,
+     "score": 0.84
+    }
+   ]
+  },
+  {
+   "id": "V2.3",
+   "text": "The Infinite became a child",
+   "start": 62.702,
+   "end": 64.903,
+   "words": [
+    {
+     "w": "The",
+     "start": 62.702,
+     "end": 62.842,
+     "score": 0.974
+    },
+    {
+     "w": "Infinite",
+     "start": 63.042,
+     "end": 63.662,
+     "score": 0.919
+    },
+    {
+     "w": "became",
+     "start": 63.823,
+     "end": 64.343,
+     "score": 0.933
+    },
+    {
+     "w": "a",
+     "start": 64.403,
+     "end": 64.423,
+     "score": 0.708
+    },
+    {
+     "w": "child",
+     "start": 64.483,
+     "end": 64.903,
+     "score": 0.974
+    }
+   ]
+  },
+  {
+   "id": "V2.4",
+   "text": "In Bethlehem that day.",
+   "start": 65.003,
+   "end": 66.524,
+   "words": [
+    {
+     "w": "In",
+     "start": 65.003,
+     "end": 65.063,
+     "score": 0.912
+    },
+    {
+     "w": "Bethlehem",
+     "start": 65.183,
+     "end": 65.804,
+     "score": 0.724
+    },
+    {
+     "w": "that",
+     "start": 66.044,
+     "end": 66.184,
+     "score": 0.984
+    },
+    {
+     "w": "day.",
+     "start": 66.284,
+     "end": 66.524,
+     "score": 0.998
+    }
+   ]
+  },
+  {
+   "id": "V2.5",
+   "text": "The fullness of the Godhead dwelt",
+   "start": 67.125,
+   "end": 69.306,
+   "words": [
+    {
+     "w": "The",
+     "start": 67.125,
+     "end": 67.225,
+     "score": 0.909
+    },
+    {
+     "w": "fullness",
+     "start": 67.385,
+     "end": 67.905,
+     "score": 0.872
+    },
+    {
+     "w": "of",
+     "start": 68.105,
+     "end": 68.145,
+     "score": 0.994
+    },
+    {
+     "w": "the",
+     "start": 68.245,
+     "end": 68.306,
+     "score": 0.966
+    },
+    {
+     "w": "Godhead",
+     "start": 68.386,
+     "end": 68.946,
+     "score": 0.814
+    },
+    {
+     "w": "dwelt",
+     "start": 69.026,
+     "end": 69.306,
+     "score": 0.991
+    }
+   ]
+  },
+  {
+   "id": "V2.6",
+   "text": "In Him, in bodily form,",
+   "start": 69.446,
+   "end": 71.087,
+   "words": [
+    {
+     "w": "In",
+     "start": 69.446,
+     "end": 69.486,
+     "score": 0.987
+    },
+    {
+     "w": "Him,",
+     "start": 69.586,
+     "end": 69.867,
+     "score": 0.88
+    },
+    {
+     "w": "in",
+     "start": 69.967,
+     "end": 70.007,
+     "score": 0.659
+    },
+    {
+     "w": "bodily",
+     "start": 70.167,
+     "end": 70.567,
+     "score": 0.985
+    },
+    {
+     "w": "form,",
+     "start": 70.707,
+     "end": 71.087,
+     "score": 0.912
+    }
+   ]
+  },
+  {
+   "id": "V2.7",
+   "text": "The radiance of the Father's light,",
+   "start": 71.568,
+   "end": 73.729,
+   "words": [
+    {
+     "w": "The",
+     "start": 71.568,
+     "end": 71.668,
+     "score": 0.985
+    },
+    {
+     "w": "radiance",
+     "start": 71.788,
+     "end": 72.308,
+     "score": 0.985
+    },
+    {
+     "w": "of",
+     "start": 72.468,
+     "end": 72.568,
+     "score": 0.87
+    },
+    {
+     "w": "the",
+     "start": 72.688,
+     "end": 72.748,
+     "score": 0.992
+    },
+    {
+     "w": "Father's",
+     "start": 72.889,
+     "end": 73.349,
+     "score": 0.879
+    },
+    {
+     "w": "light,",
+     "start": 73.489,
+     "end": 73.729,
+     "score": 0.434
+    }
+   ]
+  },
+  {
+   "id": "V2.8",
+   "text": "Our shelter from the storm.",
+   "start": 73.849,
+   "end": 77.752,
+   "words": [
+    {
+     "w": "Our",
+     "start": 73.849,
+     "end": 73.909,
+     "score": 0.094
+    },
+    {
+     "w": "shelter",
+     "start": 73.989,
+     "end": 74.39,
+     "score": 0.897
+    },
+    {
+     "w": "from",
+     "start": 74.55,
+     "end": 74.85,
+     "score": 0.944
+    },
+    {
+     "w": "the",
+     "start": 75.05,
+     "end": 75.17,
+     "score": 0.88
+    },
+    {
+     "w": "storm.",
+     "start": 75.35,
+     "end": 77.752,
+     "score": 0.416
+    }
+   ]
+  },
+  {
+   "id": "C2.1",
+   "text": "Worthy is the Son of God,",
+   "start": 77.892,
+   "end": 79.953,
+   "words": [
+    {
+     "w": "Worthy",
+     "start": 77.892,
+     "end": 78.372,
+     "score": 0.537
+    },
+    {
+     "w": "is",
+     "start": 78.592,
+     "end": 78.652,
+     "score": 0.904
+    },
+    {
+     "w": "the",
+     "start": 78.753,
+     "end": 78.833,
+     "score": 0.985
+    },
+    {
+     "w": "Son",
+     "start": 78.973,
+     "end": 79.273,
+     "score": 0.884
+    },
+    {
+     "w": "of",
+     "start": 79.393,
+     "end": 79.433,
+     "score": 0.992
+    },
+    {
+     "w": "God,",
+     "start": 79.553,
+     "end": 79.953,
+     "score": 0.992
+    }
+   ]
+  },
+  {
+   "id": "C2.2",
+   "text": "Jesus, Lord of all!",
+   "start": 80.113,
+   "end": 81.554,
+   "words": [
+    {
+     "w": "Jesus,",
+     "start": 80.113,
+     "end": 80.594,
+     "score": 0.581
+    },
+    {
+     "w": "Lord",
+     "start": 80.674,
+     "end": 80.954,
+     "score": 0.824
+    },
+    {
+     "w": "of",
+     "start": 81.014,
+     "end": 81.074,
+     "score": 0.839
+    },
+    {
+     "w": "all!",
+     "start": 81.394,
+     "end": 81.554,
+     "score": 0.741
+    }
+   ]
+  },
+  {
+   "id": "C2.3",
+   "text": "Born in flesh, yet King of kings,",
+   "start": 82.315,
+   "end": 84.216,
+   "words": [
+    {
+     "w": "Born",
+     "start": 82.315,
+     "end": 82.595,
+     "score": 0.967
+    },
+    {
+     "w": "in",
+     "start": 82.695,
+     "end": 82.735,
+     "score": 0.675
+    },
+    {
+     "w": "flesh,",
+     "start": 82.835,
+     "end": 83.155,
+     "score": 0.493
+    },
+    {
+     "w": "yet",
+     "start": 83.215,
+     "end": 83.296,
+     "score": 0.125
+    },
+    {
+     "w": "King",
+     "start": 83.396,
+     "end": 83.696,
+     "score": 0.851
+    },
+    {
+     "w": "of",
+     "start": 83.796,
+     "end": 83.836,
+     "score": 0.975
+    },
+    {
+     "w": "kings,",
+     "start": 83.956,
+     "end": 84.216,
+     "score": 0.95
+    }
+   ]
+  },
+  {
+   "id": "C2.4",
+   "text": "Before Him we will fall.",
+   "start": 84.276,
+   "end": 85.977,
+   "words": [
+    {
+     "w": "Before",
+     "start": 84.276,
+     "end": 84.777,
+     "score": 0.948
+    },
+    {
+     "w": "Him",
+     "start": 84.837,
+     "end": 84.957,
+     "score": 0.414
+    },
+    {
+     "w": "we",
+     "start": 85.097,
+     "end": 85.217,
+     "score": 0.967
+    },
+    {
+     "w": "will",
+     "start": 85.337,
+     "end": 85.537,
+     "score": 0.256
+    },
+    {
+     "w": "fall.",
+     "start": 85.597,
+     "end": 85.977,
+     "score": 0.718
+    }
+   ]
+  },
+  {
+   "id": "C2.5",
+   "text": "Fully God and fully man,",
+   "start": 86.698,
+   "end": 88.439,
+   "words": [
+    {
+     "w": "Fully",
+     "start": 86.698,
+     "end": 87.018,
+     "score": 0.38
+    },
+    {
+     "w": "God",
+     "start": 87.158,
+     "end": 87.538,
+     "score": 0.873
+    },
+    {
+     "w": "and",
+     "start": 87.638,
+     "end": 87.718,
+     "score": 0.831
+    },
+    {
+     "w": "fully",
+     "start": 87.799,
+     "end": 88.119,
+     "score": 0.943
+    },
+    {
+     "w": "man,",
+     "start": 88.219,
+     "end": 88.439,
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": "C2.6",
+   "text": "Emmanuel, the Way,",
+   "start": 88.559,
+   "end": 90.2,
+   "words": [
+    {
+     "w": "Emmanuel,",
+     "start": 88.559,
+     "end": 89.68,
+     "score": 0.487
+    },
+    {
+     "w": "the",
+     "start": 89.8,
+     "end": 89.88,
+     "score": 0.481
+    },
+    {
+     "w": "Way,",
+     "start": 90.02,
+     "end": 90.2,
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": "C2.7",
+   "text": "Let every tongue and every tribe",
+   "start": 90.32,
+   "end": 92.582,
+   "words": [
+    {
+     "w": "Let",
+     "start": 90.32,
+     "end": 90.6,
+     "score": 0.67
+    },
+    {
+     "w": "every",
+     "start": 90.781,
+     "end": 90.981,
+     "score": 0.985
+    },
+    {
+     "w": "tongue",
+     "start": 91.101,
+     "end": 91.541,
+     "score": 0.661
+    },
+    {
+     "w": "and",
+     "start": 91.621,
+     "end": 91.681,
+     "score": 0.743
+    },
+    {
+     "w": "every",
+     "start": 91.881,
+     "end": 92.081,
+     "score": 0.982
+    },
+    {
+     "w": "tribe",
+     "start": 92.181,
+     "end": 92.582,
+     "score": 0.147
+    }
+   ]
+  },
+  {
+   "id": "C2.8",
+   "text": "Declare it: Christ is God today!",
+   "start": 92.622,
+   "end": 95.844,
+   "words": [
+    {
+     "w": "Declare",
+     "start": 92.622,
+     "end": 93.062,
+     "score": 0.604
+    },
+    {
+     "w": "it:",
+     "start": 93.122,
+     "end": 93.182,
+     "score": 0.337
+    },
+    {
+     "w": "Christ",
+     "start": 93.282,
+     "end": 93.803,
+     "score": 0.864
+    },
+    {
+     "w": "is",
+     "start": 94.123,
+     "end": 94.283,
+     "score": 0.927
+    },
+    {
+     "w": "God",
+     "start": 94.423,
+     "end": 94.903,
+     "score": 0.959
+    },
+    {
+     "w": "today!",
+     "start": 95.243,
+     "end": 95.844,
+     "score": 0.175
+    }
+   ]
+  },
+  {
+   "id": "C2.9",
+   "text": "Christ is God today!",
+   "start": 97.685,
+   "end": 100.227,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 97.685,
+     "end": 98.205,
+     "score": 0.828
+    },
+    {
+     "w": "is",
+     "start": 98.526,
+     "end": 98.666,
+     "score": 0.892
+    },
+    {
+     "w": "God",
+     "start": 98.826,
+     "end": 99.286,
+     "score": 0.962
+    },
+    {
+     "w": "today!",
+     "start": 99.406,
+     "end": 100.227,
+     "score": 0.425
+    }
+   ]
+  },
+  {
+   "id": "V3.1",
+   "text": "We could not climb to reach His throne,",
+   "start": 103.449,
+   "end": 106.691,
+   "words": [
+    {
+     "w": "We",
+     "start": 103.449,
+     "end": 103.569,
+     "score": 0.997
+    },
+    {
+     "w": "could",
+     "start": 103.689,
+     "end": 103.909,
+     "score": 0.732
+    },
+    {
+     "w": "not",
+     "start": 104.009,
+     "end": 104.189,
+     "score": 0.385
+    },
+    {
+     "w": "climb",
+     "start": 104.27,
+     "end": 105.05,
+     "score": 0.451
+    },
+    {
+     "w": "to",
+     "start": 105.15,
+     "end": 105.25,
+     "score": 0.626
+    },
+    {
+     "w": "reach",
+     "start": 105.43,
+     "end": 105.751,
+     "score": 0.853
+    },
+    {
+     "w": "His",
+     "start": 105.871,
+     "end": 106.051,
+     "score": 0.886
+    },
+    {
+     "w": "throne,",
+     "start": 106.171,
+     "end": 106.691,
+     "score": 0.488
+    }
+   ]
+  },
+  {
+   "id": "V3.2",
+   "text": "Our sin had built a wall,",
+   "start": 108.412,
+   "end": 110.954,
+   "words": [
+    {
+     "w": "Our",
+     "start": 108.412,
+     "end": 108.492,
+     "score": 0.518
+    },
+    {
+     "w": "sin",
+     "start": 108.612,
+     "end": 108.973,
+     "score": 0.962
+    },
+    {
+     "w": "had",
+     "start": 109.193,
+     "end": 109.593,
+     "score": 0.884
+    },
+    {
+     "w": "built",
+     "start": 109.753,
+     "end": 110.093,
+     "score": 0.798
+    },
+    {
+     "w": "a",
+     "start": 110.314,
+     "end": 110.334,
+     "score": 0.083
+    },
+    {
+     "w": "wall,",
+     "start": 110.494,
+     "end": 110.954,
+     "score": 0.748
+    }
+   ]
+  },
+  {
+   "id": "V3.3",
+   "text": "For holy God must judge all wrong,",
+   "start": 112.175,
+   "end": 115.517,
+   "words": [
+    {
+     "w": "For",
+     "start": 112.175,
+     "end": 112.355,
+     "score": 0.98
+    },
+    {
+     "w": "holy",
+     "start": 112.475,
+     "end": 112.875,
+     "score": 0.918
+    },
+    {
+     "w": "God",
+     "start": 113.015,
+     "end": 113.716,
+     "score": 0.779
+    },
+    {
+     "w": "must",
+     "start": 113.796,
+     "end": 113.976,
+     "score": 0.967
+    },
+    {
+     "w": "judge",
+     "start": 114.096,
+     "end": 114.476,
+     "score": 0.969
+    },
+    {
+     "w": "all",
+     "start": 114.797,
+     "end": 114.877,
+     "score": 0.059
+    },
+    {
+     "w": "wrong,",
+     "start": 114.897,
+     "end": 115.517,
+     "score": 0.02
+    }
+   ]
+  },
+  {
+   "id": "V3.4",
+   "text": "And we have sinned, each one, each all.",
+   "start": 116.057,
+   "end": 119.68,
+   "words": [
+    {
+     "w": "And",
+     "start": 116.057,
+     "end": 116.137,
+     "score": 0.937
+    },
+    {
+     "w": "we",
+     "start": 116.298,
+     "end": 116.398,
+     "score": 0.998
+    },
+    {
+     "w": "have",
+     "start": 116.558,
+     "end": 116.878,
+     "score": 0.857
+    },
+    {
+     "w": "sinned,",
+     "start": 117.058,
+     "end": 117.618,
+     "score": 0.855
+    },
+    {
+     "w": "each",
+     "start": 117.799,
+     "end": 117.979,
+     "score": 0.937
+    },
+    {
+     "w": "one,",
+     "start": 118.519,
+     "end": 118.759,
+     "score": 0.841
+    },
+    {
+     "w": "each",
+     "start": 118.939,
+     "end": 119.219,
+     "score": 0.913
+    },
+    {
+     "w": "all.",
+     "start": 119.52,
+     "end": 119.68,
+     "score": 0.926
+    }
+   ]
+  },
+  {
+   "id": "V3.5",
+   "text": "But Jesus lived the life we couldn't,",
+   "start": 120.901,
+   "end": 123.102,
+   "words": [
+    {
+     "w": "But",
+     "start": 120.901,
+     "end": 121.021,
+     "score": 0.995
+    },
+    {
+     "w": "Jesus",
+     "start": 121.181,
+     "end": 121.621,
+     "score": 0.985
+    },
+    {
+     "w": "lived",
+     "start": 121.741,
+     "end": 121.981,
+     "score": 0.917
+    },
+    {
+     "w": "the",
+     "start": 122.041,
+     "end": 122.101,
+     "score": 0.918
+    },
+    {
+     "w": "life",
+     "start": 122.161,
+     "end": 122.462,
+     "score": 0.977
+    },
+    {
+     "w": "we",
+     "start": 122.562,
+     "end": 122.662,
+     "score": 0.998
+    },
+    {
+     "w": "couldn't,",
+     "start": 122.762,
+     "end": 123.102,
+     "score": 0.814
+    }
+   ]
+  },
+  {
+   "id": "V3.6",
+   "text": "He bore the wrath we earned,",
+   "start": 123.602,
+   "end": 125.264,
+   "words": [
+    {
+     "w": "He",
+     "start": 123.602,
+     "end": 123.702,
+     "score": 0.931
+    },
+    {
+     "w": "bore",
+     "start": 123.863,
+     "end": 124.123,
+     "score": 0.847
+    },
+    {
+     "w": "the",
+     "start": 124.163,
+     "end": 124.243,
+     "score": 0.953
+    },
+    {
+     "w": "wrath",
+     "start": 124.283,
+     "end": 124.583,
+     "score": 0.806
+    },
+    {
+     "w": "we",
+     "start": 124.703,
+     "end": 124.863,
+     "score": 0.985
+    },
+    {
+     "w": "earned,",
+     "start": 125.063,
+     "end": 125.264,
+     "score": 0.516
+    }
+   ]
+  },
+  {
+   "id": "V3.7",
+   "text": "He died, was buried, and He rose,",
+   "start": 125.304,
+   "end": 127.385,
+   "words": [
+    {
+     "w": "He",
+     "start": 125.304,
+     "end": 125.344,
+     "score": 0.476
+    },
+    {
+     "w": "died,",
+     "start": 125.504,
+     "end": 125.804,
+     "score": 0.719
+    },
+    {
+     "w": "was",
+     "start": 125.824,
+     "end": 125.944,
+     "score": 0.701
+    },
+    {
+     "w": "buried,",
+     "start": 126.044,
+     "end": 126.484,
+     "score": 0.567
+    },
+    {
+     "w": "and",
+     "start": 126.765,
+     "end": 126.865,
+     "score": 0.575
+    },
+    {
+     "w": "He",
+     "start": 126.925,
+     "end": 127.005,
+     "score": 0.909
+    },
+    {
+     "w": "rose,",
+     "start": 127.125,
+     "end": 127.385,
+     "score": 0.839
+    }
+   ]
+  },
+  {
+   "id": "V3.8",
+   "text": "And now the way has turned.",
+   "start": 127.485,
+   "end": 134.53,
+   "words": [
+    {
+     "w": "And",
+     "start": 127.485,
+     "end": 127.565,
+     "score": 0.88
+    },
+    {
+     "w": "now",
+     "start": 127.685,
+     "end": 127.865,
+     "score": 0.973
+    },
+    {
+     "w": "the",
+     "start": 127.965,
+     "end": 128.065,
+     "score": 0.67
+    },
+    {
+     "w": "way",
+     "start": 128.205,
+     "end": 129.166,
+     "score": 0.414
+    },
+    {
+     "w": "has",
+     "start": 129.346,
+     "end": 130.127,
+     "score": 0.889
+    },
+    {
+     "w": "turned.",
+     "start": 130.387,
+     "end": 134.53,
+     "score": 0.233
+    }
+   ]
+  },
+  {
+   "id": "B.1",
+   "text": "Thomas knelt and cried aloud,",
+   "start": 134.73,
+   "end": 136.571,
+   "words": [
+    {
+     "w": "Thomas",
+     "start": 134.73,
+     "end": 135.21,
+     "score": 0.732
+    },
+    {
+     "w": "knelt",
+     "start": 135.25,
+     "end": 135.53,
+     "score": 0.771
+    },
+    {
+     "w": "and",
+     "start": 135.59,
+     "end": 135.69,
+     "score": 0.339
+    },
+    {
+     "w": "cried",
+     "start": 135.791,
+     "end": 136.091,
+     "score": 0.98
+    },
+    {
+     "w": "aloud,",
+     "start": 136.191,
+     "end": 136.571,
+     "score": 0.859
+    }
+   ]
+  },
+  {
+   "id": "B.2",
+   "text": "\u201cMy Lord, my God, it's You!\u201d",
+   "start": 136.631,
+   "end": 138.112,
+   "words": [
+    {
+     "w": "\u201cMy",
+     "start": 136.631,
+     "end": 136.771,
+     "score": 0.998
+    },
+    {
+     "w": "Lord,",
+     "start": 136.891,
+     "end": 137.111,
+     "score": 0.971
+    },
+    {
+     "w": "my",
+     "start": 137.171,
+     "end": 137.292,
+     "score": 0.997
+    },
+    {
+     "w": "God,",
+     "start": 137.432,
+     "end": 137.692,
+     "score": 0.785
+    },
+    {
+     "w": "it's",
+     "start": 137.772,
+     "end": 137.892,
+     "score": 0.511
+    },
+    {
+     "w": "You!\u201d",
+     "start": 137.992,
+     "end": 138.112,
+     "score": 0.96
+    }
+   ]
+  },
+  {
+   "id": "B.3",
+   "text": "And Jesus did not turn him back,",
+   "start": 138.833,
+   "end": 140.874,
+   "words": [
+    {
+     "w": "And",
+     "start": 138.833,
+     "end": 138.913,
+     "score": 0.985
+    },
+    {
+     "w": "Jesus",
+     "start": 139.073,
+     "end": 139.473,
+     "score": 0.997
+    },
+    {
+     "w": "did",
+     "start": 139.593,
+     "end": 139.753,
+     "score": 0.999
+    },
+    {
+     "w": "not",
+     "start": 139.873,
+     "end": 140.033,
+     "score": 0.888
+    },
+    {
+     "w": "turn",
+     "start": 140.113,
+     "end": 140.354,
+     "score": 0.933
+    },
+    {
+     "w": "him",
+     "start": 140.474,
+     "end": 140.554,
+     "score": 0.641
+    },
+    {
+     "w": "back,",
+     "start": 140.674,
+     "end": 140.874,
+     "score": 0.963
+    }
+   ]
+  },
+  {
+   "id": "B.4",
+   "text": "For every word was true.",
+   "start": 140.934,
+   "end": 142.475,
+   "words": [
+    {
+     "w": "For",
+     "start": 140.934,
+     "end": 141.134,
+     "score": 0.886
+    },
+    {
+     "w": "every",
+     "start": 141.374,
+     "end": 141.614,
+     "score": 0.956
+    },
+    {
+     "w": "word",
+     "start": 141.734,
+     "end": 141.955,
+     "score": 0.998
+    },
+    {
+     "w": "was",
+     "start": 142.035,
+     "end": 142.155,
+     "score": 0.88
+    },
+    {
+     "w": "true.",
+     "start": 142.255,
+     "end": 142.475,
+     "score": 0.99
+    }
+   ]
+  },
+  {
+   "id": "B.5",
+   "text": "Come, all who weary, all who stray,",
+   "start": 142.555,
+   "end": 144.696,
+   "words": [
+    {
+     "w": "Come,",
+     "start": 142.555,
+     "end": 142.795,
+     "score": 0.639
+    },
+    {
+     "w": "all",
+     "start": 142.935,
+     "end": 143.055,
+     "score": 0.834
+    },
+    {
+     "w": "who",
+     "start": 143.115,
+     "end": 143.256,
+     "score": 0.886
+    },
+    {
+     "w": "weary,",
+     "start": 143.376,
+     "end": 143.836,
+     "score": 0.674
+    },
+    {
+     "w": "all",
+     "start": 144.076,
+     "end": 144.176,
+     "score": 0.606
+    },
+    {
+     "w": "who",
+     "start": 144.216,
+     "end": 144.296,
+     "score": 0.041
+    },
+    {
+     "w": "stray,",
+     "start": 144.376,
+     "end": 144.696,
+     "score": 0.873
+    }
+   ]
+  },
+  {
+   "id": "B.6",
+   "text": "Repent and look to Him,",
+   "start": 144.797,
+   "end": 146.558,
+   "words": [
+    {
+     "w": "Repent",
+     "start": 144.797,
+     "end": 145.237,
+     "score": 0.968
+    },
+    {
+     "w": "and",
+     "start": 145.357,
+     "end": 145.437,
+     "score": 0.651
+    },
+    {
+     "w": "look",
+     "start": 145.537,
+     "end": 145.737,
+     "score": 0.977
+    },
+    {
+     "w": "to",
+     "start": 145.897,
+     "end": 146.077,
+     "score": 0.985
+    },
+    {
+     "w": "Him,",
+     "start": 146.338,
+     "end": 146.558,
+     "score": 0.977
+    }
+   ]
+  },
+  {
+   "id": "B.7",
+   "text": "His mercy is a rushing stream,",
+   "start": 146.898,
+   "end": 148.999,
+   "words": [
+    {
+     "w": "His",
+     "start": 146.898,
+     "end": 147.018,
+     "score": 0.834
+    },
+    {
+     "w": "mercy",
+     "start": 147.118,
+     "end": 147.558,
+     "score": 0.903
+    },
+    {
+     "w": "is",
+     "start": 147.839,
+     "end": 147.919,
+     "score": 0.986
+    },
+    {
+     "w": "a",
+     "start": 148.039,
+     "end": 148.059,
+     "score": 0.746
+    },
+    {
+     "w": "rushing",
+     "start": 148.219,
+     "end": 148.599,
+     "score": 0.833
+    },
+    {
+     "w": "stream,",
+     "start": 148.659,
+     "end": 148.999,
+     "score": 0.95
+    }
+   ]
+  },
+  {
+   "id": "B.8",
+   "text": "Whose grace will never dim.",
+   "start": 149.079,
+   "end": 155.644,
+   "words": [
+    {
+     "w": "Whose",
+     "start": 149.079,
+     "end": 149.239,
+     "score": 0.973
+    },
+    {
+     "w": "grace",
+     "start": 149.28,
+     "end": 149.52,
+     "score": 0.927
+    },
+    {
+     "w": "will",
+     "start": 149.56,
+     "end": 149.72,
+     "score": 0.797
+    },
+    {
+     "w": "never",
+     "start": 149.84,
+     "end": 151.721,
+     "score": 0.581
+    },
+    {
+     "w": "dim.",
+     "start": 152.001,
+     "end": 155.644,
+     "score": 0.078
+    }
+   ]
+  },
+  {
+   "id": "FC.1",
+   "text": "Worthy is the Son of God,",
+   "start": 156.224,
+   "end": 158.286,
+   "words": [
+    {
+     "w": "Worthy",
+     "start": 156.224,
+     "end": 156.765,
+     "score": 0.859
+    },
+    {
+     "w": "is",
+     "start": 156.985,
+     "end": 157.045,
+     "score": 0.931
+    },
+    {
+     "w": "the",
+     "start": 157.125,
+     "end": 157.205,
+     "score": 0.983
+    },
+    {
+     "w": "Son",
+     "start": 157.325,
+     "end": 157.605,
+     "score": 0.977
+    },
+    {
+     "w": "of",
+     "start": 157.725,
+     "end": 157.765,
+     "score": 0.997
+    },
+    {
+     "w": "God,",
+     "start": 157.905,
+     "end": 158.286,
+     "score": 0.99
+    }
+   ]
+  },
+  {
+   "id": "FC.2",
+   "text": "Jesus, Lord of all!",
+   "start": 158.446,
+   "end": 159.787,
+   "words": [
+    {
+     "w": "Jesus,",
+     "start": 158.446,
+     "end": 158.866,
+     "score": 0.469
+    },
+    {
+     "w": "Lord",
+     "start": 158.966,
+     "end": 159.266,
+     "score": 0.708
+    },
+    {
+     "w": "of",
+     "start": 159.326,
+     "end": 159.366,
+     "score": 0.993
+    },
+    {
+     "w": "all!",
+     "start": 159.666,
+     "end": 159.787,
+     "score": 0.667
+    }
+   ]
+  },
+  {
+   "id": "FC.3",
+   "text": "Risen King and Savior near,",
+   "start": 160.587,
+   "end": 162.408,
+   "words": [
+    {
+     "w": "Risen",
+     "start": 160.587,
+     "end": 160.967,
+     "score": 0.65
+    },
+    {
+     "w": "King",
+     "start": 161.107,
+     "end": 161.388,
+     "score": 0.25
+    },
+    {
+     "w": "and",
+     "start": 161.448,
+     "end": 161.528,
+     "score": 0.162
+    },
+    {
+     "w": "Savior",
+     "start": 161.628,
+     "end": 162.048,
+     "score": 0.7
+    },
+    {
+     "w": "near,",
+     "start": 162.228,
+     "end": 162.408,
+     "score": 0.525
+    }
+   ]
+  },
+  {
+   "id": "FC.4",
+   "text": "Before Him we will fall.",
+   "start": 162.508,
+   "end": 164.209,
+   "words": [
+    {
+     "w": "Before",
+     "start": 162.508,
+     "end": 162.989,
+     "score": 0.872
+    },
+    {
+     "w": "Him",
+     "start": 163.049,
+     "end": 163.169,
+     "score": 0.989
+    },
+    {
+     "w": "we",
+     "start": 163.309,
+     "end": 163.429,
+     "score": 0.998
+    },
+    {
+     "w": "will",
+     "start": 163.509,
+     "end": 163.709,
+     "score": 0.937
+    },
+    {
+     "w": "fall.",
+     "start": 163.789,
+     "end": 164.209,
+     "score": 0.878
+    }
+   ]
+  },
+  {
+   "id": "FC.5",
+   "text": "Fully God and fully man,",
+   "start": 164.87,
+   "end": 166.731,
+   "words": [
+    {
+     "w": "Fully",
+     "start": 164.87,
+     "end": 165.19,
+     "score": 0.737
+    },
+    {
+     "w": "God",
+     "start": 165.31,
+     "end": 165.69,
+     "score": 0.961
+    },
+    {
+     "w": "and",
+     "start": 165.791,
+     "end": 165.851,
+     "score": 0.834
+    },
+    {
+     "w": "fully",
+     "start": 165.951,
+     "end": 166.271,
+     "score": 0.736
+    },
+    {
+     "w": "man,",
+     "start": 166.351,
+     "end": 166.731,
+     "score": 0.776
+    }
+   ]
+  },
+  {
+   "id": "FC.6",
+   "text": "Our Rescuer, our Friend,",
+   "start": 166.871,
+   "end": 168.332,
+   "words": [
+    {
+     "w": "Our",
+     "start": 166.871,
+     "end": 166.951,
+     "score": 0.726
+    },
+    {
+     "w": "Rescuer,",
+     "start": 167.051,
+     "end": 167.592,
+     "score": 0.861
+    },
+    {
+     "w": "our",
+     "start": 167.832,
+     "end": 167.932,
+     "score": 0.652
+    },
+    {
+     "w": "Friend,",
+     "start": 168.072,
+     "end": 168.332,
+     "score": 0.874
+    }
+   ]
+  },
+  {
+   "id": "FC.7",
+   "text": "Let every voice and every heart",
+   "start": 168.392,
+   "end": 170.594,
+   "words": [
+    {
+     "w": "Let",
+     "start": 168.392,
+     "end": 168.692,
+     "score": 0.678
+    },
+    {
+     "w": "every",
+     "start": 168.833,
+     "end": 169.053,
+     "score": 0.953
+    },
+    {
+     "w": "voice",
+     "start": 169.193,
+     "end": 169.553,
+     "score": 0.914
+    },
+    {
+     "w": "and",
+     "start": 169.653,
+     "end": 169.733,
+     "score": 0.343
+    },
+    {
+     "w": "every",
+     "start": 169.893,
+     "end": 170.113,
+     "score": 0.988
+    },
+    {
+     "w": "heart",
+     "start": 170.254,
+     "end": 170.594,
+     "score": 0.936
+    }
+   ]
+  },
+  {
+   "id": "FC.8",
+   "text": "Praise Him world without end!",
+   "start": 170.754,
+   "end": 175.797,
+   "words": [
+    {
+     "w": "Praise",
+     "start": 170.754,
+     "end": 171.054,
+     "score": 0.871
+    },
+    {
+     "w": "Him",
+     "start": 171.114,
+     "end": 171.174,
+     "score": 0.183
+    },
+    {
+     "w": "world",
+     "start": 171.314,
+     "end": 174.456,
+     "score": 0.034
+    },
+    {
+     "w": "without",
+     "start": 174.516,
+     "end": 175.337,
+     "score": 0.778
+    },
+    {
+     "w": "end!",
+     "start": 175.557,
+     "end": 175.797,
+     "score": 0.569
+    }
+   ]
+  },
+  {
+   "id": "FC.9",
+   "text": "World without end!",
+   "start": 176.217,
+   "end": 183.222,
+   "words": [
+    {
+     "w": "World",
+     "start": 176.217,
+     "end": 177.498,
+     "score": 0.109
+    },
+    {
+     "w": "without",
+     "start": 178.559,
+     "end": 179.64,
+     "score": 0.658
+    },
+    {
+     "w": "end!",
+     "start": 180.22,
+     "end": 183.222,
+     "score": 0.149
+    }
+   ]
+  },
+  {
+   "id": "T.1",
+   "text": "Worthy is the Son of God,",
+   "start": 192.728,
+   "end": 194.67,
+   "words": [
+    {
+     "w": "Worthy",
+     "start": 192.728,
+     "end": 193.209,
+     "score": 0.672
+    },
+    {
+     "w": "is",
+     "start": 193.409,
+     "end": 193.469,
+     "score": 0.854
+    },
+    {
+     "w": "the",
+     "start": 193.549,
+     "end": 193.649,
+     "score": 0.999
+    },
+    {
+     "w": "Son",
+     "start": 193.769,
+     "end": 194.029,
+     "score": 0.996
+    },
+    {
+     "w": "of",
+     "start": 194.169,
+     "end": 194.209,
+     "score": 1.0
+    },
+    {
+     "w": "God,",
+     "start": 194.33,
+     "end": 194.67,
+     "score": 0.934
+    }
+   ]
+  },
+  {
+   "id": "T.2",
+   "text": "Jesus, Lord of all!",
+   "start": 196.991,
+   "end": 198.692,
+   "words": [
+    {
+     "w": "Jesus,",
+     "start": 196.991,
+     "end": 197.432,
+     "score": 0.923
+    },
+    {
+     "w": "Lord",
+     "start": 197.492,
+     "end": 197.812,
+     "score": 0.24
+    },
+    {
+     "w": "of",
+     "start": 197.852,
+     "end": 197.892,
+     "score": 0.873
+    },
+    {
+     "w": "all!",
+     "start": 198.292,
+     "end": 198.692,
+     "score": 0.58
+    }
+   ]
+  },
+  {
+   "id": "T.3",
+   "text": "Risen King and Savior near,",
+   "start": 201.274,
+   "end": 203.215,
+   "words": [
+    {
+     "w": "Risen",
+     "start": 201.274,
+     "end": 201.674,
+     "score": 0.611
+    },
+    {
+     "w": "King",
+     "start": 201.775,
+     "end": 202.035,
+     "score": 0.426
+    },
+    {
+     "w": "and",
+     "start": 202.115,
+     "end": 202.195,
+     "score": 0.699
+    },
+    {
+     "w": "Savior",
+     "start": 202.295,
+     "end": 202.755,
+     "score": 0.423
+    },
+    {
+     "w": "near,",
+     "start": 202.935,
+     "end": 203.215,
+     "score": 0.094
+    }
+   ]
+  },
+  {
+   "id": "T.4",
+   "text": "Before Him we will fall.",
+   "start": 205.257,
+   "end": 210.7,
+   "words": [
+    {
+     "w": "Before",
+     "start": 205.257,
+     "end": 206.418,
+     "score": 0.274
+    },
+    {
+     "w": "Him",
+     "start": 206.598,
+     "end": 207.338,
+     "score": 0.385
+    },
+    {
+     "w": "we",
+     "start": 207.498,
+     "end": 208.159,
+     "score": 0.116
+    },
+    {
+     "w": "will",
+     "start": 208.779,
+     "end": 209.48,
+     "score": 0.488
+    },
+    {
+     "w": "fall.",
+     "start": 209.78,
+     "end": 210.7,
+     "score": 0.79
+    }
+   ]
+  }
+ ]
+}

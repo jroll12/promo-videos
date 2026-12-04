@@ -1,0 +1,89 @@
+<template>
+  <style>
+    /*{{FONTS}}*/
+    /*{{CSS}}*/
+    /* Bridge: honest questions drift past, clipped at the edge like the chips under a composer; Thomas's answer fills the composer */
+    #th-chips { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 160px, #000 1760px, transparent 1920px); mask-image: linear-gradient(90deg, transparent 0, #000 160px, #000 1760px, transparent 1920px); }
+    #th-row { position: absolute; left: 240px; top: 120px; display: flex; gap: 18px; }
+    .th-chip { position: relative; flex: none; height: 72px; padding: 0 32px; border-radius: 36px; background: #1F2937; box-shadow: inset 0 0 0 2px #374151; display: flex; align-items: center; gap: 16px; white-space: nowrap; font: 400 32px/72px "Inter PV"; color: #D1D5DB; }
+    .th-chip em { font-style: normal; font: 400 28px/72px "Inter PV"; color: #9CA3AF; }
+    #th-ring { position: absolute; left: 210px; top: 290px; width: 1500px; height: 300px; border-radius: 42px; background: #1A2231; box-shadow: inset 0 0 0 2px #7137FF; transform-origin: 50% 50%; }
+    #th-ph { position: absolute; left: 64px; top: 0; height: 300px; font: 400 40px/300px "Inter PV"; color: #9CA3AF; }
+    #th-say { position: absolute; left: 0; top: 0; width: 1500px; text-align: center; white-space: nowrap; font: 600 100px/300px "Outfit PV"; color: #FFFFFF; }
+    #th-say .th-w { display: inline-block; }
+    #th-gk { position: absolute; left: 0; top: 626px; width: 1920px; text-align: center; white-space: nowrap; font: 400 42px/52px "Inter PV"; color: #E5E7EB; }
+    #th-ref { position: absolute; left: 0; top: 694px; width: 1920px; text-align: center; font: 400 30px/36px "Inter PV"; letter-spacing: 0.02em; color: #9CA3AF; }
+    #th-scrim { left: 160px; top: 300px; width: 1600px; height: 520px; }
+    #th-glow { left: 160px; top: 330px; width: 1600px; height: 1100px; }
+    #th-stream { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+  </style>
+  <div data-hf-id="hf-omtj" id="root" data-composition-id="thomas" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-g7z2" id="th-stage" class="th-stage">
+      <div data-hf-id="hf-boxe" id="th-glow" class="th-glow"></div>
+      <svg data-hf-id="hf-ruri" id="th-stream" viewBox="0 0 1920 1080" data-layout-ignore><!--{{STREAM}}--></svg>
+      <div data-hf-id="hf-0pd7" id="th-chips"><div data-hf-id="hf-83re" id="th-row"><!--{{CHIPS}}--></div></div>
+      <div data-hf-id="hf-wf6f" id="th-group">
+        <div data-hf-id="hf-zho8" id="th-ring">
+          <div data-hf-id="hf-21my" id="th-ph">Ask a question here</div>
+          <div data-hf-id="hf-mg4n" id="th-say"><!--{{SAY}}--></div>
+        </div>
+      </div>
+      <div id="th-small">
+        <div data-hf-id="hf-6yxj" id="th-gk">Ὁ κύριός μου καὶ ὁ θεός μου.</div>
+        <div data-hf-id="hf-211e" id="th-ref">John 20:28</div>
+      </div>
+      <div data-hf-id="hf-9cu6" id="th-scrim" class="th-scrim"></div>
+      <!--{{LINES}}-->
+    </div>
+    <div data-hf-id="hf-uxjc" class="th-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = /*{{T}}*/ {};
+      /*{{LIB}}*/
+      const tl = gsap.timeline({ paused: true });
+      const glow = document.querySelector("#th-glow");
+      const dots = Array.from(document.querySelectorAll("#th-stream circle"));
+      gsap.set("#th-group", { transformOrigin: "960px 440px" });
+
+      // "Thomas knelt and cried aloud": questions people still ask drift past, the last one his own
+      T.chips.forEach((t, i) => tl.fromTo("#th-ch" + i, { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.45, ease: "power3.out" }, t));
+      tl.fromTo("#th-row", { x: 0 }, { x: T.drift, duration: T.chipsOut + 0.5, ease: "none" }, 0);
+      tl.to("#th-chips", { autoAlpha: 0, y: -30, duration: 0.5, ease: "power2.in" }, T.chipsOut);
+      // the composer, empty, waiting
+      tl.fromTo("#th-ring", { autoAlpha: 0, scale: 0.94 }, { autoAlpha: 1, scale: 1, duration: 0.5, ease: "power3.out" }, T.ring);
+      tl.to("#th-ph", { autoAlpha: 0, duration: 0.18 }, T.say[0] - 0.2);
+      // "My Lord, my God, it's You!" fills it, word by word as sung; the Greek of John 20:28 beneath
+      T.say.forEach((t, k) => tl.fromTo("#th-say .th-w" + k, { opacity: 0, y: 30, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, ease: "power3.out" }, t - 0.06));
+      tl.fromTo("#th-gk", { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "power2.out" }, T.gk);
+      tl.fromTo("#th-ref", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5 }, T.gk + 0.3);
+      // the answer steps up as the verse goes on, and leaves before the invitation
+      // (the Greek and its reference move up with it at full size, so they stay readable above the 28 px floor)
+      tl.to("#th-group", { y: -230, scale: 0.6, opacity: 0.55, duration: 0.6, ease: "power3.inOut" }, T.groupUp);
+      tl.to("#th-small", { y: -296, duration: 0.6, ease: "power3.inOut" }, T.groupUp);
+      tl.to(["#th-group", "#th-small"], { autoAlpha: 0, y: "-=70", duration: 0.5, ease: "power2.in" }, T.groupOut);
+
+      verse(tl, T.lines);
+      shimmer(tl, T.dur);
+      // "His mercy is a rushing stream": light rises from below and keeps building into the final chorus
+      drive(tl, T.dur, (t) => {
+        const lv = smooth(T.stream0, T.stream0 + 2.5, t) * (0.55 + 0.45 * smooth(T.stream0 + 2.5, T.dur, t));
+        const k = kick(t, T.db, 0.3) * smooth(T.stream0, T.dur, t);
+        glow.style.opacity = (0.15 + 0.6 * lv + 0.2 * k).toFixed(3);
+        const spread = 220 + 520 * smooth(T.stream0, T.dur, t);
+        for (let i = 0; i < dots.length; i++) {
+          const d = T.stream[i]; // [u, speed, phase, r, delay]
+          const age = t - T.stream0 - d[4];
+          if (age < 0 || lv <= 0) { dots[i].setAttribute("opacity", "0"); continue; }
+          const y = 1120 - ((age * d[1] + d[2]) % 1260);
+          const x = 960 + d[0] * spread * (0.55 + 0.45 * (1 - y / 1080)) + 26 * Math.sin(age * 1.3 + d[2]);
+          dots[i].setAttribute("cx", x.toFixed(1));
+          dots[i].setAttribute("cy", y.toFixed(1));
+          dots[i].setAttribute("opacity", (lv * clamp((1120 - y) / 220, 0, 1) * clamp(y / 300, 0, 1)).toFixed(3));
+        }
+      });
+      seam(tl, T.dur, { entry: true, exit: true });
+      window.__timelines["thomas"] = tl;
+    })();
+  </script>
+</template>

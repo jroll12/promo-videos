@@ -52,6 +52,9 @@ export function createProject(root, opts = {}) {
     captionBg: "rgba(10, 23, 11, 0.78)",
     captionInk: "#F7F4EC",
     sfxTrackBase: 5,
+    captions: true, // false: no captions host (a lyric video, where the words are the picture)
+    audio: null, // { src, group, volume, duration }: the film's sound bed (default: the narration, assets/vo/vo.wav)
+    timingPath: "build/timing.json",
     ...opts,
   };
   const rd = (p) => fs.readFileSync(path.join(root, p), "utf8");
@@ -60,9 +63,9 @@ export function createProject(root, opts = {}) {
     fs.writeFileSync(path.join(root, p), s);
   };
 
-  const timing = JSON.parse(rd("build/timing.json"));
-  const sfxMeta = JSON.parse(rd("build/sfx_meta.json"));
-  const script = JSON.parse(rd(o.scriptPath));
+  const timing = JSON.parse(rd(o.timingPath));
+  const sfxMeta = fs.existsSync(path.join(root, "build/sfx_meta.json")) ? JSON.parse(rd("build/sfx_meta.json")) : {};
+  const script = fs.existsSync(path.join(root, o.scriptPath)) ? JSON.parse(rd(o.scriptPath)) : { lines: [] };
   const L = Object.fromEntries(timing.lines.map((l) => [l.id, l]));
   if (timing.provisional) console.warn("WARNING: build/timing.json is provisional (not from a real narration take).");
 
@@ -193,8 +196,10 @@ ${caps.map((c, i) => `    <div class="cap" id="cap-${i}" data-layout-allow-overl
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="${o.width}" data-height="${o.height}">
 ${scenes.map((s) => host(s.id, s.start, s.dur, 1, "graphics")).join("\n")}
-${host("captions", 0, total, 2, "captions")}
-    <audio id="vo" class="clip" src="assets/vo/vo.wav" data-start="0" data-duration="${r3(timing.duration)}" data-track-index="4" data-volume="1" data-audio-group="voiceover"></audio>
+${o.captions ? host("captions", 0, total, 2, "captions") : ""}
+    ${o.audio
+      ? `<audio id="${o.audio.id || "music"}" class="clip" src="${o.audio.src}" data-start="0" data-duration="${r3(o.audio.duration ?? timing.duration)}" data-track-index="4" data-volume="${o.audio.volume ?? 1}" data-audio-group="${o.audio.group || "music"}"></audio>`
+      : `<audio id="vo" class="clip" src="assets/vo/vo.wav" data-start="0" data-duration="${r3(timing.duration)}" data-track-index="4" data-volume="1" data-audio-group="voiceover"></audio>`}
 ${audio}
     </div>
     <script>

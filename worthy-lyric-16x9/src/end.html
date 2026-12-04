@@ -1,0 +1,63 @@
+<template>
+  <style>
+    /*{{FONTS}}*/
+    /*{{CSS}}*/
+    /* Tag and end card: on the final hit every motion stops dead ("no fade-out"), then a hard cut to the card */
+    #en-field { left: -200px; top: -120px; width: 2320px; height: 1320px; }
+    #en-glow { left: 260px; top: 90px; width: 1400px; height: 900px; }
+    #en-scrim { left: 110px; top: 150px; width: 1700px; height: 780px; }
+    #en-pulse { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
+    #en-card { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #111827; visibility: hidden; }
+    #en-title { position: absolute; left: 0; top: 352px; width: 1920px; text-align: center; white-space: nowrap; font: 600 120px/125px "Outfit PV"; }
+    #en-title span { display: inline-block; padding: 0 0.04em; }
+    #en-credit { position: absolute; left: 0; top: 540px; width: 1920px; text-align: center; font: 400 40px/48px "Inter PV"; color: #D1D5DB; }
+    #en-pill { position: absolute; left: 0; top: 636px; width: 1920px; text-align: center; }
+    #en-pill span { display: inline-block; height: 76px; padding: 0 40px; border-radius: 38px; background: #7137FF; font: 600 38px/76px "Inter PV"; letter-spacing: 0.01em; color: #FFFFFF; }
+  </style>
+  <div data-hf-id="hf-gwfo" id="root" data-composition-id="end" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-6k2q" id="en-stage" class="en-stage">
+      <svg data-hf-id="hf-hvln" id="en-field" class="en-field" viewBox="-200 -120 2320 1320" data-layout-ignore>
+        <defs data-hf-id="hf-mh0t"><path data-hf-id="hf-im89" id="en-spk" d="M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z" /></defs>
+        <g data-hf-id="hf-09tu" id="en-stars"><!--{{STARS}}--></g>
+      </svg>
+      <div data-hf-id="hf-onss" id="en-glow" class="en-glow"></div>
+      <div data-hf-id="hf-7noe" id="en-scrim" class="en-scrim"></div>
+      <div data-hf-id="hf-84ug" id="en-pulse">
+        <!--{{LINES}}-->
+      </div>
+    </div>
+    <div data-hf-id="hf-ap9o" id="en-card" data-hold>
+      <div data-hf-id="hf-g0zp" id="en-title"><span data-hf-id="hf-pifg" class="en-grad">Worthy Is the Son of God</span></div>
+      <div data-hf-id="hf-rkv3" id="en-credit">Lyrics written with Apologist AI</div>
+      <div data-hf-id="hf-4fjo" id="en-pill"><span data-hf-id="hf-flp1">apologist.ai</span></div>
+    </div>
+    <div data-hf-id="hf-rdct" class="en-tex"></div>
+  </div>
+  <script>
+    (function () {
+      const T = /*{{T}}*/ {};
+      /*{{LIB}}*/
+      const tl = gsap.timeline({ paused: true });
+      const glow = document.querySelector("#en-glow");
+      const pulse = document.querySelector("#en-pulse");
+      const field = starField("#en-field .en-s", T.stars);
+
+      heads(tl, T.lines);
+      tl.fromTo("#en-field", { scale: 1 }, { scale: 1.06, duration: T.hit, ease: "none", transformOrigin: "50% 50%" }, 0);
+      // the hard cut: no transition, the card is simply there
+      tl.set("#en-stage", { autoAlpha: 0 }, T.cut);
+      tl.set("#en-card", { autoAlpha: 1 }, T.cut);
+      shimmer(tl, T.hit); // the declarations stop shimmering on the hit too
+
+      drive(tl, T.dur, (tt) => {
+        const t = Math.min(tt, T.hit); // the hit stops time for everything that moves
+        const k = kick(t, T.db, 0.24);
+        pulse.style.transform = "scale(" + (1 + 0.012 * k).toFixed(4) + ")";
+        glow.style.opacity = (0.5 + 0.3 * k + 0.08 * Math.sin(t * 0.7)).toFixed(3);
+        field(t, { level: 0.55 * smooth(0, 1.5, t) });
+      });
+      seam(tl, T.dur, { entry: true });
+      window.__timelines["end"] = tl;
+    })();
+  </script>
+</template>

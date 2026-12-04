@@ -1,0 +1,1896 @@
+{
+ "gate_line_starts_within_150ms": "61/63",
+ "pass": true,
+ "words_heard": "324/347 (93%)",
+ "word_delta_median_ms": 29,
+ "word_delta_p90_abs_ms": 133,
+ "sung_not_written": [
+  {
+   "at": 26.19,
+   "sung": "in",
+   "written": "and"
+  },
+  {
+   "at": 41.77,
+   "sung": "many, many way of",
+   "written": "man, Emmanuel,"
+  },
+  {
+   "at": 83.15,
+   "sung": "a",
+   "written": "yet"
+  },
+  {
+   "at": 88.67,
+   "sung": "he manufactured away,",
+   "written": "Emmanuel, the Way,"
+  },
+  {
+   "at": 103.76,
+   "sung": "couldn't",
+   "written": "could not"
+  },
+  {
+   "at": 114.6,
+   "sung": "our",
+   "written": ""
+  },
+  {
+   "at": 126.67,
+   "sung": "any",
+   "written": "and He"
+  },
+  {
+   "at": 130.59,
+   "sung": "done",
+   "written": "turned."
+  },
+  {
+   "at": 151.8,
+   "sung": "diminish.",
+   "written": "dim."
+  },
+  {
+   "at": 171.07,
+   "sung": "in words. We're sounding weighted.",
+   "written": "Him world without end! World without end!"
+  },
+  {
+   "at": 202.25,
+   "sung": "Saviour",
+   "written": "Savior"
+  }
+ ],
+ "written_not_heard": [
+  {
+   "line": "C2.8",
+   "written": "today!"
+  },
+  {
+   "line": "V3.3",
+   "written": "wrong,"
+  }
+ ],
+ "lines": [
+  {
+   "line": "V1.1",
+   "start": 9.286,
+   "d_asr": 0.176,
+   "d_onset": 0.004,
+   "ok": true
+  },
+  {
+   "line": "V1.2",
+   "start": 11.668,
+   "d_asr": -0.082,
+   "d_onset": -0.0,
+   "ok": true
+  },
+  {
+   "line": "V1.3",
+   "start": 13.769,
+   "d_asr": -0.061,
+   "d_onset": 0.017,
+   "ok": true
+  },
+  {
+   "line": "V1.4",
+   "start": 16.031,
+   "d_asr": 0.041,
+   "d_onset": -0.089,
+   "ok": true
+  },
+  {
+   "line": "V1.5",
+   "start": 18.292,
+   "d_asr": 0.102,
+   "d_onset": 0.07,
+   "ok": true
+  },
+  {
+   "line": "V1.6",
+   "start": 20.514,
+   "d_asr": 0.004,
+   "d_onset": 0.034,
+   "ok": true
+  },
+  {
+   "line": "V1.7",
+   "start": 22.735,
+   "d_asr": -0.015,
+   "d_onset": 0.043,
+   "ok": true
+  },
+  {
+   "line": "V1.8",
+   "start": 24.957,
+   "d_asr": -0.033,
+   "d_onset": -0.208,
+   "ok": true
+  },
+  {
+   "line": "C1.1",
+   "start": 31.301,
+   "d_asr": 0.121,
+   "d_onset": 0.093,
+   "ok": true
+  },
+  {
+   "line": "C1.2",
+   "start": 33.582,
+   "d_asr": 0.002,
+   "d_onset": 0.105,
+   "ok": true
+  },
+  {
+   "line": "C1.3",
+   "start": 35.804,
+   "d_asr": -0.046,
+   "d_onset": 0.01,
+   "ok": true
+  },
+  {
+   "line": "C1.4",
+   "start": 37.785,
+   "d_asr": -0.145,
+   "d_onset": 0.012,
+   "ok": true
+  },
+  {
+   "line": "C1.5",
+   "start": 40.227,
+   "d_asr": 0.057,
+   "d_onset": -0.019,
+   "ok": true
+  },
+  {
+   "line": "C1.6",
+   "start": 42.288,
+   "d_asr": null,
+   "d_onset": -0.17,
+   "ok": false
+  },
+  {
+   "line": "C1.7",
+   "start": 43.889,
+   "d_asr": -0.041,
+   "d_onset": -0.525,
+   "ok": true
+  },
+  {
+   "line": "C1.8",
+   "start": 46.211,
+   "d_asr": 0.041,
+   "d_onset": 0.038,
+   "ok": true
+  },
+  {
+   "line": "C1.9",
+   "start": 52.195,
+   "d_asr": -0.005,
+   "d_onset": 0.078,
+   "ok": true
+  },
+  {
+   "line": "V2.1",
+   "start": 58.259,
+   "d_asr": 0.179,
+   "d_onset": 0.064,
+   "ok": true
+  },
+  {
+   "line": "V2.2",
+   "start": 60.7,
+   "d_asr": 0.06,
+   "d_onset": -0.072,
+   "ok": true
+  },
+  {
+   "line": "V2.3",
+   "start": 62.702,
+   "d_asr": -0.018,
+   "d_onset": 0.037,
+   "ok": true
+  },
+  {
+   "line": "V2.4",
+   "start": 65.003,
+   "d_asr": 0.123,
+   "d_onset": 0.063,
+   "ok": true
+  },
+  {
+   "line": "V2.5",
+   "start": 67.125,
+   "d_asr": 0.045,
+   "d_onset": 0.019,
+   "ok": true
+  },
+  {
+   "line": "V2.6",
+   "start": 69.446,
+   "d_asr": -0.034,
+   "d_onset": -0.034,
+   "ok": true
+  },
+  {
+   "line": "V2.7",
+   "start": 71.568,
+   "d_asr": -0.102,
+   "d_onset": 0.039,
+   "ok": true
+  },
+  {
+   "line": "V2.8",
+   "start": 73.849,
+   "d_asr": 0.099,
+   "d_onset": -0.043,
+   "ok": true
+  },
+  {
+   "line": "C2.1",
+   "start": 77.892,
+   "d_asr": -0.018,
+   "d_onset": 0.035,
+   "ok": true
+  },
+  {
+   "line": "C2.2",
+   "start": 80.113,
+   "d_asr": 0.043,
+   "d_onset": 0.149,
+   "ok": true
+  },
+  {
+   "line": "C2.3",
+   "start": 82.315,
+   "d_asr": -0.035,
+   "d_onset": 0.047,
+   "ok": true
+  },
+  {
+   "line": "C2.4",
+   "start": 84.276,
+   "d_asr": -0.154,
+   "d_onset": 0.162,
+   "ok": false
+  },
+  {
+   "line": "C2.5",
+   "start": 86.698,
+   "d_asr": 0.028,
+   "d_onset": -0.046,
+   "ok": true
+  },
+  {
+   "line": "C2.6",
+   "start": 88.559,
+   "d_asr": null,
+   "d_onset": -0.106,
+   "ok": true
+  },
+  {
+   "line": "C2.7",
+   "start": 90.32,
+   "d_asr": -0.03,
+   "d_onset": -0.522,
+   "ok": true
+  },
+  {
+   "line": "C2.8",
+   "start": 92.622,
+   "d_asr": 0.032,
+   "d_onset": 0.038,
+   "ok": true
+  },
+  {
+   "line": "C2.9",
+   "start": 97.685,
+   "d_asr": 0.095,
+   "d_onset": 0.138,
+   "ok": true
+  },
+  {
+   "line": "V3.1",
+   "start": 103.449,
+   "d_asr": 0.249,
+   "d_onset": 0.074,
+   "ok": true
+  },
+  {
+   "line": "V3.2",
+   "start": 108.412,
+   "d_asr": 0.132,
+   "d_onset": -0.025,
+   "ok": true
+  },
+  {
+   "line": "V3.3",
+   "start": 112.175,
+   "d_asr": -0.025,
+   "d_onset": -0.024,
+   "ok": true
+  },
+  {
+   "line": "V3.4",
+   "start": 116.057,
+   "d_asr": -0.063,
+   "d_onset": 0.05,
+   "ok": true
+  },
+  {
+   "line": "V3.5",
+   "start": 120.901,
+   "d_asr": 0.071,
+   "d_onset": 0.018,
+   "ok": true
+  },
+  {
+   "line": "V3.6",
+   "start": 123.602,
+   "d_asr": -0.028,
+   "d_onset": 0.014,
+   "ok": true
+  },
+  {
+   "line": "V3.7",
+   "start": 125.304,
+   "d_asr": -0.006,
+   "d_onset": 0.056,
+   "ok": true
+  },
+  {
+   "line": "V3.8",
+   "start": 127.485,
+   "d_asr": -0.065,
+   "d_onset": 0.065,
+   "ok": true
+  },
+  {
+   "line": "B.1",
+   "start": 134.73,
+   "d_asr": 0.06,
+   "d_onset": 0.141,
+   "ok": true
+  },
+  {
+   "line": "B.2",
+   "start": 136.631,
+   "d_asr": -0.039,
+   "d_onset": -0.001,
+   "ok": true
+  },
+  {
+   "line": "B.3",
+   "start": 138.833,
+   "d_asr": 0.133,
+   "d_onset": 0.047,
+   "ok": true
+  },
+  {
+   "line": "B.4",
+   "start": 140.934,
+   "d_asr": -0.086,
+   "d_onset": -0.04,
+   "ok": true
+  },
+  {
+   "line": "B.5",
+   "start": 142.555,
+   "d_asr": 0.015,
+   "d_onset": 0.043,
+   "ok": true
+  },
+  {
+   "line": "B.6",
+   "start": 144.797,
+   "d_asr": 0.017,
+   "d_onset": -0.159,
+   "ok": true
+  },
+  {
+   "line": "B.7",
+   "start": 146.898,
+   "d_asr": 0.058,
+   "d_onset": 0.02,
+   "ok": true
+  },
+  {
+   "line": "B.8",
+   "start": 149.079,
+   "d_asr": -0.001,
+   "d_onset": -0.086,
+   "ok": true
+  },
+  {
+   "line": "FC.1",
+   "start": 156.224,
+   "d_asr": 0.064,
+   "d_onset": 0.047,
+   "ok": true
+  },
+  {
+   "line": "FC.2",
+   "start": 158.446,
+   "d_asr": 0.046,
+   "d_onset": 0.092,
+   "ok": true
+  },
+  {
+   "line": "FC.3",
+   "start": 160.587,
+   "d_asr": 0.107,
+   "d_onset": 0.108,
+   "ok": true
+  },
+  {
+   "line": "FC.4",
+   "start": 162.508,
+   "d_asr": -0.132,
+   "d_onset": 0.05,
+   "ok": true
+  },
+  {
+   "line": "FC.5",
+   "start": 164.87,
+   "d_asr": 0.04,
+   "d_onset": 0.026,
+   "ok": true
+  },
+  {
+   "line": "FC.6",
+   "start": 166.871,
+   "d_asr": 0.041,
+   "d_onset": -0.133,
+   "ok": true
+  },
+  {
+   "line": "FC.7",
+   "start": 168.392,
+   "d_asr": -0.118,
+   "d_onset": 0.32,
+   "ok": true
+  },
+  {
+   "line": "FC.8",
+   "start": 170.754,
+   "d_asr": 0.084,
+   "d_onset": 0.053,
+   "ok": true
+  },
+  {
+   "line": "FC.9",
+   "start": 176.217,
+   "d_asr": null,
+   "d_onset": 0.053,
+   "ok": true
+  },
+  {
+   "line": "T.1",
+   "start": 192.728,
+   "d_asr": -0.012,
+   "d_onset": -0.265,
+   "ok": true
+  },
+  {
+   "line": "T.2",
+   "start": 196.991,
+   "d_asr": 0.171,
+   "d_onset": 0.138,
+   "ok": true
+  },
+  {
+   "line": "T.3",
+   "start": 201.274,
+   "d_asr": 0.144,
+   "d_onset": 0.137,
+   "ok": true
+  },
+  {
+   "line": "T.4",
+   "start": 205.257,
+   "d_asr": -0.033,
+   "d_onset": 0.027,
+   "ok": true
+  }
+ ],
+ "asr_words": [
+  {
+   "w": "Before",
+   "start": 9.11
+  },
+  {
+   "w": "the",
+   "start": 9.67
+  },
+  {
+   "w": "stars",
+   "start": 9.99
+  },
+  {
+   "w": "were",
+   "start": 10.47
+  },
+  {
+   "w": "hung",
+   "start": 10.63
+  },
+  {
+   "w": "in",
+   "start": 10.95
+  },
+  {
+   "w": "space,",
+   "start": 11.19
+  },
+  {
+   "w": "before",
+   "start": 11.75
+  },
+  {
+   "w": "the",
+   "start": 11.99
+  },
+  {
+   "w": "dawn",
+   "start": 12.23
+  },
+  {
+   "w": "of",
+   "start": 12.71
+  },
+  {
+   "w": "time",
+   "start": 12.95
+  },
+  {
+   "w": "The",
+   "start": 13.83
+  },
+  {
+   "w": "word",
+   "start": 13.99
+  },
+  {
+   "w": "was",
+   "start": 14.39
+  },
+  {
+   "w": "there",
+   "start": 14.63
+  },
+  {
+   "w": "with",
+   "start": 14.87
+  },
+  {
+   "w": "God",
+   "start": 15.11
+  },
+  {
+   "w": "above",
+   "start": 15.51
+  },
+  {
+   "w": "himself,",
+   "start": 15.99
+  },
+  {
+   "w": "both",
+   "start": 16.55
+  },
+  {
+   "w": "God",
+   "start": 16.79
+  },
+  {
+   "w": "and",
+   "start": 17.19
+  },
+  {
+   "w": "light.",
+   "start": 17.35
+  },
+  {
+   "w": "All",
+   "start": 18.19
+  },
+  {
+   "w": "things",
+   "start": 18.51
+  },
+  {
+   "w": "were",
+   "start": 18.83
+  },
+  {
+   "w": "made",
+   "start": 19.07
+  },
+  {
+   "w": "by",
+   "start": 19.31
+  },
+  {
+   "w": "his",
+   "start": 19.55
+  },
+  {
+   "w": "command,",
+   "start": 19.87
+  },
+  {
+   "w": "not",
+   "start": 20.51
+  },
+  {
+   "w": "one",
+   "start": 20.75
+  },
+  {
+   "w": "thing",
+   "start": 20.99
+  },
+  {
+   "w": "stands",
+   "start": 21.31
+  },
+  {
+   "w": "apart.",
+   "start": 21.71
+  },
+  {
+   "w": "The",
+   "start": 22.75
+  },
+  {
+   "w": "Maker",
+   "start": 22.91
+  },
+  {
+   "w": "of",
+   "start": 23.55
+  },
+  {
+   "w": "the",
+   "start": 23.71
+  },
+  {
+   "w": "earth",
+   "start": 23.95
+  },
+  {
+   "w": "and",
+   "start": 24.27
+  },
+  {
+   "w": "sky",
+   "start": 24.51
+  },
+  {
+   "w": "Holds",
+   "start": 24.99
+  },
+  {
+   "w": "every",
+   "start": 25.39
+  },
+  {
+   "w": "world",
+   "start": 25.87
+  },
+  {
+   "w": "in",
+   "start": 26.19
+  },
+  {
+   "w": "heart.",
+   "start": 26.59
+  },
+  {
+   "w": "Worthy",
+   "start": 31.18
+  },
+  {
+   "w": "is",
+   "start": 31.9
+  },
+  {
+   "w": "the",
+   "start": 32.14
+  },
+  {
+   "w": "Son",
+   "start": 32.38
+  },
+  {
+   "w": "of",
+   "start": 32.86
+  },
+  {
+   "w": "God,",
+   "start": 33.02
+  },
+  {
+   "w": "Jesus,",
+   "start": 33.58
+  },
+  {
+   "w": "Lord",
+   "start": 34.14
+  },
+  {
+   "w": "of",
+   "start": 34.54
+  },
+  {
+   "w": "all.",
+   "start": 34.7
+  },
+  {
+   "w": "Born",
+   "start": 35.85
+  },
+  {
+   "w": "in",
+   "start": 36.17
+  },
+  {
+   "w": "flesh,",
+   "start": 36.33
+  },
+  {
+   "w": "yet",
+   "start": 36.65
+  },
+  {
+   "w": "king",
+   "start": 36.97
+  },
+  {
+   "w": "of",
+   "start": 37.21
+  },
+  {
+   "w": "kings,",
+   "start": 37.37
+  },
+  {
+   "w": "before",
+   "start": 37.93
+  },
+  {
+   "w": "him",
+   "start": 38.33
+  },
+  {
+   "w": "we",
+   "start": 38.65
+  },
+  {
+   "w": "will",
+   "start": 38.89
+  },
+  {
+   "w": "fall",
+   "start": 39.13
+  },
+  {
+   "w": "Fully",
+   "start": 40.17
+  },
+  {
+   "w": "God",
+   "start": 40.65
+  },
+  {
+   "w": "and",
+   "start": 41.13
+  },
+  {
+   "w": "fully",
+   "start": 41.29
+  },
+  {
+   "w": "many,",
+   "start": 41.77
+  },
+  {
+   "w": "many",
+   "start": 42.41
+  },
+  {
+   "w": "way",
+   "start": 42.89
+  },
+  {
+   "w": "of",
+   "start": 43.21
+  },
+  {
+   "w": "the",
+   "start": 43.37
+  },
+  {
+   "w": "way",
+   "start": 43.61
+  },
+  {
+   "w": "Let",
+   "start": 43.93
+  },
+  {
+   "w": "every",
+   "start": 44.25
+  },
+  {
+   "w": "tongue",
+   "start": 44.57
+  },
+  {
+   "w": "and",
+   "start": 45.13
+  },
+  {
+   "w": "every",
+   "start": 45.37
+  },
+  {
+   "w": "tribe",
+   "start": 45.61
+  },
+  {
+   "w": "declare",
+   "start": 46.17
+  },
+  {
+   "w": "it",
+   "start": 46.65
+  },
+  {
+   "w": "Christ",
+   "start": 46.97
+  },
+  {
+   "w": "is",
+   "start": 47.69
+  },
+  {
+   "w": "God",
+   "start": 48.01
+  },
+  {
+   "w": "today",
+   "start": 48.57
+  },
+  {
+   "w": "Christ",
+   "start": 52.2
+  },
+  {
+   "w": "is",
+   "start": 52.76
+  },
+  {
+   "w": "God",
+   "start": 53.0
+  },
+  {
+   "w": "today.",
+   "start": 53.48
+  },
+  {
+   "w": "He",
+   "start": 58.08
+  },
+  {
+   "w": "left",
+   "start": 58.48
+  },
+  {
+   "w": "his",
+   "start": 58.8
+  },
+  {
+   "w": "glory,",
+   "start": 59.12
+  },
+  {
+   "w": "took",
+   "start": 59.6
+  },
+  {
+   "w": "our",
+   "start": 59.92
+  },
+  {
+   "w": "frame,",
+   "start": 60.16
+  },
+  {
+   "w": "a",
+   "start": 60.64
+  },
+  {
+   "w": "baby",
+   "start": 60.8
+  },
+  {
+   "w": "in",
+   "start": 61.36
+  },
+  {
+   "w": "the",
+   "start": 61.52
+  },
+  {
+   "w": "hay.",
+   "start": 61.76
+  },
+  {
+   "w": "The",
+   "start": 62.72
+  },
+  {
+   "w": "infinite",
+   "start": 62.96
+  },
+  {
+   "w": "became",
+   "start": 63.84
+  },
+  {
+   "w": "a",
+   "start": 64.32
+  },
+  {
+   "w": "child",
+   "start": 64.48
+  },
+  {
+   "w": "in",
+   "start": 64.88
+  },
+  {
+   "w": "Bethlehem",
+   "start": 65.12
+  },
+  {
+   "w": "that.",
+   "start": 65.84
+  },
+  {
+   "w": "Day.",
+   "start": 66.44
+  },
+  {
+   "w": "The",
+   "start": 67.08
+  },
+  {
+   "w": "fullness",
+   "start": 67.32
+  },
+  {
+   "w": "of",
+   "start": 67.96
+  },
+  {
+   "w": "the",
+   "start": 68.2
+  },
+  {
+   "w": "Godhead",
+   "start": 68.36
+  },
+  {
+   "w": "dwelt",
+   "start": 69.0
+  },
+  {
+   "w": "in",
+   "start": 69.48
+  },
+  {
+   "w": "him",
+   "start": 69.64
+  },
+  {
+   "w": "in",
+   "start": 69.88
+  },
+  {
+   "w": "bodily",
+   "start": 70.12
+  },
+  {
+   "w": "form.",
+   "start": 70.76
+  },
+  {
+   "w": "The",
+   "start": 71.67
+  },
+  {
+   "w": "radiance",
+   "start": 71.83
+  },
+  {
+   "w": "of",
+   "start": 72.39
+  },
+  {
+   "w": "the",
+   "start": 72.63
+  },
+  {
+   "w": "Father's",
+   "start": 72.79
+  },
+  {
+   "w": "light,",
+   "start": 73.43
+  },
+  {
+   "w": "our",
+   "start": 73.75
+  },
+  {
+   "w": "shelter",
+   "start": 73.99
+  },
+  {
+   "w": "from",
+   "start": 74.63
+  },
+  {
+   "w": "the",
+   "start": 74.95
+  },
+  {
+   "w": "storm.",
+   "start": 75.35
+  },
+  {
+   "w": "Worthy",
+   "start": 77.91
+  },
+  {
+   "w": "is",
+   "start": 78.47
+  },
+  {
+   "w": "the",
+   "start": 78.71
+  },
+  {
+   "w": "Son",
+   "start": 78.95
+  },
+  {
+   "w": "of",
+   "start": 79.35
+  },
+  {
+   "w": "God,",
+   "start": 79.59
+  },
+  {
+   "w": "Jesus,",
+   "start": 80.07
+  },
+  {
+   "w": "Lord",
+   "start": 80.63
+  },
+  {
+   "w": "of",
+   "start": 81.03
+  },
+  {
+   "w": "all.",
+   "start": 81.19
+  },
+  {
+   "w": "Born",
+   "start": 82.35
+  },
+  {
+   "w": "in",
+   "start": 82.67
+  },
+  {
+   "w": "flesh,",
+   "start": 82.83
+  },
+  {
+   "w": "a",
+   "start": 83.15
+  },
+  {
+   "w": "king",
+   "start": 83.47
+  },
+  {
+   "w": "of",
+   "start": 83.71
+  },
+  {
+   "w": "kings,",
+   "start": 83.87
+  },
+  {
+   "w": "before",
+   "start": 84.43
+  },
+  {
+   "w": "him",
+   "start": 84.83
+  },
+  {
+   "w": "we",
+   "start": 85.15
+  },
+  {
+   "w": "will",
+   "start": 85.39
+  },
+  {
+   "w": "fall",
+   "start": 85.63
+  },
+  {
+   "w": "Fully",
+   "start": 86.67
+  },
+  {
+   "w": "God",
+   "start": 87.15
+  },
+  {
+   "w": "and",
+   "start": 87.55
+  },
+  {
+   "w": "fully",
+   "start": 87.79
+  },
+  {
+   "w": "man,",
+   "start": 88.19
+  },
+  {
+   "w": "he",
+   "start": 88.67
+  },
+  {
+   "w": "manufactured",
+   "start": 88.91
+  },
+  {
+   "w": "away,",
+   "start": 89.87
+  },
+  {
+   "w": "let",
+   "start": 90.35
+  },
+  {
+   "w": "every",
+   "start": 90.67
+  },
+  {
+   "w": "tongue",
+   "start": 90.99
+  },
+  {
+   "w": "and",
+   "start": 91.55
+  },
+  {
+   "w": "every",
+   "start": 91.79
+  },
+  {
+   "w": "tribe",
+   "start": 92.03
+  },
+  {
+   "w": "declare",
+   "start": 92.59
+  },
+  {
+   "w": "it",
+   "start": 93.07
+  },
+  {
+   "w": "Christ",
+   "start": 93.39
+  },
+  {
+   "w": "is",
+   "start": 94.11
+  },
+  {
+   "w": "God",
+   "start": 94.35
+  },
+  {
+   "w": "Christ",
+   "start": 97.59
+  },
+  {
+   "w": "is",
+   "start": 98.47
+  },
+  {
+   "w": "God",
+   "start": 98.79
+  },
+  {
+   "w": "today.",
+   "start": 99.43
+  },
+  {
+   "w": "We",
+   "start": 103.2
+  },
+  {
+   "w": "couldn't",
+   "start": 103.76
+  },
+  {
+   "w": "climb",
+   "start": 104.32
+  },
+  {
+   "w": "to",
+   "start": 105.12
+  },
+  {
+   "w": "reach",
+   "start": 105.36
+  },
+  {
+   "w": "his",
+   "start": 105.84
+  },
+  {
+   "w": "throne.",
+   "start": 106.16
+  },
+  {
+   "w": "Our",
+   "start": 108.28
+  },
+  {
+   "w": "sin",
+   "start": 108.6
+  },
+  {
+   "w": "had",
+   "start": 109.32
+  },
+  {
+   "w": "built",
+   "start": 109.72
+  },
+  {
+   "w": "a",
+   "start": 110.2
+  },
+  {
+   "w": "wall",
+   "start": 110.44
+  },
+  {
+   "w": "For",
+   "start": 112.2
+  },
+  {
+   "w": "holy",
+   "start": 112.44
+  },
+  {
+   "w": "God",
+   "start": 113.0
+  },
+  {
+   "w": "must",
+   "start": 113.64
+  },
+  {
+   "w": "judge",
+   "start": 114.04
+  },
+  {
+   "w": "our",
+   "start": 114.6
+  },
+  {
+   "w": "all",
+   "start": 115.0
+  },
+  {
+   "w": "And",
+   "start": 116.12
+  },
+  {
+   "w": "we",
+   "start": 116.36
+  },
+  {
+   "w": "have",
+   "start": 116.6
+  },
+  {
+   "w": "sinned",
+   "start": 117.0
+  },
+  {
+   "w": "each",
+   "start": 117.72
+  },
+  {
+   "w": "one,",
+   "start": 118.2
+  },
+  {
+   "w": "each",
+   "start": 118.84
+  },
+  {
+   "w": "all",
+   "start": 119.32
+  },
+  {
+   "w": "But",
+   "start": 120.83
+  },
+  {
+   "w": "Jesus",
+   "start": 121.07
+  },
+  {
+   "w": "lived",
+   "start": 121.63
+  },
+  {
+   "w": "the",
+   "start": 122.03
+  },
+  {
+   "w": "life",
+   "start": 122.27
+  },
+  {
+   "w": "we",
+   "start": 122.51
+  },
+  {
+   "w": "couldn't.",
+   "start": 122.75
+  },
+  {
+   "w": "He",
+   "start": 123.63
+  },
+  {
+   "w": "bore",
+   "start": 123.79
+  },
+  {
+   "w": "the",
+   "start": 124.11
+  },
+  {
+   "w": "wrath",
+   "start": 124.27
+  },
+  {
+   "w": "we",
+   "start": 124.67
+  },
+  {
+   "w": "earned.",
+   "start": 124.83
+  },
+  {
+   "w": "He",
+   "start": 125.31
+  },
+  {
+   "w": "died",
+   "start": 125.39
+  },
+  {
+   "w": "was",
+   "start": 125.63
+  },
+  {
+   "w": "Buried",
+   "start": 126.19
+  },
+  {
+   "w": "any",
+   "start": 126.67
+  },
+  {
+   "w": "rose",
+   "start": 127.07
+  },
+  {
+   "w": "and",
+   "start": 127.55
+  },
+  {
+   "w": "now",
+   "start": 127.71
+  },
+  {
+   "w": "the",
+   "start": 128.03
+  },
+  {
+   "w": "way",
+   "start": 128.35
+  },
+  {
+   "w": "has",
+   "start": 129.39
+  },
+  {
+   "w": "done",
+   "start": 130.59
+  },
+  {
+   "w": "Thomas",
+   "start": 134.67
+  },
+  {
+   "w": "knelt",
+   "start": 135.23
+  },
+  {
+   "w": "and",
+   "start": 135.63
+  },
+  {
+   "w": "cried",
+   "start": 135.79
+  },
+  {
+   "w": "aloud,",
+   "start": 136.11
+  },
+  {
+   "w": "My",
+   "start": 136.67
+  },
+  {
+   "w": "Lord,",
+   "start": 136.91
+  },
+  {
+   "w": "my",
+   "start": 137.23
+  },
+  {
+   "w": "God,",
+   "start": 137.39
+  },
+  {
+   "w": "it's",
+   "start": 137.71
+  },
+  {
+   "w": "you.",
+   "start": 137.95
+  },
+  {
+   "w": "And",
+   "start": 138.7
+  },
+  {
+   "w": "Jesus",
+   "start": 139.02
+  },
+  {
+   "w": "did",
+   "start": 139.58
+  },
+  {
+   "w": "not",
+   "start": 139.82
+  },
+  {
+   "w": "turn",
+   "start": 140.06
+  },
+  {
+   "w": "him",
+   "start": 140.46
+  },
+  {
+   "w": "back,",
+   "start": 140.62
+  },
+  {
+   "w": "for",
+   "start": 141.02
+  },
+  {
+   "w": "every",
+   "start": 141.26
+  },
+  {
+   "w": "word",
+   "start": 141.58
+  },
+  {
+   "w": "was",
+   "start": 141.98
+  },
+  {
+   "w": "true.",
+   "start": 142.14
+  },
+  {
+   "w": "Come",
+   "start": 142.54
+  },
+  {
+   "w": "all",
+   "start": 142.94
+  },
+  {
+   "w": "who",
+   "start": 143.1
+  },
+  {
+   "w": "weary,",
+   "start": 143.42
+  },
+  {
+   "w": "all",
+   "start": 143.98
+  },
+  {
+   "w": "who",
+   "start": 144.14
+  },
+  {
+   "w": "stray,",
+   "start": 144.38
+  },
+  {
+   "w": "repent",
+   "start": 144.78
+  },
+  {
+   "w": "and",
+   "start": 145.26
+  },
+  {
+   "w": "look.",
+   "start": 145.42
+  },
+  {
+   "w": "To",
+   "start": 146.04
+  },
+  {
+   "w": "him,",
+   "start": 146.28
+  },
+  {
+   "w": "his",
+   "start": 146.84
+  },
+  {
+   "w": "mercy",
+   "start": 147.16
+  },
+  {
+   "w": "is",
+   "start": 147.72
+  },
+  {
+   "w": "a",
+   "start": 147.96
+  },
+  {
+   "w": "rushing",
+   "start": 148.12
+  },
+  {
+   "w": "stream",
+   "start": 148.6
+  },
+  {
+   "w": "whose",
+   "start": 149.08
+  },
+  {
+   "w": "grace",
+   "start": 149.32
+  },
+  {
+   "w": "will",
+   "start": 149.8
+  },
+  {
+   "w": "never",
+   "start": 150.04
+  },
+  {
+   "w": "diminish.",
+   "start": 151.8
+  },
+  {
+   "w": "Worthy",
+   "start": 156.16
+  },
+  {
+   "w": "is",
+   "start": 156.88
+  },
+  {
+   "w": "the",
+   "start": 157.12
+  },
+  {
+   "w": "Son",
+   "start": 157.28
+  },
+  {
+   "w": "of",
+   "start": 157.68
+  },
+  {
+   "w": "God,",
+   "start": 157.92
+  },
+  {
+   "w": "Jesus",
+   "start": 158.4
+  },
+  {
+   "w": "Lord",
+   "start": 158.96
+  },
+  {
+   "w": "of",
+   "start": 159.36
+  },
+  {
+   "w": "all.",
+   "start": 159.6
+  },
+  {
+   "w": "Risen",
+   "start": 160.48
+  },
+  {
+   "w": "King",
+   "start": 161.04
+  },
+  {
+   "w": "and",
+   "start": 161.44
+  },
+  {
+   "w": "Savior,",
+   "start": 161.6
+  },
+  {
+   "w": "near",
+   "start": 162.24
+  },
+  {
+   "w": "before",
+   "start": 162.64
+  },
+  {
+   "w": "him",
+   "start": 162.96
+  },
+  {
+   "w": "we",
+   "start": 163.36
+  },
+  {
+   "w": "will",
+   "start": 163.52
+  },
+  {
+   "w": "fall.",
+   "start": 163.76
+  },
+  {
+   "w": "Fully",
+   "start": 164.83
+  },
+  {
+   "w": "God",
+   "start": 165.39
+  },
+  {
+   "w": "and",
+   "start": 165.71
+  },
+  {
+   "w": "fully",
+   "start": 165.95
+  },
+  {
+   "w": "man,",
+   "start": 166.35
+  },
+  {
+   "w": "our",
+   "start": 166.83
+  },
+  {
+   "w": "rescuer,",
+   "start": 166.99
+  },
+  {
+   "w": "our",
+   "start": 167.79
+  },
+  {
+   "w": "friend,",
+   "start": 167.95
+  },
+  {
+   "w": "let",
+   "start": 168.51
+  },
+  {
+   "w": "every",
+   "start": 168.83
+  },
+  {
+   "w": "voice",
+   "start": 169.07
+  },
+  {
+   "w": "and",
+   "start": 169.55
+  },
+  {
+   "w": "every",
+   "start": 169.87
+  },
+  {
+   "w": "heart",
+   "start": 170.11
+  },
+  {
+   "w": "praise",
+   "start": 170.67
+  },
+  {
+   "w": "in",
+   "start": 171.07
+  },
+  {
+   "w": "words.",
+   "start": 171.55
+  },
+  {
+   "w": "We're",
+   "start": 178.71
+  },
+  {
+   "w": "sounding",
+   "start": 179.11
+  },
+  {
+   "w": "weighted.",
+   "start": 182.87
+  },
+  {
+   "w": "Worthy",
+   "start": 192.74
+  },
+  {
+   "w": "is",
+   "start": 193.3
+  },
+  {
+   "w": "the",
+   "start": 193.54
+  },
+  {
+   "w": "Son",
+   "start": 193.7
+  },
+  {
+   "w": "of",
+   "start": 194.18
+  },
+  {
+   "w": "God",
+   "start": 194.42
+  },
+  {
+   "w": "Jesus",
+   "start": 196.82
+  },
+  {
+   "w": "Lord",
+   "start": 197.54
+  },
+  {
+   "w": "of",
+   "start": 197.86
+  },
+  {
+   "w": "all",
+   "start": 198.1
+  },
+  {
+   "w": "Risen",
+   "start": 201.13
+  },
+  {
+   "w": "King",
+   "start": 201.77
+  },
+  {
+   "w": "and",
+   "start": 202.09
+  },
+  {
+   "w": "Saviour",
+   "start": 202.25
+  },
+  {
+   "w": "near",
+   "start": 202.89
+  },
+  {
+   "w": "Before",
+   "start": 205.29
+  },
+  {
+   "w": "Him",
+   "start": 206.57
+  },
+  {
+   "w": "we",
+   "start": 207.93
+  },
+  {
+   "w": "will",
+   "start": 208.81
+  },
+  {
+   "w": "fall",
+   "start": 209.77
+  }
+ ],
+ "asr_transcript": "[9.1] Before the stars were hung in space, before [12.0] the dawn of time The word was there [14.9] with God above himself, both God and light. [18.2] All things were made by his command, not [20.8] one thing stands apart. The Maker of the [23.9] earth and sky Holds every world in heart. [31.2] Worthy is the Son of God, Jesus, Lord [34.5] of all. Born in flesh, yet king of [37.4] kings, before him we will fall Fully God [41.1] and fully many, many way of the way [43.9] Let every tongue and every tribe declare it [47.0] Christ is God today Christ is God today. [58.1] He left his glory, took our frame, a [60.8] baby in the hay. The infinite became a [64.5] child in Bethlehem that. Day. The fullness of [68.2] the Godhead dwelt in him in bodily form. [71.7] The radiance of the Father's light, our shelter [74.6] from the storm. Worthy is the Son of [79.6] God, Jesus, Lord of all. Born in flesh, [83.2] a king of kings, before him we will [85.6] fall Fully God and fully man, he manufactured [89.9] away, let every tongue and every tribe declare [93.1] it Christ is God Christ is God today. [103.2] We couldn't climb to reach his throne. Our [108.6] sin had built a wall For holy God [113.6] must judge our all And we have sinned [117.7] each one, each all But Jesus lived the [122.3] life we couldn't. He bore the wrath we [124.8] earned. He died was Buried any rose and [127.7] now the way has done Thomas knelt and [135.8] cried aloud, My Lord, my God, it's you. [138.7] And Jesus did not turn him back, for [141.3] every word was true. Come all who weary, [144.0] all who stray, repent and look. To him, [146.8] his mercy is a rushing stream whose grace [149.8] will never diminish. Worthy is the Son of [157.9] God, Jesus Lord of all. Risen King and [161.6] Savior, near before him we will fall. Fully [165.4] God and fully man, our rescuer, our friend, [168.5] let every voice and every heart praise in [171.6] words. We're sounding weighted. Worthy is the Son [194.2] of God Jesus Lord of all Risen King [202.1] and Saviour near Before Him we will fall"
+}
