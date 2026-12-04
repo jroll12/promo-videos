@@ -42,10 +42,6 @@
     .c2-scrim { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(17, 24, 39, 0.9) 0%, rgba(17, 24, 39, 0.7) 48%, rgba(17, 24, 39, 0) 100%); }
     .c2-field { position: absolute; overflow: visible; }
     /* verse line art: one stroke weight, one ink, drawn on as the line is sung (never filled); a wide faint copy is the glow */
-    .c2-art { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
-    .c2-ak path { fill: none; stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; stroke-linejoin: round; }
-    .c2-ak .c2-gl { stroke-width: 11; stroke-opacity: 0.14; }
-    .c2-ak .c2-co { stroke-width: 2.5; }
     /* chorus (stamped three times: c1, c2, fc). The site's stair: eyebrow (the line just sung), headline (the declaration), subhead (the scripture it echoes) */
     #c2-glow { left: 260px; top: 90px; width: 1400px; height: 900px; }
     #c2-scrim { left: 110px; top: 150px; width: 1700px; height: 780px; }
@@ -179,17 +175,6 @@
               if (L.ghost != null) tl.to(el + "-e", { opacity: 0, duration: 0.3 }, L.out);
             }
           }
-        });
-      }
-      // verse line art, rows [t, dur, dim, out, kind, linear]: kind 0 a stroke drawn on, kind 1 a point of light that blooms.
-      // dim (to 35%) and out are local times or null; nothing is measured at runtime (every path has pathLength 1)
-      function ink(tl, rows) {
-        rows.forEach((r, i) => {
-          const g = "#" + P + "-a" + i;
-          if (r[4] === 1) { tl.fromTo(g, { attr: { transform: "scale(0)" } }, { attr: { transform: "scale(1)" }, duration: r[1], ease: "back.out(2.2)" }, r[0]); tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: Math.min(0.25, r[1]), ease: "none" }, r[0]); }
-          else tl.fromTo(g + " path", { strokeDashoffset: 1 }, { strokeDashoffset: 0, autoRound: false, duration: r[1], ease: r[5] ? "none" : "power1.inOut" }, r[0]);
-          if (r[2] != null && (r[3] == null || r[2] < r[3] - 0.5)) tl.fromTo(g, { opacity: 1 }, { opacity: 0.35, duration: 0.5, ease: "power1.out", immediateRender: false }, r[2]);
-          if (r[3] != null) tl.fromTo(g, { opacity: r[2] != null && r[2] < r[3] - 0.5 ? 0.35 : 1 }, { opacity: 0, duration: 0.45, ease: "power1.in", immediateRender: false }, r[3]);
         });
       }
       // a seeded star field: twinkle, bloom from an origin, gather toward a point; data rows [x, y, scale, base, period, phase]

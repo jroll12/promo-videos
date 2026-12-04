@@ -13,17 +13,14 @@
     #th-say .th-w { display: inline-block; }
     #th-gk { position: absolute; left: 0; top: 626px; width: 1920px; text-align: center; white-space: nowrap; font: 400 42px/52px "Inter PV"; color: #E5E7EB; }
     #th-ref { position: absolute; left: 0; top: 694px; width: 1920px; text-align: center; font: 400 30px/36px "Inter PV"; letter-spacing: 0.02em; color: #9CA3AF; }
-    #th-scrim { left: 160px; top: 640px; width: 1600px; height: 440px; }
+    #th-scrim { left: 160px; top: 300px; width: 1600px; height: 520px; }
     #th-glow { left: 160px; top: 330px; width: 1600px; height: 1100px; }
-    #th-flow path { fill: none; stroke: #F4EEFF; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 0.012 0.05; }
     #th-stream { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
   </style>
   <div data-hf-id="hf-omtj" id="root" data-composition-id="thomas" data-width="1920" data-height="1080">
     <div data-hf-id="hf-g7z2" id="th-stage" class="th-stage">
       <div data-hf-id="hf-boxe" id="th-glow" class="th-glow"></div>
       <svg data-hf-id="hf-ruri" id="th-stream" viewBox="0 0 1920 1080" data-layout-ignore><!--{{STREAM}}--></svg>
-      <svg id="th-art" class="th-art" viewBox="0 0 1920 1080" data-layout-ignore><!--{{ART}}--></svg>
-      <svg id="th-flow" class="th-art" viewBox="0 0 1920 1080" data-layout-ignore><!--{{FLOW}}--></svg>
       <div data-hf-id="hf-0pd7" id="th-chips"><div data-hf-id="hf-83re" id="th-row"><!--{{CHIPS}}--></div></div>
       <div data-hf-id="hf-wf6f" id="th-group">
         <div data-hf-id="hf-zho8" id="th-ring">
@@ -66,15 +63,10 @@
       tl.to("#th-small", { y: -296, duration: 0.6, ease: "power3.inOut" }, T.groupUp);
       tl.to(["#th-group", "#th-small"], { autoAlpha: 0, y: "-=70", duration: 0.5, ease: "power2.in" }, T.groupOut);
 
-      ink(tl, T.art);
       verse(tl, T.lines);
       shimmer(tl, T.dur);
       // "His mercy is a rushing stream": light rises from below and keeps building into the final chorus
-      const flow = document.querySelector("#th-flow");
       drive(tl, T.dur, (t) => {
-        // the stream runs: light dashes travel along the drawn waves, faster on the downbeats
-        flow.style.opacity = (0.75 * smooth(T.flow0, T.flow0 + 1.2, t)).toFixed(3);
-        flow.style.strokeDashoffset = (-(t * 0.035 + 0.02 * kick(t, T.db, 0.4))).toFixed(4);
         const lv = smooth(T.stream0, T.stream0 + 2.5, t) * (0.55 + 0.45 * smooth(T.stream0 + 2.5, T.dur, t));
         const k = kick(t, T.db, 0.3) * smooth(T.stream0, T.dur, t);
         glow.style.opacity = (0.15 + 0.6 * lv + 0.2 * k).toFixed(3);

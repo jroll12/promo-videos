@@ -4,18 +4,18 @@
 1. Theology is Tier 1 and needs Jake Carlson's sign-off.
 2. The music licence is unknown.
 
-## Revision 2 (Jarret's notes on the first delivery)
-| Note | Change |
+## Revision 3 (current): simplified, every lyric centred
+Jarret's note on revision 2: the drawn line art (stairs, stream waves, rings) looked awkward and generated; the backgrounds work; centre the lyrics for the whole song.
+
+| Change | Detail |
 | --- | --- |
-| Verses are stale; too many dead stretches above the lyrics | Thin violet line art draws itself on above every verse line as it is sung, then dims or clears for the next. Imagery and its meaning are listed for Jake below |
-| Remove the Pliny quote and "Before dawn, they met to sing" | Removed. The intro is "Worthy Is the Son of God" alone |
-| Verse 1's first line was centred, the rest at the bottom | "Before the stars were hung in space," is now a normal bottom-band line like every other verse line |
+| Line art removed | Every drawn stroke and point from revision 2 is gone: stars on threads, horizon, rings, orbits, manger, roofline, stair, walking line, cross, converging paths, stream waves |
+| Every verse line centred | Verses use the same two-line stair as before (previous line dimmed above), now at the centre of the frame, at 60 px against the chorus's 128 to 168 px so verse and chorus still differ |
+| Backgrounds kept | Star field, first star, constellation, falling star, warm light, rain, rays, brick wall, the crack and light on "He rose", the bridge chips, composer and rising particles |
+| Moved for the centre | Verse 2's light point rises to y 300; "The Infinite" sits around it with "became a child" under it. The bridge composer now rises as "Thomas knelt and cried aloud" clears the centre |
+| Kept from revision 2 | Title-only intro (no Pliny), Verse 1's first line treated like every other line, the `autoRound` fix so the crack on "He rose" draws down the wall |
 
-Only the 16:9 film changed. The 9:16 short starts at the final chorus, so it has no verse, intro or Pliny text and is unchanged. Choruses are unchanged.
-
-**Blind review of the 1080p render** (a separate reviewer saw only contact sheets and timed lyrics). Acted on: the wall verse had about 6 s with nothing above the lyrics (lines 3 and 4), now filled as in the table below, and the cross is drawn heavier. Not acted on, on purpose: choruses, the bridge composer and the lyric type (outside Jarret's notes; he called the lyrics "good"), the manger and spinner-like rings (a taste call, listed here), and a claim that the title is off-centre (measured: centred at x 960, y 547).
-
-**Fixed while building revision 2:** GSAP rounds pixel values by default, so stroke draw-ons (and revision 1's crack on "He rose" and the constellation lines) snapped on whole instead of drawing. Every draw-on now sets `autoRound: false`, so the crack now runs down the wall over 0.36 s as designed.
+Rendered at 1080p only. The 9:16 short has no verses, so its source is unchanged since revision 1 and its 1080p file is the revision 1 render.
 
 ## Needs a human before it goes out
 1. **Jake Carlson, Tier 1 theology sign-off.** Use the claim check below.
@@ -36,7 +36,7 @@ Only the 16:9 film changed. The 9:16 short starts at the final chorus, so it has
 5. **Optional:** a native speaker glances at the Latin, Spanish and French pills. They are verbatim from published Bibles (see RESEARCH.md).
 
 ## Theological claim check (for Jake)
-The lyrics are supplied (Apologist AI, via Jarret). The film adds only scripture references, Philippians 2:11 in five languages, and (revision 2) line art whose meanings are listed below.
+The lyrics are supplied (Apologist AI, via Jarret). The film adds only scripture references and Philippians 2:11 in five languages.
 
 | Claim in the lyric | Assessment | Note for the approver |
 | --- | --- | --- |
@@ -56,32 +56,7 @@ The lyrics are supplied (Apologist AI, via Jarret). The film adds only scripture
 
 None of these adds a claim.
 
-**Revision 2 line art (for Jake).** No figure of Jesus or of any person appears anywhere: a point of light stands in for Him, so no tradition's way of depicting Christ is chosen.
-
-| Line | Drawn above it | Meaning, and any risk |
-| --- | --- | --- |
-| V1.1 Before the stars were hung in space | Four stars lowered on threads | Literal image of the lyric |
-| V1.2 Before the dawn of time | A horizon with a dawn that has not risen | Before creation; no claim |
-| V1.3 The Word was there with God above | One point of light above the horizon, rays on "God" | Light for the Word (John 1:1, 1:5) |
-| V1.4 Himself both God and Light | The light's rays close into rings | Same; echoes "both God and Light" |
-| V1.5–6 All things were made / Not one thing stands apart | The constellation (existing) | Creation through Him (Colossians 1:16) |
-| V1.7–8 The Maker of the earth and sky / Holds every world and heart | The earth's limb, three orbits around the light, a point on "heart" | Colossians 1:17, "hold together" |
-| V2.1 He left His glory, took our frame | Glory rays high, a path down to one point | Kenosis as descent (Philippians 2:6–7) |
-| V2.2 A baby in the hay | A drawn manger with hay, the light resting in it | Luke 2:7. The child is the light, not a figure |
-| V2.4 In Bethlehem that day | A low roofline with three lit windows | Place only; the skyline is generic, not a historical reconstruction |
-| V2.5–6 The fullness of the Godhead dwelt / In Him, in bodily form | Rings filling out from the point, a close ring on "bodily" | Colossians 2:9 |
-| V2.8 Our shelter from the storm | Two arcs over the light as the rain stops | Isaiah 25:4 |
-| V3.1 We could not climb to reach His throne | A stair that stops short; a throne-light out of reach | Human effort falls short (no claim beyond the lyric) |
-| V3.3 For holy God must judge all wrong | A beam comes down from the throne-light and stops at a bar against the wall | God's holiness meets the barrier of sin (Isaiah 59:2). No claim beyond the lyric |
-| V3.4 And we have sinned, each one, each all | Five small grey lights, one lit per word | Each person, as in Romans 3:23 |
-| V3.5 But Jesus lived the life we couldn't | One unbroken line walks the length of the wall, light at its head | His sinless life as an unbroken line |
-| V3.6 He bore the wrath we earned | **A plain cross** drawn on the wall ("bore", then "wrath") | The only explicit religious symbol added. It is pan-Christian, but it sits on the penal-substitution line above, so Jake should see it |
-| V3.7 He died, was buried, and He rose | The cross dims on "died" and is gone before "rose" | Resurrection carried by the existing crack and light |
-| V3.8 And now the way has turned | The stair is drawn again, complete, up to a light | The way opened by Him (John 14:6 is not cited on screen) |
-| B.5 Come, all who weary, all who stray | Eight lights drawn in from the frame edges to one light | Matthew 11:28 |
-| B.6 Repent and look to Him | A ring, then the light brightens on "Him" | Acts 3:19 |
-| B.7 His mercy is a rushing stream | Five flowing lines with light moving along them | Poetic, as in the lyric |
-| B.8 Whose grace will never dim | A wide ring that holds until the scene ends | Lamentations 3:22–23 |
+**Revision 3:** no added imagery beyond the backgrounds listed above. The cross and the other revision 2 motifs were removed, so nothing new needs Jake's review beyond the lyric itself.
 
 ## Creative calls (and the storylines not built)
 - **Built: "Asked humbly, answered boldly."** The site's eyebrow, headline and subhead stair is the lyric grammar. The screenshots return transformed:
@@ -114,7 +89,7 @@ None of these adds a claim.
 
 **Pending Jarret's ear:** the sync-proof render.
 
-**Revision 2 render (measured):** 16:9 1080p only, 1920 x 1080, 6446 frames, 214.87 s, A/V offset 0.0 ms, -14.0 LUFS, pop scan clean (the only spike is the planned hard cut at 210.93 s). No 4K or 9:16 was re-rendered for revision 2; the 4K and 9:16 files in the table below are revision 1.
+**Revision 3 render (measured):** PENDING
 
 **Final renders, revision 1 (measured on the delivered files):**
 

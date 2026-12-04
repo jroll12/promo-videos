@@ -75,7 +75,6 @@ Each phrase is a verbatim excerpt from the published Bible named. All are public
 ## 3. Synthesized or creative (my choices, not facts)
 - **Every visual device is illustrative,** not a claim:
   - the star field and constellation;
-  - the revision 2 line art above every verse line (see the imagery table in REVIEW.md);
   - the falling star;
   - the brick wall and its crack;
   - the composer ring;
@@ -99,5 +98,5 @@ Each phrase is a verbatim excerpt from the published Bible named. All are public
 
 ## Revision 2 notes
 - **Removed:** the Pliny the Younger quote, its source line and the "Before dawn, they met to sing" eyebrow. The intro is the title alone. No historical claim remains in the film.
-- **Removed:** the typed answer line and caret on "Before the stars were hung in space,". It is now an ordinary verse line in the bottom band.
-- **Added:** line art above each verse line. It is illustration only and adds no factual claim. Its meanings are listed for Jake in REVIEW.md.
+- **Removed:** the typed answer line and caret on "Before the stars were hung in space,". It is now an ordinary verse line like every other line (centred since revision 3).
+- **Revision 3:** the revision 2 line art was removed again; the film adds no imagery beyond its backgrounds.

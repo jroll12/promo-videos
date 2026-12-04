@@ -11,7 +11,7 @@
     #wl-crack { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
     #wl-crack path { fill: none; stroke: #B177FF; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
     #wl-dark { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #05070C; opacity: 0; }
-    #wl-scrim { left: 160px; top: 650px; width: 1600px; height: 430px; }
+    #wl-scrim { left: 160px; top: 300px; width: 1600px; height: 520px; }
   </style>
   <div data-hf-id="hf-7lsv" id="root" data-composition-id="wall" data-width="1920" data-height="1080">
     <div data-hf-id="hf-6t5e" id="wl-stage" class="wl-stage">
@@ -23,7 +23,6 @@
         <svg data-hf-id="hf-cuxh" id="wl-crack" viewBox="0 0 1920 1080" data-layout-ignore><path data-hf-id="hf-t77y" id="wl-path" pathLength="1" d="__CRACK__" /></svg>
       </div>
       <div data-hf-id="hf-55eh" id="wl-dark"></div>
-      <svg id="wl-art" class="wl-art" viewBox="0 0 1920 1080" data-layout-ignore><!--{{ART}}--></svg>
       <div data-hf-id="hf-ztke" id="wl-scrim" class="wl-scrim"></div>
       <!--{{LINES}}-->
     </div>
@@ -58,9 +57,6 @@
       tl.to("#wl-light", { scaleX: 1, duration: T.open1 - T.open0, ease: "power2.inOut" }, T.open0);
       tl.to("#wl-top", { opacity: 0, duration: 1.2 }, T.rose + 0.4);
 
-      // the line art; "lived the life we couldn't": the light at the head of the line walks the length of the wall
-      ink(tl, T.art);
-      tl.fromTo(document.querySelector("#wl-a" + T.walk[2]).parentNode, { attr: { transform: "translate(140 332)" } }, { attr: { transform: "translate(1780 332)" }, duration: T.walk[1] - T.walk[0], ease: "none", immediateRender: false }, T.walk[0]);
       verse(tl, T.lines);
       shimmer(tl, T.dur);
       seam(tl, T.dur, { entry: true, exit: true });

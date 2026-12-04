@@ -19,7 +19,3 @@
     .__P__-scrim { position: absolute; border-radius: 50%; background: radial-gradient(50% 50% at 50% 50%, rgba(17, 24, 39, 0.9) 0%, rgba(17, 24, 39, 0.7) 48%, rgba(17, 24, 39, 0) 100%); }
     .__P__-field { position: absolute; overflow: visible; }
     /* verse line art: one stroke weight, one ink, drawn on as the line is sung (never filled); a wide faint copy is the glow */
-    .__P__-art { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
-    .__P__-ak path { fill: none; stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; stroke-linejoin: round; }
-    .__P__-ak .__P__-gl { stroke-width: 11; stroke-opacity: 0.14; }
-    .__P__-ak .__P__-co { stroke-width: 2.5; }

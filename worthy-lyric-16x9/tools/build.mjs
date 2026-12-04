@@ -69,7 +69,7 @@ function spans(P, words, hl, verse, k0 = 0) {
 // verse stair. groups: arrays of line ids; the stair resets between groups. groupOut[i]: when group i's last lines leave (null: with the scene)
 function verse(sc, groups, o = {}) {
   const loc = at(sc), P = sc.P;
-  const top = o.top ?? 820, up = 92, ds = 0.8;
+  const top = o.top ?? 512, up = 92, ds = 0.8;
   const lines = [];
   let html = "";
   groups.forEach((ids, gi) => {
@@ -186,158 +186,6 @@ function dots(seed, n, box) {
   }
   return pack(els, 8).join("\n          ");
 }
-// verse line art (revision 2): strokes drawn on as the line is sung, and points of light. Everything stays above y 680,
-// clear of the lyric band. No figures: light stands in for Christ. Rows feed ink() in src/_lib.js.
-function art(P) {
-  const rows = [], els = [];
-  const num = (v) => (v == null ? null : r3(v));
-  const ink = `url(#${P}-ink)`;
-  return {
-    line(d, t, dur, o = {}) {
-      const i = rows.length, c = o.c ?? ink;
-      rows.push([r3(t), r3(dur), num(o.dim), num(o.out), 0, o.linear ? 1 : 0]);
-      els.push(`<g class="${P}-ak" id="${P}-a${i}"${o.op != null ? ` opacity="${o.op}"` : ""}><path class="${P}-gl" d="${d}" pathLength="1" stroke="${c}" /><path class="${P}-co" d="${d}" pathLength="1" stroke="${c}"${o.w ? ` style="stroke-width:${o.w}px"` : ""} /></g>`);
-      return i;
-    },
-    point(x, y, r, t, o = {}) {
-      const i = rows.length;
-      rows.push([r3(t), r3(o.d ?? 0.55), num(o.dim), num(o.out), 1, 0]);
-      els.push(`<g transform="translate(${r3(x)} ${r3(y)})"><g id="${P}-a${i}" opacity="0"><circle r="${r3(r * 4)}" fill="url(#${P}-halo)" /><circle r="${r3(r)}" fill="${o.c ?? "#FFFFFF"}" /></g></g>`);
-      return i;
-    },
-    rows,
-    html: () =>
-      `<defs><linearGradient id="${P}-ink" gradientUnits="userSpaceOnUse" x1="160" y1="0" x2="1760" y2="0"><stop offset="0" stop-color="#8B5CFF" /><stop offset="0.5" stop-color="#D8C4FF" /><stop offset="1" stop-color="#8B5CFF" /></linearGradient>` +
-      `<radialGradient id="${P}-halo"><stop offset="0" stop-color="#F4EEFF" stop-opacity="0.75" /><stop offset="0.35" stop-color="#B177FF" stop-opacity="0.28" /><stop offset="1" stop-color="#7137FF" stop-opacity="0" /></radialGradient></defs>\n        ` +
-      pack(els, 1).join("\n        "),
-  };
-}
-// shape helpers (SVG path data)
-const circ = (cx, cy, r) => `M ${r3(cx)} ${r3(cy - r)} A ${r} ${r} 0 1 1 ${r3(cx - 0.01)} ${r3(cy - r)}`;
-const ell = (cx, cy, rx, ry) => `M ${r3(cx - rx)} ${r3(cy)} A ${rx} ${ry} 0 1 1 ${r3(cx + rx)} ${r3(cy)} A ${rx} ${ry} 0 1 1 ${r3(cx - rx)} ${r3(cy)}`;
-const rays = (cx, cy, n, r0, r1, a0 = 0) =>
-  Array.from({ length: n }, (_, k) => {
-    const a = a0 + (k / n) * 2 * Math.PI;
-    return `M ${r3(cx + Math.cos(a) * r0)} ${r3(cy + Math.sin(a) * r0)} L ${r3(cx + Math.cos(a) * r1)} ${r3(cy + Math.sin(a) * r1)}`;
-  }).join(" ");
-
-const steps = (x, y, n, dx, dy) => {
-  let d = `M ${x} ${y}`;
-  for (let k = 0; k < n; k++) d += ` H ${(x += dx)} V ${(y -= dy)}`;
-  return d;
-};
-const wave = (x0, x1, y, amp, len, ph) => {
-  let d = "";
-  for (let x = x0; x <= x1; x += 16) d += `${d ? " L" : "M"} ${x} ${r3(y + amp * Math.sin(((x - x0) / len) * 2 * Math.PI + ph))}`;
-  return d;
-};
-const cue = (loc) => ({ w: (id, word) => loc(W(id, word)), s: (id) => loc(L[id].start), e: (id) => loc(L[id].end) });
-
-// Verse 1: stars hung on threads, a horizon before the dawn, the Word as light, the earth, the worlds held in orbit
-function creationArt(P, loc) {
-  const A = art(P), { w, s } = cue(loc);
-  const C = [960, 290], lightOut = s("V1.5") - 0.15;
-  [[430, 200], [700, 330], [1230, 250], [1500, 170]].forEach(([x, y], k) => {
-    A.line(`M ${x} -10 L ${x} ${y - 16}`, w("V1.1", "hung") - 0.12 + k * 0.09, 0.5, { op: 0.75, out: s("V1.3") });
-    A.point(x, y, 5, w("V1.1", "hung") + 0.3 + k * 0.09, { out: s("V1.3") });
-  });
-  A.line("M 200 612 Q 960 556 1720 612", s("V1.2") - 0.05, 1.3, { dim: s("V1.4"), out: lightOut });
-  A.line("M 860 614 Q 960 592 1060 614", w("V1.2", "dawn"), 0.7, { op: 0.5, out: s("V1.3") });
-  A.point(C[0], C[1], 9, w("V1.3", "Word") - 0.05, { d: 0.6, out: lightOut });
-  A.line(rays(C[0], C[1], 12, 34, 84, Math.PI / 12), w("V1.3", "God") - 0.05, 0.6, { out: lightOut });
-  A.line(circ(C[0], C[1], 130), w("V1.4", "God") - 0.05, 0.7, { out: lightOut });
-  A.line(circ(C[0], C[1], 200), w("V1.4", "Light") - 0.05, 0.8, { op: 0.6, out: lightOut });
-  A.line(rays(C[0], C[1], 24, 150, 250), w("V1.4", "Light") + 0.05, 0.6, { op: 0.5, out: lightOut });
-  A.line("M 540 669 A 800 800 0 0 1 1380 669", w("V1.7", "Maker") - 0.05, 1.1);
-  A.line("M 520 634 A 840 840 0 0 1 1400 634", w("V1.7", "sky") - 0.05, 0.9, { op: 0.45 });
-  const O = [[230, 62, "Holds", 0.6], [360, 98, "every", 2.2], [490, 132, "world", 4.0]];
-  O.forEach(([rx, ry, word, a]) => {
-    A.line(ell(960, 300, rx, ry), w("V1.8", word) - 0.05, 0.9, { op: 0.75 });
-    A.point(960 + rx * Math.cos(a), 300 + ry * Math.sin(a), 5, w("V1.8", word) + 0.75, { c: "#D8C4FF" });
-  });
-  A.point(960, 300, 11, w("V1.8", "heart") - 0.05, { d: 0.6 });
-  return A;
-}
-
-// Verse 2: the star's path down, a manger, Bethlehem's roofline, the fullness as rings, a shelter over the light
-function incarnationArt(P, loc, [px, py]) {
-  const A = art(P), { w, s, e } = cue(loc);
-  const radOut = w("V2.7", "radiance") - 0.2;
-  A.line(rays(1240, 150, 10, 30, 70), w("V2.1", "glory") - 0.15, 0.5, { out: s("V2.2") });
-  A.line(`M 1240 150 C 1190 270 1020 320 ${px} ${py - 22}`, s("V2.1"), e("V2.2") - 0.1 - s("V2.1"), { op: 0.55, out: w("V2.2", "hay") + 0.3 });
-  const manger = `M 800 500 L 1120 500 M 822 500 Q 960 592 1098 500 M 790 640 L 872 524 M 872 640 L 790 524 M 1130 640 L 1048 524 M 1048 640 L 1130 524`;
-  A.line(manger, w("V2.2", "baby") - 0.05, 0.9, { out: s("V2.3") - 0.12 });
-  const hay = Array.from({ length: 11 }, (_, k) => { const x = 828 + k * 26; return `M ${x} 500 L ${x + (k % 2 ? 10 : -8)} ${474 + (k % 3) * 6}`; }).join(" ");
-  A.line(hay, w("V2.2", "hay") - 0.05, 0.5, { op: 0.8, out: s("V2.3") - 0.12 });
-  // Bethlehem: flat roofs and one dome, low in the middle so the light stays above them
-  const R = rng(731);
-  let d = "M 180 660", x = 180;
-  while (x < 1740) {
-    const wdt = 70 + Math.floor(R() * 70), mid = Math.abs(x + wdt / 2 - 960) < 260;
-    const h = mid ? 560 + Math.floor(R() * 40) : 500 + Math.floor(R() * 80);
-    if (!mid && x > 440 && x < 560) d += ` V ${h} H ${x + 10} Q ${x + wdt / 2} ${h - 70} ${x + wdt - 10} ${h} H ${x + wdt}`;
-    else d += ` V ${h} H ${x + wdt}`;
-    x += wdt;
-  }
-  d += " V 660";
-  A.line(d, s("V2.4") - 0.05, 1.5, { linear: true, dim: s("V2.5"), out: radOut });
-  [[352, 600], [1290, 590], [1530, 560]].forEach(([wx, wy], k) => A.point(wx, wy, 3.5, w("V2.4", "day") + k * 0.12, { c: "#FFE8CD", dim: s("V2.5"), out: radOut }));
-  [[90, "fullness"], [140, "Godhead"], [200, "dwelt"]].forEach(([r, word]) => A.line(circ(px, py, r), w("V2.5", word) - 0.05, 0.7, { dim: s("V2.7"), out: radOut }));
-  A.line(circ(px, py, 58), w("V2.6", "bodily") - 0.05, 0.6, { c: "#F4EEFF", out: radOut });
-  A.line(`M 690 ${py} Q 960 ${py - 300} 1230 ${py}`, w("V2.8", "shelter") - 0.05, 0.9);
-  A.line(`M 640 ${py + 12} Q 960 ${py - 350} 1280 ${py + 12}`, w("V2.8", "shelter") + 0.25, 0.9, { op: 0.45 });
-  return A;
-}
-
-// Verse 3: a stair that falls short of the throne, a life walked the length of the wall, a cross, the stair completed
-function wallArt(P, loc) {
-  const A = art(P), { w, s } = cue(loc);
-  A.line(steps(380, 640, 7, 70, 50), w("V3.1", "climb") - 0.1, 1.5, { linear: true, dim: s("V3.2"), out: s("V3.3") });
-  A.point(1300, 150, 10, w("V3.1", "throne") - 0.05, { d: 0.6, dim: s("V3.3"), out: w("V3.4", "sinned") });
-  A.line(rays(1300, 150, 16, 32, 84), w("V3.1", "throne") + 0.1, 0.6, { op: 0.6, dim: s("V3.3"), out: w("V3.4", "sinned") });
-  // "For holy God must judge all wrong": a beam comes down from the throne and stops at a bar against the wall
-  const judgeOut = s("V3.5") - 0.2;
-  A.line("M 1300 176 V 470", w("V3.3", "holy") - 0.05, 0.9, { dim: w("V3.4", "sinned"), out: judgeOut });
-  A.line("M 1210 470 H 1390", w("V3.3", "wrong") - 0.15, 0.4, { dim: w("V3.4", "sinned"), out: judgeOut });
-  // "And we have sinned, each one, each all": one grey light for each of us, lit as it is sung
-  [["we", 600], [ "have", 780], ["sinned", 960], ["one", 1140], ["all", 1320]].forEach(([word, x]) => A.point(x, 540, 6, w("V3.4", word) - 0.05, { c: "#9CA3AF", out: judgeOut }));
-  const t0 = s("V3.5"), t1 = s("V3.6") - 0.1, walkOut = s("V3.6") + 0.35;
-  A.line("M 140 332 H 1780", t0, t1 - t0, { linear: true, out: walkOut });
-  const head = A.point(140, 332, 8, t0 - 0.2, { d: 0.3, out: walkOut });
-  A.line("M 960 130 V 640", w("V3.6", "bore") - 0.05, 0.6, { c: "#F4EEFF", w: 4, dim: w("V3.7", "died"), out: w("V3.7", "rose") - 0.35 });
-  A.line("M 790 290 H 1130", w("V3.6", "wrath") - 0.05, 0.45, { c: "#F4EEFF", w: 4, dim: w("V3.7", "died"), out: w("V3.7", "rose") - 0.35 });
-  A.line(steps(380, 660, 10, 58, 52), w("V3.8", "way") + 0.2, 2.0, { linear: true });
-  A.point(960, 128, 10, w("V3.8", "way") + 2.1, { d: 0.7 });
-  return { A, walk: [r3(t0), r3(t1), head] };
-}
-
-// Bridge: the weary and the strays come in from every edge to one light; a stream of mercy; a grace that does not dim
-function thomasArt(P, loc) {
-  const A = art(P), { w, s } = cue(loc);
-  const [cx, cy] = [960, 330], conv = w("B.7", "rushing");
-  const E = [[150, 110], [150, 560], [1770, 110], [1770, 560], [520, 40], [1400, 40], [330, 650], [1590, 650]];
-  const span = w("B.5", "stray") - s("B.5");
-  A.point(cx, cy, 9, w("B.5", "Come") - 0.05, { d: 0.6 });
-  E.forEach(([x, y], k) => {
-    const t = s("B.5") + (k / E.length) * span, ang = Math.atan2(y - cy, x - cx);
-    const ex = cx + Math.cos(ang) * 62, ey = cy + Math.sin(ang) * 62;
-    const qx = (x + ex) / 2 + 80 * Math.sin(ang), qy = (y + ey) / 2 - 80 * Math.cos(ang); // every path bends the same way: a gentle inward spiral
-    A.point(x, y, 4, t - 0.05, { d: 0.35, c: "#D8C4FF", dim: s("B.7"), out: conv });
-    A.line(`M ${x} ${y} Q ${r3(qx)} ${r3(qy)} ${r3(ex)} ${r3(ey)}`, t, 1.5, { dim: s("B.7"), out: conv });
-  });
-  A.line(circ(cx, cy, 64), w("B.6", "look") - 0.05, 0.6, { c: "#F4EEFF" });
-  A.point(cx, cy, 15, w("B.6", "Him") - 0.05, { d: 0.7 });
-  const flow = [];
-  [430, 478, 526, 574, 622].forEach((y, k) => {
-    const d = wave(160, 1760, y, 16 + k * 3, 300 + k * 40, k * 1.3);
-    flow.push(d);
-    A.line(d, w("B.7", "mercy") + k * 0.12, 1.3, { linear: true, op: 0.7 });
-  });
-  A.line(circ(cx, cy, 230), w("B.8", "grace") - 0.05, 2.2, { op: 0.7 });
-  A.point(cx, cy, 20, w("B.8", "never") - 0.05, { d: 0.9 });
-  return { A, flow, flow0: r3(w("B.7", "mercy") + 1.2) };
-}
-
 const db = (sc) => local(sc, BEATS.downbeats);
 const scenes = [];
 const events = {};
@@ -363,14 +211,13 @@ const events = {};
     "\n          " +
     cons.map(([x, y], i) => `<g transform="translate(${x} ${y}) scale(${i % 3 === 1 ? 20 : 15})"><use class="cr-cs" id="cr-cs${i}" href="#cr-spk" fill="${i % 2 ? "#D8C4FF" : "#FFFFFF"}" /></g>`).join("\n          ");
   const pre = nearest(BEATS.downbeats.filter((b) => b > L["V1.8"].end), L["V1.8"].end + 0.3);
-  const V = verse(sc, [["V1.1", "V1.2", "V1.3", "V1.4", "V1.5", "V1.6", "V1.7", "V1.8"]], { top: 800, groupOut: [loc(pre)] });
-  const A = creationArt(P, loc);
+  const V = verse(sc, [["V1.1", "V1.2", "V1.3", "V1.4", "V1.5", "V1.6", "V1.7", "V1.8"]], { groupOut: [loc(pre)] });
   const T = {
-    spark: loc(W("V1.1", "stars") - 0.04), sx: 960, sy: 290, art: A.rows,
+    spark: loc(W("V1.1", "stars") - 0.04), sx: 960, sy: 290,
     stars: st.rows, cons, consIn: loc(W("V1.5", "made")), consDraw: loc(L["V1.6"].start), consOut: loc(L["V1.8"].start - 0.2),
     gather0: loc(L["V1.8"].start), gather1: loc(L["V1.8"].end + 0.3), pre: loc(pre), beats: local(sc, BEATS.beats), lines: V.lines,
   };
-  writeScene("creation", sc, T, { ART: A.html(), STARS: st.html, DOTS: dots(102, 520, [-380, -280, 2300, 1360]), CONS: consHtml, LINES: V.html });
+  writeScene("creation", sc, T, { STARS: st.html, DOTS: dots(102, 520, [-380, -280, 2300, 1360]), CONS: consHtml, LINES: V.html });
   events["the first star blooms (stars)"] = sc.start + T.spark;
   events["the field gathers (Holds every world)"] = sc.start + T.gather0;
   events["camera rush into the chorus"] = pre;
@@ -437,7 +284,7 @@ chorus(SC.c1, "C1", { refs: true });
 // ── incarnation: Verse 2 ──
 {
   const sc = SC.incarnation, loc = at(sc), P = sc.P;
-  const point = [960, 470]; // raised (revision 2) so the manger, roofline and rings sit above the lyric band
+  const point = [960, 300]; // above the centred lyrics, so the warm light never sits behind text
   const st = stars(P, 201, 120, [40, 30, 1880, 520]);
   const w3 = ws("V2.3"), m3 = meta["V2.3"]; // The Infinite became a child
   const R = rng(211), rain = [], rainEls = [];
@@ -453,15 +300,14 @@ chorus(SC.c1, "C1", { refs: true });
     rays.push(`<polygon points="0,0 ${pt(a - wdt)} ${pt(a + wdt)}" fill="url(#ic-rg)" opacity="${r3(0.5 + Rr() * 0.5)}" />`);
   }
   const raysHtml = `<defs><radialGradient id="ic-rg" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1150"><stop offset="0" stop-color="#F4EEFF" stop-opacity="0.28" /><stop offset="0.5" stop-color="#B177FF" stop-opacity="0.08" /><stop offset="1" stop-color="#B177FF" stop-opacity="0" /></radialGradient></defs>${pack(rays, 6).join("\n        ")}`;
-  const V = verse(sc, [["V2.1", "V2.2"], ["V2.4", "V2.5", "V2.6", "V2.7", "V2.8"]], { top: 820, groupOut: [loc(L["V2.3"].start - 0.45), null] });
-  const A = incarnationArt(P, loc, point);
+  const V = verse(sc, [["V2.1", "V2.2"], ["V2.4", "V2.5", "V2.6", "V2.7", "V2.8"]], { groupOut: [loc(L["V2.3"].start - 0.45), null] });
   const T = {
-    art: A.rows, point, from: [1240, 150], fall: loc(L["V2.1"].start), land: loc(L["V2.2"].end - 0.1), stars: st.rows,
-    inf: w3.slice(0, 2).map(loc), infTop: 236, shrink: loc(w3[2] - 0.05), child: w3.slice(2).map(loc), childTop: point[1] + 40, childOut: loc(L["V2.4"].start - 0.42),
+    point, from: [1240, 150], fall: loc(L["V2.1"].start), land: loc(L["V2.2"].end - 0.1), stars: st.rows,
+    inf: w3.slice(0, 2).map(loc), infTop: 262, shrink: loc(w3[2] - 0.05), child: w3.slice(2).map(loc), childTop: 548, childOut: loc(L["V2.4"].start - 0.42),
     fullness: loc(W("V2.5", "fullness") - 0.1), radiance: loc(W("V2.7", "radiance") - 0.1), rain0: loc(L["V2.6"].start), storm: loc(W("V2.8", "storm")), rain, lines: V.lines,
   };
   writeScene("incarnation", sc, T, {
-    ART: A.html(), STARS: st.html, RAIN: pack(rainEls, 6).join("\n        "), RAYS: raysHtml,
+    STARS: st.html, RAIN: pack(rainEls, 6).join("\n        "), RAYS: raysHtml,
     INF: spans("ic", m3.words.slice(0, 2), [true, true], false), CHILD: spans("ic", m3.words.slice(2), [false, false, false], false), LINES: V.html,
   });
   events["star lands (a baby in the hay)"] = sc.start + T.land;
@@ -501,14 +347,13 @@ chorus(SC.c2, "C2", { ghost: true, langs: true });
     if (r > 0) d += ` H ${joints[r - 1]}`;
   }
   d += " V 1090";
-  const V = verse(sc, [["V3.1", "V3.2", "V3.3", "V3.4", "V3.5", "V3.6", "V3.7", "V3.8"]], { top: 820 });
+  const V = verse(sc, [["V3.1", "V3.2", "V3.3", "V3.4", "V3.5", "V3.6", "V3.7", "V3.8"]]);
   const rose = loc(W("V3.7", "rose"));
-  const WA = wallArt(sc.P, loc);
   const T = {
-    art: WA.A.rows, walk: WA.walk, bricks: all.map((b) => b.t), push1: loc(L["V3.5"].start - 0.4), wrath: loc(L["V3.6"].start), died: loc(W("V3.7", "died")), buried: loc(W("V3.7", "buried")), rose,
+    bricks: all.map((b) => b.t), push1: loc(L["V3.5"].start - 0.4), wrath: loc(L["V3.6"].start), died: loc(W("V3.7", "died")), buried: loc(W("V3.7", "buried")), rose,
     open0: loc(W("V3.8", "way")), open1: r3(Math.min(loc(Wend("V3.8", "turned") - 0.2), sc.dur - 0.4)), lines: V.lines,
   };
-  writeScene("wall", sc, T, { ART: WA.A.html(), LEFT: pack(left.map((b, i) => brick(b, i)), 4).join("\n        "), RIGHT: pack(right.map((b, i) => brick(b, i + left.length)), 4).join("\n        "), LINES: V.html });
+  writeScene("wall", sc, T, { LEFT: pack(left.map((b, i) => brick(b, i)), 4).join("\n        "), RIGHT: pack(right.map((b, i) => brick(b, i + left.length)), 4).join("\n        "), LINES: V.html });
   const f = p.rd(`compositions/wall.html`).replace("__CRACK__", d);
   p.wr("compositions/wall.html", f);
   events["the crack (He rose)"] = sc.start + rose;
@@ -531,16 +376,15 @@ chorus(SC.c2, "C2", { ghost: true, langs: true });
     stream.push([r3(u), r3(140 + R() * 220), r3(R() * 1260), r3(1.5 + R() * 3.5), r3(R() * 1.4)]);
     els.push(`<circle cx="0" cy="0" r="${stream[i][3]}" fill="${R() < 0.55 ? "#B177FF" : "#F3F4F6"}" opacity="0" />`);
   }
-  const TA = thomasArt(sc.P, loc);
   const groupUp = loc(L["B.3"].start - 0.42);
-  const V = verse(sc, [["B.1"], ["B.3", "B.4", "B.5", "B.6", "B.7", "B.8"]], { top: 820, groupOut: [groupUp, null] });
+  const ringIn = loc(L["B.1"].end - 0.12); // the composer rises as "Thomas knelt and cried aloud" clears the centre
+  const V = verse(sc, [["B.1"], ["B.3", "B.4", "B.5", "B.6", "B.7", "B.8"]], { groupOut: [ringIn, null] });
   const T = {
-    art: TA.A.rows, flow0: TA.flow0, chips: [0.15, 0.45, 0.8], drift: -420, chipsOut: r3(groupUp - 0.1), ring: loc(L["B.1"].start + 0.15), say, gk: r3(say[3]),
+    chips: [0.15, 0.45, 0.8], drift: -420, chipsOut: r3(groupUp - 0.1), ring: ringIn, say, gk: r3(say[3]),
     groupUp, groupOut: loc(L["B.5"].start - 0.42), stream0: loc(L["B.7"].start - 0.2), stream, db: db(sc), lines: V.lines,
   };
   writeScene("thomas", sc, T, {
     CHIPS: chips.map((c, i) => `<div class="th-chip" id="th-ch${i}">${c}</div>`).join(""),
-    ART: TA.A.html(), FLOW: TA.flow.map((d) => `<path d="${d}" pathLength="1" />`).join("\n        "),
     SAY: spans("th", m2.words, m2.hl, false), STREAM: pack(els, 10).join("\n        "), LINES: V.html,
   });
   events["My Lord, my God fills the composer"] = sc.start + say[0];
