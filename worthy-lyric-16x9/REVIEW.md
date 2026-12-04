@@ -89,7 +89,7 @@ None of these adds a claim.
 
 **Pending Jarret's ear:** the sync-proof render.
 
-**Revision 3 render (measured):** 16:9 1080p, 1920 x 1080, 6446 frames, 214.87 s, A/V offset 0.0 ms, -14.0 LUFS, pop scan clean (the only spike is the planned hard cut at 210.93 s). The 9:16 1080p is the revision 1 file (its source has not changed). The 4K files in the table below are revision 1.
+**Revision 4 renders (measured, 1080p only):** 16:9, 1920 x 1080, 6536 frames, 217.87 s, A/V 0.0 ms, -14.0 LUFS, pop scan clean (the only spike is the planned hard cut at 210.93 s). The end card holds about 7 s. 9:16, 1080 x 1920, 1794 frames, 59.80 s, A/V 0.0 ms, -11.9 LUFS, pop scan clean (planned cut at 55.13 s), end card about 5.6 s. Revision 4 also removed the lines joining the Verse 1 constellation stars (they read as a mountain range). The 4K files in the table below are revision 1.
 
 **Final renders, revision 1 (measured on the delivered files):**
 
