@@ -5,7 +5,6 @@
     /* Verse 1: the first star blooms on "stars"; every line sung at the centre of the frame */
     #cr-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
     #cr-field { left: -400px; top: -300px; width: 2720px; height: 1680px; }
-    .cr-cn { fill: none; stroke: #B177FF; stroke-width: 2; stroke-opacity: 0.55; stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; }
     #cr-scrim { left: 160px; top: 300px; width: 1600px; height: 520px; }
     #cr-spark { position: absolute; width: 200px; height: 200px; overflow: visible; }
   </style>
@@ -40,7 +39,6 @@
 
       // "All things were made by His command": the constellation's stars arrive; "not one thing stands apart": they join
       T.cons.forEach((c, i) => tl.fromTo("#cr-cs" + i, { scale: 0 }, { scale: 1, duration: 0.45, ease: "back.out(2)", svgOrigin: "0 0" }, T.consIn + i * 0.08));
-      T.cons.slice(1).forEach((c, i) => tl.fromTo("#cr-cn" + i, { strokeDashoffset: 1 }, { strokeDashoffset: 0, autoRound: false, duration: 0.3, ease: "power1.inOut" }, T.consDraw + i * 0.17));
       tl.to("#cr-cons", { opacity: 0, duration: 0.8, ease: "power1.in" }, T.consOut);
 
       verse(tl, T.lines);

@@ -20,7 +20,7 @@ const CSS = p.rd("src/_shared.css").trimEnd();
 const LIB = p.rd("src/_lib.js").trimEnd();
 const AUDIO = p.timing.duration; // 211.85 s of trimmed song
 const HIT = 209.81; // the final hit: largest 10 ms energy rise in song.wav (measured; the lyric tag says "no fade-out")
-const TOTAL = r3(AUDIO + 3); // the end card holds 3 s past the ring-out
+const TOTAL = r3(AUDIO + 6); // the song ends at AUDIO; the end card holds to TOTAL, about 7 s in all, so apologist.ai can be read and remembered
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const ws = (id) => L[id].words.map((w) => w.start);
 const nearest = (list, t) => list.reduce((a, b) => (Math.abs(b - t) < Math.abs(a - t) ? b : a));
@@ -207,7 +207,8 @@ const events = {};
   const Rc = rng(29);
   const cons = C.map(([x, y]) => [r3(x + (Rc() - 0.5) * 40), r3(y + (Rc() - 0.5) * 40)]);
   const consHtml =
-    cons.slice(1).map(([x, y], i) => `<line class="cr-cn" id="cr-cn${i}" x1="${cons[i][0]}" y1="${cons[i][1]}" x2="${x}" y2="${y}" pathLength="1" />`).join("\n          ") +
+    // revision 4: the stars stay, the joining lines are gone (they read as a mountain range)
+    "" +
     "\n          " +
     cons.map(([x, y], i) => `<g transform="translate(${x} ${y}) scale(${i % 3 === 1 ? 20 : 15})"><use class="cr-cs" id="cr-cs${i}" href="#cr-spk" fill="${i % 2 ? "#D8C4FF" : "#FFFFFF"}" /></g>`).join("\n          ");
   const pre = nearest(BEATS.downbeats.filter((b) => b > L["V1.8"].end), L["V1.8"].end + 0.3);

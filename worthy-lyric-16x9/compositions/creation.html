@@ -45,7 +45,6 @@
     /* Verse 1: the first star blooms on "stars"; every line sung at the centre of the frame */
     #cr-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 540px; }
     #cr-field { left: -400px; top: -300px; width: 2720px; height: 1680px; }
-    .cr-cn { fill: none; stroke: #B177FF; stroke-width: 2; stroke-opacity: 0.55; stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; }
     #cr-scrim { left: 160px; top: 300px; width: 1600px; height: 520px; }
     #cr-spark { position: absolute; width: 200px; height: 200px; overflow: visible; }
   </style>
@@ -163,14 +162,7 @@
           <use class="cr-s" href="#cr-spk" transform="translate(1177.273 416.096) scale(10.185)" fill="#B177FF" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(1891.312 920.692) scale(5.956)" fill="#8B5CFF" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(-42.932 59.024) scale(7.661)" fill="#E5E7EB" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(-263.602 -25.9) scale(6.838)" fill="#8B5CFF" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(773.725 737.098) scale(5.292)" fill="#E5E7EB" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(1778.17 873.401) scale(7.673)" fill="#B177FF" opacity="0" />
           <use class="cr-s" href="#cr-spk" transform="translate(1528.616 867.827) scale(6.968)" fill="#8B5CFF" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(1663.287 1308.297) scale(4.295)" fill="#D8C4FF" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(155.769 -260.382) scale(3.019)" fill="#8B5CFF" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(1966.951 -167.615) scale(3.719)" fill="#FFFFFF" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(1652.314 529.466) scale(4.027)" fill="#FFFFFF" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(407.363 161.103) scale(11.733)" fill="#FFFFFF" opacity="0" />
           <use class="cr-s" href="#cr-spk" transform="translate(1907.387 263.236) scale(20.836)" fill="#B177FF" opacity="0" /><use class="cr-s" href="#cr-spk" transform="translate(-6.456 -223.153) scale(6.97)" fill="#FFFFFF" opacity="0" /></g>
-          <g data-hf-id="hf-irvi" id="cr-cons"><line class="cr-cn" id="cr-cn0" x1="318.424" y1="316.012" x2="512.534" y2="194.97" pathLength="1" />
-          <line class="cr-cn" id="cr-cn1" x1="512.534" y1="194.97" x2="700.487" y2="293.838" pathLength="1" />
-          <line class="cr-cn" id="cr-cn2" x1="700.487" y1="293.838" x2="874.321" y2="152.89" pathLength="1" />
-          <line class="cr-cn" id="cr-cn3" x1="874.321" y1="152.89" x2="1049.89" y2="236.438" pathLength="1" />
-          <line class="cr-cn" id="cr-cn4" x1="1049.89" y1="236.438" x2="1255.96" y2="100.199" pathLength="1" />
-          <line class="cr-cn" id="cr-cn5" x1="1255.96" y1="100.199" x2="1409.479" y2="294.596" pathLength="1" />
-          <line class="cr-cn" id="cr-cn6" x1="1409.479" y1="294.596" x2="1578.585" y2="184.406" pathLength="1" />
-          <line class="cr-cn" id="cr-cn7" x1="1578.585" y1="184.406" x2="1647.838" y2="402.218" pathLength="1" />
+          <g data-hf-id="hf-irvi" id="cr-cons">
           <g transform="translate(318.424 316.012) scale(15)"><use class="cr-cs" id="cr-cs0" href="#cr-spk" fill="#FFFFFF" /></g>
           <g transform="translate(512.534 194.97) scale(20)"><use class="cr-cs" id="cr-cs1" href="#cr-spk" fill="#D8C4FF" /></g>
           <g transform="translate(700.487 293.838) scale(15)"><use class="cr-cs" id="cr-cs2" href="#cr-spk" fill="#FFFFFF" /></g>
@@ -311,7 +303,6 @@
 
       // "All things were made by His command": the constellation's stars arrive; "not one thing stands apart": they join
       T.cons.forEach((c, i) => tl.fromTo("#cr-cs" + i, { scale: 0 }, { scale: 1, duration: 0.45, ease: "back.out(2)", svgOrigin: "0 0" }, T.consIn + i * 0.08));
-      T.cons.slice(1).forEach((c, i) => tl.fromTo("#cr-cn" + i, { strokeDashoffset: 1 }, { strokeDashoffset: 0, autoRound: false, duration: 0.3, ease: "power1.inOut" }, T.consDraw + i * 0.17));
       tl.to("#cr-cons", { opacity: 0, duration: 0.8, ease: "power1.in" }, T.consOut);
 
       verse(tl, T.lines);
