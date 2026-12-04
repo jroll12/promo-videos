@@ -89,7 +89,7 @@ None of these adds a claim.
 
 **Pending Jarret's ear:** the sync-proof render.
 
-**Revision 3 render (measured):** PENDING
+**Revision 3 render (measured):** 16:9 1080p, 1920 x 1080, 6446 frames, 214.87 s, A/V offset 0.0 ms, -14.0 LUFS, pop scan clean (the only spike is the planned hard cut at 210.93 s). The 9:16 1080p is the revision 1 file (its source has not changed). The 4K files in the table below are revision 1.
 
 **Final renders, revision 1 (measured on the delivered files):**
 
