@@ -67,7 +67,7 @@ export const SceneToaster: React.FC<SceneProps> = ({f, hit}) => {
         <Gl name="skateboard" x={5} y={95} size={230} pose={(f / 18) % 1} />
         <div style={abs(30, 58 + bob, {width: 180, height: 180})}>
           <Glyph name="toaster" size={180} pose={toast} />
-          <Face x={90} y={110} size={26} mood="happy" talk={beatPulse(f, 0.4) * 0.5} look={1} />
+          <Face x={92} y={112} size={36} mood="happy" talk={beatPulse(f, 0.4) * 0.5} look={1} />
         </div>
         {/* the price tag still hanging off the new board */}
         <div style={abs(206, 222, {width: 0, height: 0, transform: `rotate(${swing + 10}deg) scale(${tag})`, transformOrigin: '0 0'})}>
@@ -107,8 +107,9 @@ export const SceneMailbox: React.FC<SceneProps> = ({f, hit}) => {
   const water = `M${pts.join(' L')} L${PW + 20} ${PH + 10} L-20 ${PH + 10}Z`;
   const crest = `M${pts.join(' L')}`;
   const cheer = f >= hit;
-  const bx = 92;
-  const by = waterY - 150 + bob;
+  const bx = 60;
+  const by = waterY - 140 + bob;
+  const MB = 270;
   return (
     <>
       {/* lane rope in the back */}
@@ -118,25 +119,25 @@ export const SceneMailbox: React.FC<SceneProps> = ({f, hit}) => {
           <circle key={i} cx={scroll(i, 32, 1.5, f, 32 * 16) - 16} cy={waterY - 30} r={9} fill={i % 2 ? C.stamp : C.paper} stroke={C.ink} strokeWidth={3} />
         ))}
       </svg>
-      {/* arms doing the crawl, behind the water */}
-      {[0, 1].map((k) => {
-        const a = (t * 300 + k * 180) % 360;
-        return (
-          <div key={k} style={abs(bx + 70 + k * 40, by + 112, {width: 0, height: 0, transform: `rotate(${a}deg)`})}>
-            <div style={abs(-11, -86, {width: 22, height: 86, borderRadius: 11, background: C.paper2, border: outline(SHAPE.thin), boxSizing: 'border-box'})} />
-          </div>
-        );
-      })}
-      <div style={abs(bx, by, {width: 240, height: 240, transform: `rotate(${kick}deg)`})}>
-        <Gl name="mailbox" x={0} y={0} size={240} rot={-90} pose={(Math.sin(t * 8) + 1) / 2} />
-        <Face x={104} y={92} size={30} mood={cheer ? 'happy' : 'stare'} look={-1} />
+      <div style={abs(bx, by, {width: MB, height: MB, transform: `rotate(${kick}deg)`})}>
+        {/* arms doing the crawl (behind the body) */}
+        {[0, 1].map((k) => {
+          const a = (t * 300 + k * 180) % 360;
+          return (
+            <div key={k} style={abs(140 + k * 70, 70, {width: 0, height: 0, transform: `rotate(${-a}deg)`})}>
+              <div style={abs(-13, -96, {width: 26, height: 96, borderRadius: 13, background: C.paper2, border: outline(SHAPE.thin), boxSizing: 'border-box'})} />
+            </div>
+          );
+        })}
+        <Glyph name="mailbox" size={MB} pose={(Math.sin(t * 8) + 1) / 2} />
+        <Face x={176} y={104} size={32} mood={cheer ? 'happy' : 'stare'} look={-1} />
         {/* goggles */}
-        <svg width={240} height={240} style={abs(0, 0, {overflow: 'visible'})}>
-          <path d="M40 92 H168" stroke={C.ink} strokeWidth={5} />
-          {[-15, 15].map((dx) => (
+        <svg width={MB} height={MB} style={abs(0, 0, {overflow: 'visible'})}>
+          <path d="M104 104 H246" stroke={C.ink} strokeWidth={5} />
+          {[-16, 16].map((dx) => (
             <g key={dx}>
-              <circle cx={104 + dx} cy={92} r={12} fill={C.frost} fillOpacity={0.45} stroke={C.ink} strokeWidth={8} />
-              <circle cx={104 + dx} cy={92} r={12} fill="none" stroke={C.yolk} strokeWidth={4} />
+              <circle cx={176 + dx} cy={104} r={13} fill={C.frost} fillOpacity={0.45} stroke={C.ink} strokeWidth={8} />
+              <circle cx={176 + dx} cy={104} r={13} fill="none" stroke={C.yolk} strokeWidth={4} />
             </g>
           ))}
         </svg>
@@ -145,7 +146,7 @@ export const SceneMailbox: React.FC<SceneProps> = ({f, hit}) => {
       <svg width={PW} height={PH} style={abs(0, 0)}>
         {Array.from({length: 6}, (_, k) => {
           const ph = (t * 2.4 + k / 6) % 1;
-          const x = bx + 250 + k * 9 + ph * 50;
+          const x = bx + 255 + k * 9 + ph * 50;
           const y = waterY - Math.sin(ph * Math.PI) * 60;
           return <circle key={k} cx={x} cy={y} r={7 - ph * 3} fill={C.frost} stroke={C.ink} strokeWidth={3} />;
         })}
@@ -216,14 +217,14 @@ export const SceneSocks: React.FC<SceneProps> = ({f, hit}) => {
 // ------------------------------------------------------------------ E: the ceiling lost its eyebrows
 
 export const SceneCeiling: React.FC<SceneProps> = ({f, hit}) => {
-  const ceilH = 150;
-  const fx = 200;
-  const fy = 86;
+  const ceilH = 176;
+  const fx = 196;
+  const fy = 98;
   const lost = f >= hit;
   const floorY = 330;
   const brow = (k: number) => {
-    const bx = fx + (k ? 30 : -30);
-    const baseY = 44 - Math.abs(Math.sin(beatAt(f) * Math.PI)) * 5;
+    const bx = fx + (k ? 42 : -42);
+    const baseY = 52 - Math.abs(Math.sin(beatAt(f) * Math.PI)) * 5;
     const tt = f - hit - k * 4;
     if (tt < 0) return {x: bx, y: baseY, r: k ? 12 : -12};
     const fall = 0.5 * 1.5 * tt * tt;
@@ -248,7 +249,7 @@ export const SceneCeiling: React.FC<SceneProps> = ({f, hit}) => {
           <path key={y} d={`M0 ${y} H${PW}`} stroke={C.ink2} strokeWidth={2} opacity={0.5} />
         ))}
       </svg>
-      <Face x={fx} y={fy} size={60} mood={lost ? 'shocked' : 'stare'} look={lost ? 0.3 : 0} talk={lost ? 0.6 : 0} />
+      <Face x={fx} y={fy} size={84} mood={lost ? 'shocked' : 'stare'} look={lost ? 0.3 : 0} talk={lost ? 0.6 : 0} />
       {[0, 1].map((k) => {
         const b = brow(k);
         return <div key={k} style={abs(b.x - 26, b.y - 7, {width: 52, height: 14, borderRadius: 7, background: C.ink, transform: `rotate(${b.r}deg)`})} />;
@@ -299,7 +300,7 @@ export const SceneCouch: React.FC<SceneProps> = ({f, hit, hit2 = hit}) => {
           <rect x={4} y={28} width={56} height={18} rx={6} fill={C.plum} stroke={C.ink} strokeWidth={2.6} />
           <path d="M20 30 V44 M44 30 V44" stroke={C.ink} strokeWidth={1.5} opacity={0.6} />
         </svg>
-        <Face x={S / 2} y={22 * k} size={30} mood={f < hit ? 'stare' : f < hit + 16 ? 'shocked' : 'happy'} look={0} />
+        <Face x={S / 2} y={22 * k} size={40} mood={f < hit ? 'stare' : f < hit + 16 ? 'shocked' : 'happy'} look={0} />
       </div>
       {/* the count: seven numbered feet */}
       {feet.map((x, i) => {
@@ -480,13 +481,13 @@ export const SceneKetchup: React.FC<SceneProps> = ({f, hit}) => {
           <path d="M0 150 H372" stroke={C.stamp} strokeWidth={10} />
         </svg>
         {/* the driver, seen through the side window */}
-        <div style={abs(160, 48, {width: 108, height: 74, background: C.frost, border: outline(SHAPE.thin + 1), borderRadius: 10, overflow: 'hidden', boxSizing: 'border-box'})}>
-          <div style={abs(14, 0 + (honk ? -Math.abs(Math.sin(t * 12)) * 4 : 0), {width: 100, height: 100})}>
-            <Glyph name="ketchup" size={100} />
-            <Face x={50} y={36} size={13} mood={honk ? 'happy' : 'smug'} look={1} />
+        <div style={abs(140, 44, {width: 132, height: 92, background: C.frost, border: outline(SHAPE.thin + 1), borderRadius: 10, overflow: 'hidden', boxSizing: 'border-box'})}>
+          <div style={abs(12, -2 + (honk ? -Math.abs(Math.sin(t * 12)) * 4 : 0), {width: 130, height: 130})}>
+            <Glyph name="ketchup" size={130} />
+            <Face x={65} y={52} size={17} mood={honk ? 'happy' : 'smug'} look={1} />
           </div>
-          <svg width={108} height={74} style={abs(0, 0)}>
-            <g transform={`translate(80 64) rotate(${Math.sin(t * 4) * 25})`}>
+          <svg width={132} height={92} style={abs(0, 0)}>
+            <g transform={`translate(100 82) rotate(${Math.sin(t * 4) * 25})`}>
               <circle r={22} fill="none" stroke={C.ink} strokeWidth={6} />
               <path d="M-22 0 H22 M0 0 V22" stroke={C.ink} strokeWidth={4} />
             </g>

@@ -10,17 +10,17 @@ import {FLOOR_Y} from '../../data/contract';
 export const FY = FLOOR_Y;
 export const ROOM = {x0: -1000, x1: 3800, y0: -1000, y1: 2000};
 // Suspect body: legs, placard, head (glyph) sizes in world px.
-export const LEG = 80;
-export const PW = 240;
-export const PH = 120;
-export const HEAD = 250;
+export const LEG = 95;
+export const PW = 270;
+export const PH = 135;
+export const HEAD = 320;
 export const PLACARD_TOP = FY - LEG - PH;
 
 // The four line-up slots, then Steve's spot, then the fridge's spot at the end of the line.
-export const SLOTS = [330, 750, 1170, 1590];
-export const STEVE_X = 1950;
-export const FRIDGE_X = 2400;
-export const FRIDGE_H = 640;
+export const SLOTS = [430, 810, 1190, 1570];
+export const STEVE_X = 1920;
+export const FRIDGE_X = 2360;
+export const FRIDGE_H = 680;
 
 // ------------------------------------------------------------------ the room
 
@@ -28,9 +28,10 @@ export type Light = {x: number; on: number};
 
 const CHART_XS = [-660, -240, 140, 540, 960, 1380, 1800, 2220, 2640, 3060, 3480];
 
-export const LineupRoom: React.FC<{lights?: Light[]; sign?: string; marks?: {x: number; label: string}[]; children?: React.ReactNode}> = ({
+export const LineupRoom: React.FC<{lights?: Light[]; sign?: string; signAt?: [number, number]; marks?: {x: number; label: string}[]; children?: React.ReactNode}> = ({
   lights = [],
   sign,
+  signAt = [420, 210],
   marks = [],
   children,
 }) => {
@@ -82,8 +83,8 @@ export const LineupRoom: React.FC<{lights?: Light[]; sign?: string; marks?: {x: 
         <div
           style={{
             position: 'absolute',
-            left: 170,
-            top: 52,
+            left: signAt[0],
+            top: signAt[1],
             padding: '8px 22px',
             background: C.paper2,
             border: outline(SHAPE.thin + 1),
@@ -240,7 +241,7 @@ export const FridgeSuspect: React.FC<{
 
 // ------------------------------------------------------------------ Steve, also in the line-up, holding "??"
 
-export const SteveSuspect: React.FC<{x: number; look?: number; mood?: Mood; size?: number}> = ({x, look = 0, mood = 'stare', size = 190}) => {
+export const SteveSuspect: React.FC<{x: number; look?: number; mood?: Mood; size?: number}> = ({x, look = 0, mood = 'stare', size = 230}) => {
   const top = -LEG - PH;
   return (
     <div style={{position: 'absolute', left: x, top: FY, width: 0, height: 0}}>

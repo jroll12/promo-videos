@@ -186,7 +186,7 @@ const MONTHS = ['MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV'];
 const DAYS = ['5', '9', '14', '2', '21', '30', '4'];
 const WEEKDAY = ['TUESDAY', 'FRIDAY', 'MONDAY', 'SATURDAY', 'THURSDAY', 'MONDAY', 'WEDNESDAY'];
 
-const CalPage: React.FC<{i: number; w: number; h: number; circled?: boolean}> = ({i, w, h, circled}) => (
+const CalPage: React.FC<{i: number; w: number; h: number; circled?: boolean; stamped?: boolean}> = ({i, w, h, circled, stamped}) => (
   <div style={{position: 'absolute', left: 0, top: 0, width: w, height: h, background: C.paper, border: outline(SHAPE.thin + 1), boxSizing: 'border-box', borderRadius: SHAPE.radiusSmall, overflow: 'hidden'}}>
     <div style={{height: h * 0.24, background: C.stamp, borderBottom: outline(SHAPE.thin + 1), display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FONT.display, fontWeight: 800, fontSize: h * 0.17, color: C.paper, letterSpacing: 4}}>
       {MONTHS[i]}
@@ -199,7 +199,7 @@ const CalPage: React.FC<{i: number; w: number; h: number; circled?: boolean}> = 
         </svg>
       )}
     </div>
-    <div style={{textAlign: 'center', fontFamily: FONT.legal, fontSize: h * 0.085, color: C.ink2}}>{WEEKDAY[i]}</div>
+    {!stamped && <div style={{textAlign: 'center', fontFamily: FONT.legal, fontSize: h * 0.085, color: C.ink2}}>{WEEKDAY[i]}</div>}
   </div>
 );
 
@@ -228,8 +228,8 @@ export const TearCalendar: React.FC<{x: number; y: number; w?: number; frame: nu
       </svg>
       {/* backing board + page stack edge */}
       <div style={{position: 'absolute', left: 6, top: 8, width: w, height: h, background: C.ink2, border: outline(SHAPE.thin), borderRadius: SHAPE.radiusSmall, boxShadow: hardShadow(8)}} />
-      <CalPage i={Math.min(6, done)} w={w} h={h} circled={done === 0} />
-      {stamp && stampAt !== undefined && <StampMark x={w / 2} y={h * 0.56} text={stamp} size={w * 0.16} rot={-16} slam={clamp((frame - stampAt) / 6)} />}
+      <CalPage i={Math.min(6, done)} w={w} h={h} circled={done === 0} stamped={!!stamp && stampAt !== undefined && frame >= stampAt} />
+      {stamp && stampAt !== undefined && <StampMark x={w / 2} y={h * 0.86} text={stamp} size={w * 0.15} rot={-8} slam={clamp((frame - stampAt) / 6)} />}
       {/* pages flying off */}
       {tears.map((t, i) => {
         const d = frame - t;

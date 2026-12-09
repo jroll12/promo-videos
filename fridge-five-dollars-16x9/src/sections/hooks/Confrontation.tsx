@@ -27,15 +27,15 @@ const wordFrames = (l: Line): number[] => {
 
 type HandState = {x: number; y: number; rot: number; kind: HandKind; hold?: 'receipt' | 'printer'};
 const OFF: HandState = {x: 240, y: 1560, rot: 50, kind: 'point'};
-const POINT: HandState = {x: 570, y: 1125, rot: 50, kind: 'point'};
-const ASK: HandState = {x: 520, y: 1110, rot: 26, kind: 'open'};
-const HOLD_RECEIPT: HandState = {x: 540, y: 1120, rot: 24, kind: 'hold', hold: 'receipt'};
-const POINT_UP: HandState = {x: 610, y: 1100, rot: 46, kind: 'point'};
-const FIST: HandState = {x: 520, y: 1140, rot: 55, kind: 'fist'};
-const PALM: HandState = {x: 610, y: 1085, rot: 12, kind: 'open'};
-const PRINTER: HandState = {x: 430, y: 1100, rot: 0, kind: 'hold', hold: 'printer'};
-const FIST_HIT = {x: 800, y: 905};
-const HAND_SIZE = 340;
+const POINT: HandState = {x: 560, y: 1200, rot: 50, kind: 'point'};
+const ASK: HandState = {x: 540, y: 1195, rot: 26, kind: 'open'};
+const HOLD_RECEIPT: HandState = {x: 560, y: 1205, rot: 22, kind: 'hold', hold: 'receipt'};
+const POINT_UP: HandState = {x: 600, y: 1190, rot: 44, kind: 'point'};
+const FIST: HandState = {x: 540, y: 1150, rot: 52, kind: 'fist'};
+const PALM: HandState = {x: 620, y: 1170, rot: 12, kind: 'open'};
+const PRINTER: HandState = {x: 440, y: 1110, rot: 0, kind: 'hold', hold: 'printer'};
+const FIST_HIT = {x: 760, y: 990};
+const HAND_SIZE = 430;
 
 const Confrontation: React.FC<{loud: boolean}> = ({loud}) => {
   const frame = useGlobalFrame();
@@ -109,8 +109,8 @@ const Confrontation: React.FC<{loud: boolean}> = ({loud}) => {
   const kWaves = !humming ? 0 : frame < l5.startFrame ? k : frame < l6.startFrame ? 0.8 : 0.5;
   if (loud && frame >= startsAt && frame < l6.startFrame) {
     // the hum pushes the hand back
-    hand.x += -70 * k + noise1(61, frame / 1.5) * 12 * k;
-    hand.y += 40 * k + noise1(62, frame / 1.5) * 12 * k;
+    hand.x += -50 * k + noise1(61, frame / 1.5) * 14 * k;
+    hand.y += 25 * k + noise1(62, frame / 1.5) * 14 * k;
   }
 
   // ---------------------------------------------------------------- the fridge's performance
@@ -181,7 +181,7 @@ const Confrontation: React.FC<{loud: boolean}> = ({loud}) => {
 
   // ---------------------------------------------------------------- the five-dollar bill (on "five" in line 1)
   const billIn = popIn(frame, w1[4], 8) * (1 - prog(frame, l2.startFrame, l2.startFrame + 6));
-  const billW = loud ? 400 : 310;
+  const billW = loud ? 480 : 390;
 
   // ---------------------------------------------------------------- camera
   const shakeAmp = humming ? (3 + 24 * k) * (frame >= l6.startFrame ? 0.4 : frame >= l5.startFrame ? 0.7 : 1) : 0;
@@ -203,7 +203,7 @@ const Confrontation: React.FC<{loud: boolean}> = ({loud}) => {
   const unroll = loud ? clamp((frame - w6[1]) / 55) : 0;
   const floodLevel = loud ? 0.08 + 0.92 * ease.inQuad(prog(frame, w6[2], S.endFrame - 4)) : 0;
 
-  const stevePos = {x: 690, y: 562, size: loud ? 118 : 100};
+  const stevePos = {x: 690, y: 562, size: loud ? 136 : 116};
   const noteW = fridgeToWorld(185, 600);
 
   return (
@@ -252,16 +252,16 @@ const Confrontation: React.FC<{loud: boolean}> = ({loud}) => {
               <FridgeMagnets frame={frame} hum={fridgeHum} from="IOU" to="NEXT TUE" swapAt={w4[1]} toAt={w4[2]} freezerOpen={freezer} />
             )}
             {loud && <LooseNote frame={frame} at={noteLooseAt} hum={fridgeHum} />}
-            {!loud && <StampMark x={noteW.x} y={noteW.y} text="UNPAID" size={52} rot={-14} slam={clamp((frame - frameOfBar(S.startBar + S.bars - 1)) / 6)} />}
+            {!loud && <StampMark x={noteW.x} y={noteW.y} text="UNPAID" size={68} rot={-14} slam={clamp((frame - frameOfBar(S.startBar + S.bars - 1)) / 6)} />}
           </div>
-          {billIn > 0 && <FiveBill x={850} y={655 + Math.sin(frame / 8) * 8} width={billW * billIn} rot={-8 + Math.sin(frame / 11) * 4} />}
+          {billIn > 0 && <FiveBill x={835} y={640 + Math.sin(frame / 8) * 8} width={billW * billIn} rot={-8 + Math.sin(frame / 11) * 4} />}
           {humming && <Hmmm frame={frame} k={k} x={1240} y={870} enter={popIn(frame, l4.startFrame, 8) * (1 - prog(frame, l5.startFrame, l5.startFrame + 6))} />}
           <Hand x={hand.x} y={hand.y} rot={hand.rot} kind={hand.kind} size={HAND_SIZE}>
             {hand.hold === 'receipt' && (
               <Receipt
-                x={-115}
-                y={-150}
-                width={230}
+                x={-140}
+                y={-190}
+                width={280}
                 rot={-hand.rot + 4}
                 title="I.O.U."
                 lines={
@@ -284,7 +284,7 @@ const Confrontation: React.FC<{loud: boolean}> = ({loud}) => {
             )}
             {hand.hold === 'printer' && (
               <div style={{position: 'absolute', left: 0, top: 70}}>
-                <ReceiptPrinter frame={frame} unroll={unroll} shake={0.6 + k * 0.6} pop={popIn(frame, l6.startFrame, 7)} />
+                <ReceiptPrinter frame={frame} unroll={unroll} shake={0.6 + k * 0.6} pop={1.3 * popIn(frame, l6.startFrame, 7)} />
               </div>
             )}
           </Hand>

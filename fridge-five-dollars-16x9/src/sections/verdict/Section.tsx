@@ -201,7 +201,7 @@ const courtPose = (f: number, shot: ShotId, p: number): Pose => {
   const kick = (pz: Pose, amt = 0.035) => ({...pz, scale: pz.scale * (1 + amt * bp)});
   switch (shot) {
     case 'wide':
-      return kick(lerpPose(P(960, 500, 0.88), P(975, 490, 0.96), ease.outCubic(p)), 0.02);
+      return kick(lerpPose(P(960, 450, 0.84), P(975, 440, 0.9), ease.outCubic(p)), 0.02);
     case 'exhibit':
       return kick(lerpPose(P(470, 420, 1.4), P(490, 400, 1.55), p));
     case 'ledger': {
@@ -213,7 +213,7 @@ const courtPose = (f: number, shot: ShotId, p: number): Pose => {
     }
     case 'gallery': {
       const k = AY.filter((a) => f >= a).length;
-      const pz = lerpPose(P(980, 720, 0.98), P(1000, 750, 1.08), p);
+      const pz = lerpPose(P(1060, 690, 1.04), P(1090, 700, 1.12), p);
       const hit = Math.max(...AY.map((a) => (f >= a ? Math.exp(-(f - a) / 4) : 0)));
       return {...pz, scale: pz.scale * (1 + 0.06 * hit), rot: (k % 2 ? 1.6 : -1.6) * (k > 0 ? 1 : 0)};
     }

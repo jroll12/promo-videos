@@ -72,7 +72,7 @@ const LAMP = sp('lamp', 'LAMP', 'SNOOZING', 61, [32, 19, 8]);
 
 const IDLE: Mood[] = ['shifty', 'stare', 'guilty', 'smug'];
 const MARKS = SLOTS.map((x, i) => ({x, label: String(i + 1)}));
-const BASE: Pose = pose(1100, 540, 1, 0);
+const BASE: Pose = pose(1090, 630, 1.1, 0);
 
 // Animated glyph poses (snow drifting, rain falling, bubble bobbing, goose honk).
 const livePose = (s: SuspectSpec, frame: number, since: number) => {
@@ -110,7 +110,7 @@ const GroupShot: React.FC<{
   const k = ats.filter((a) => frame >= a).length - 1;
   const pz = k >= 0 ? punch(frame, ats[k], build ? 0.06 : 0.04, 7) : 1;
   const sh = build ? shake(frame, 31, 3) : {};
-  const cp: Pose = {x: BASE.x + (cam.x ?? 0) + (sh.x ?? 0), y: BASE.y + (cam.y ?? 0) + (sh.y ?? 0), scale: (cam.scale ?? 1) * pz, rot: (cam.rot ?? 0) + (sh.rot ?? 0)};
+  const cp: Pose = {x: BASE.x + (cam.x ?? 0) + (sh.x ?? 0), y: BASE.y + (cam.y ?? 0) + (sh.y ?? 0), scale: BASE.scale * (cam.scale ?? 1) * pz, rot: (cam.rot ?? 0) + (sh.rot ?? 0)};
   const flick = build ? 0.75 + 0.25 * beatPulse(frame, 0.4) : 1;
   const lights = SLOTS.map((x, i) => ({x, on: frame >= ats[i] ? flick : 0}));
   return (
@@ -152,8 +152,8 @@ const GroupShot: React.FC<{
 const BroccoliShot: React.FC<{frame: number; l: Line; shotStart: number; shotEnd: number}> = ({frame, l, shotStart, shotEnd}) => {
   const w = wordsOf(l);
   const t = ease.inOutSine(prog(frame, shotStart, shotEnd));
-  const z = lerp(2.25, 2.95, t) * punch(frame, w[2].at, 0.08, 8) * punch(frame, w[5].at, 0.12, 8);
-  const cp: Pose = {x: 960 + wobble(frame, 5, 3), y: lerp(640, 628, t), scale: z, rot: wobble(frame, 9, 0.6)};
+  const z = lerp(2.2, 2.9, t) * punch(frame, w[2].at, 0.08, 8) * punch(frame, w[5].at, 0.12, 8);
+  const cp: Pose = {x: 960 + wobble(frame, 5, 3), y: lerp(600, 585, t), scale: z, rot: wobble(frame, 9, 0.6)};
   return (
     <AbsoluteFill>
       <Camera pose={cp} background={C.night}>
@@ -175,11 +175,11 @@ const TeddyShot: React.FC<{frame: number; l: Line; shotStart: number; shotEnd: n
   const tb = Math.min(frame, stop);
   const stroke = Math.sin(beatAt(tb) * Math.PI * 2);
   const t = prog(frame, shotStart, shotEnd);
-  const z = lerp(1.95, 2.12, t) * punch(frame, w[2].at, 0.05, 8) * punch(frame, stop, 0.09, 8);
-  const cp: Pose = {x: 1020, y: 610, scale: z, rot: 0};
-  const handSize = 190;
-  const wx = 1290 + stroke * 12;
-  const wy = 640 + stroke * 46;
+  const z = lerp(1.6, 1.74, t) * punch(frame, w[2].at, 0.05, 8) * punch(frame, stop, 0.09, 8);
+  const cp: Pose = {x: 1030, y: 590, scale: z, rot: 0};
+  const handSize = 230;
+  const wx = 1350 + stroke * 14;
+  const wy = 610 + stroke * 56;
   const q = popIn(frame, stop, 8);
   // sparkles flick around the bear on every half beat
   const hb = beatAt(frame) * 2;
@@ -188,7 +188,7 @@ const TeddyShot: React.FC<{frame: number; l: Line; shotStart: number; shotEnd: n
     const a = hash(71, i) * Math.PI * 2;
     const r = 150 + hash(72, i) * 110;
     const on = (hk + i) % 3 === 0 ? 1 - (hb - hk) : 0;
-    return {x: 960 + Math.cos(a) * r * 1.1, y: 600 + Math.sin(a) * r * 0.8, r: on * (16 + hash(73, i) * 14), c: i % 2 ? C.yolk : C.paper};
+    return {x: 960 + Math.cos(a) * r * 1.25, y: 560 + Math.sin(a) * r * 0.95, r: on * (16 + hash(73, i) * 14), c: i % 2 ? C.yolk : C.paper};
   });
   return (
     <AbsoluteFill>
@@ -198,7 +198,7 @@ const TeddyShot: React.FC<{frame: number; l: Line; shotStart: number; shotEnd: n
           {sparkles.map((s, i) => (
             <Sparkle key={i} x={s.x} y={s.y} r={s.r} color={s.c} />
           ))}
-          <StickyNote x={690} y={700} text="GROOMED BY: ???" size={170} rot={-7} />
+          <StickyNote x={640} y={700} text="GROOMED BY: ???" size={190} rot={-7} />
           <Hand x={wx} y={wy} size={handSize} rot={-62} kind="hold" sleeve={C.ink}>
             <HairBrush len={170} />
           </Hand>
@@ -206,8 +206,8 @@ const TeddyShot: React.FC<{frame: number; l: Line; shotStart: number; shotEnd: n
             <div
               style={{
                 position: 'absolute',
-                left: 1330,
-                top: 430,
+                left: 1400,
+                top: 380,
                 transform: `translate(-50%, -50%) scale(${q}) rotate(10deg)`,
                 fontFamily: FONT.display,
                 fontWeight: 800,
@@ -238,13 +238,13 @@ const LampShot: React.FC<{frame: number; l: Line; shotStart: number; shotEnd: nu
   const offAt = w[6].at; // "snooze?"
   const off = frame >= offAt;
   const t = prog(frame, shotStart, shotEnd);
-  const z = lerp(1.8, 1.95, t) * punch(frame, sleepyAt, 0.05, 8) * punch(frame, offAt, 0.08, 8);
-  const cp: Pose = {x: 960, y: 620, scale: z, rot: 0};
+  const z = lerp(1.55, 1.66, t) * punch(frame, sleepyAt, 0.05, 8) * punch(frame, offAt, 0.08, 8);
+  const cp: Pose = {x: 980, y: 600, scale: z, rot: 0};
   const dark = clamp((frame - offAt) / 4) * 0.5;
   const zs = off
     ? [0, 1, 2].map((i) => {
         const ph = ((frame - offAt) / 26 + i / 3) % 1;
-        return {x: 1050 + ph * 120 + i * 10, y: 520 - ph * 220, s: 40 + i * 16, o: 1 - ph * 0.7};
+        return {x: 1080 + ph * 140 + i * 10, y: 470 - ph * 240, s: 46 + i * 18, o: 1 - ph * 0.7};
       })
     : [];
   return (
@@ -255,8 +255,8 @@ const LampShot: React.FC<{frame: number; l: Line; shotStart: number; shotEnd: nu
           <div
             style={{
               position: 'absolute',
-              left: 520,
-              top: 390,
+              left: 470,
+              top: 330,
               width: 290,
               height: 190,
               background: C.ink,
@@ -278,10 +278,12 @@ const LampShot: React.FC<{frame: number; l: Line; shotStart: number; shotEnd: nu
             <div style={{fontSize: 30, color: C.yolk}}>z z z</div>
           </div>
           <Suspect spec={LAMP} x={960} pose={off ? 1 : 0} mood={frame >= sleepyAt ? 'sleepy' : 'stare'} sleep={off} shake={off ? -6 : frame >= sleepyAt ? wobble(frame, 3, 3) - 3 : 0} />
-          <div style={{position: 'absolute', left: 1185, top: FY - 112}}>
-            <AlarmClock size={110} ring={off ? 0 : 1} t={frame} />
+          {/* the alarm clock on a stool */}
+          <div style={{position: 'absolute', left: 1230, top: FY - 230, width: 150, height: 230, background: C.ink2, border: `${SHAPE.stroke}px solid ${C.ink}`, borderBottom: 'none', boxSizing: 'border-box'}} />
+          <div style={{position: 'absolute', left: 1245, top: FY - 350}}>
+            <AlarmClock size={120} ring={off ? 0 : 1} t={frame} />
           </div>
-          <div style={{position: 'absolute', left: 1240, top: FY + 10, transform: 'translateX(-50%)', fontFamily: FONT.legal, fontSize: 22, color: C.paper2, whiteSpace: 'nowrap'}}>
+          <div style={{position: 'absolute', left: 1305, top: FY - 200, transform: 'translateX(-50%)', fontFamily: FONT.legal, fontSize: 26, color: C.paper, whiteSpace: 'nowrap'}}>
             {off ? 'SNOOZED' : 'RING RING'}
           </div>
           <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, background: C.ink, opacity: dark, zIndex: 30}} />
@@ -308,7 +310,7 @@ const LampShot: React.FC<{frame: number; l: Line; shotStart: number; shotEnd: nu
         </LineupRoom>
       </Camera>
       <Glare />
-      <KineticLine line={l} frame={frame} x={960} y={1015} size={44} card="paper" rot={-1} />
+      <KineticLine line={l} frame={frame} x={1860} y={70} size={44} card="paper" align="right" rot={1} />
     </AbsoluteFill>
   );
 };
@@ -336,8 +338,8 @@ const SpotShot: React.FC<{frame: number; l: Line; shotStart: number}> = ({frame,
   const tf = clamp((sx - STEVE_X) / (FRIDGE_X - STEVE_X));
   const targets = [...SLOTS, STEVE_X, FRIDGE_X];
   const lit = targets.findIndex((x) => Math.abs(x - sx) < 40);
-  const wide: Pose = {x: 1365, y: 390, scale: 0.7, rot: 0};
-  const close: Pose = {x: FRIDGE_X - 70, y: 600, scale: 1.2, rot: 0};
+  const wide: Pose = {x: clamp(sx + 150, 1130, FRIDGE_X - 330), y: 520, scale: 0.95, rot: 0};
+  const close: Pose = {x: FRIDGE_X - 80, y: 590, scale: 1.25, rot: 0};
   const pt = ease.outCubic(prog(frame, litAt, litAt + 14));
   const cp0 = lerpPose(wide, close, pt);
   const cp: Pose = {...cp0, scale: cp0.scale * punch(frame, litAt, 0.08, 8)};
@@ -369,7 +371,7 @@ const SpotShot: React.FC<{frame: number; l: Line; shotStart: number}> = ({frame,
             sweat={sweat}
             lean={since >= 7 ? wobble(frame, 13, 2.5) : 0}
           />
-          <Spotlight x={sx} cy={lerp(FY - 250, FY - 340, tf)} rx={lerp(200, 270, tf)} ry={lerp(290, 410, tf)} />
+          <Spotlight x={sx} cy={lerp(FY - 280, FY - 360, tf)} rx={lerp(230, 290, tf)} ry={lerp(340, 440, tf)} dark={0.55} />
         </LineupRoom>
       </Camera>
       <Glare />
@@ -383,12 +385,12 @@ const SpotShot: React.FC<{frame: number; l: Line; shotStart: number}> = ({frame,
 // ------------------------------------------------------------------ br.08 PAY UP x4
 
 const STAMPS = [
-  {x: 420, y: 380, rot: -14, size: 116},
-  {x: 1530, y: 360, rot: 10, size: 116},
-  {x: 1480, y: 690, rot: -7, size: 116},
-  {x: 960, y: 470, rot: -5, size: 170},
+  {x: 420, y: 330, rot: -14, size: 110},
+  {x: 1560, y: 380, rot: 10, size: 110},
+  {x: 1540, y: 660, rot: -7, size: 110},
+  {x: 920, y: 200, rot: -4, size: 150},
 ];
-const SHRINK = [1, 0.88, 0.78, 0.69, 0.6];
+const SHRINK = [1, 0.93, 0.86, 0.8, 0.74];
 
 const PayUpShot: React.FC<{frame: number; l: Line; hits: number[]}> = ({frame, l, hits}) => {
   const n = Math.max(1, hits.filter((h) => frame >= h).length);
@@ -396,7 +398,7 @@ const PayUpShot: React.FC<{frame: number; l: Line; hits: number[]}> = ({frame, l
   const since = frame - last;
   const decay = Math.exp(-since / 5);
   const sh = shake(frame, 77, 14 * decay);
-  const cp: Pose = {x: 1080 + (sh.x ?? 0), y: 560 + (sh.y ?? 0), scale: 1.05 * punch(frame, last, 0.07, 6), rot: sh.rot ?? 0};
+  const cp: Pose = {x: 1080 + (sh.x ?? 0), y: 520 + (sh.y ?? 0), scale: 1.05 * punch(frame, last, 0.07, 6), rot: sh.rot ?? 0};
   const shrink = lerp(SHRINK[n - 1], SHRINK[n], ease.outBack(clamp(since / 5)));
   const u = beatAt(frame) - beatAt(hits[0]);
   const ph = u - Math.floor(u);
@@ -409,7 +411,7 @@ const PayUpShot: React.FC<{frame: number; l: Line; hits: number[]}> = ({frame, l
           <FridgeSuspect
             x={1180}
             frame={frame}
-            height={760}
+            height={900}
             mood={since < 5 ? 'shocked' : 'guilty'}
             hum={humAt(frame) + 0.35 * decay}
             sweat={1}
@@ -429,13 +431,13 @@ const PayUpShot: React.FC<{frame: number; l: Line; hits: number[]}> = ({frame, l
         </LineupRoom>
       </Camera>
       {/* the plaintiff's fist on the table */}
-      <Hand x={520} y={1210 - lift * 240} size={340} rot={-8} kind="fist" />
+      <Hand x={520} y={1150 - lift * 220} size={340} rot={-8} kind="fist" />
       {since < 5 && (
         <svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0, zIndex: 65}}>
           <g stroke={C.ink} strokeWidth={8} strokeLinecap="round" opacity={1 - since / 5}>
             {[-160, -120, -60, -20, 200, 240].map((a, i) => {
               const r = (a * Math.PI) / 180;
-              return <path key={i} d={`M${520 + Math.cos(r) * 230} ${830 + Math.sin(r) * 120} l${Math.cos(r) * 70} ${Math.sin(r) * 40}`} />;
+              return <path key={i} d={`M${520 + Math.cos(r) * 230} ${930 + Math.sin(r) * 110} l${Math.cos(r) * 70} ${Math.sin(r) * 40}`} />;
             })}
           </g>
         </svg>

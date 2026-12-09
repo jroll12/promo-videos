@@ -83,14 +83,16 @@ const P = (k: string) => POLS.find((p) => p.key === k)!;
 
 const BOARD = {x0: 40, y0: 60, x1: 3040, y1: 2200};
 
-// photo-local point (origin = photo top-left) -> world, under the polaroid's rotation
+// photo-local point (origin = photo top-left) -> world, under the polaroid's rotation. The library Polaroid's frame
+// is wider on the right (content-box width plus padding), so the photo sits PAD left of the frame's centre.
+const PAD = 0.06 * PW;
 const photoPt = (p: Pol, lx: number, ly: number) => {
-  const dx = lx - PW / 2;
+  const dx = lx - PW / 2 - PAD;
   const dy = ly - 0.48 * PW;
   const r = (p.rot * Math.PI) / 180;
   return {x: p.x + dx * Math.cos(r) - dy * Math.sin(r), y: p.y + dx * Math.sin(r) + dy * Math.cos(r)};
 };
-const pinPt = (p: Pol) => photoPt(p, PW / 2, -0.06 * PW);
+const pinPt = (p: Pol) => photoPt(p, PW / 2 + PAD, -0.06 * PW);
 // camera framing a polaroid: whole polaroid centred, or a point of the photo, upright on screen
 const full = (k: string, scale: number): Pose => {
   const p = P(k);
@@ -137,6 +139,8 @@ const KEYS: Key[] = [
   K(line('v1.11').startFrame - 3, 'whip', full('J', 1.75)),
   K(word('v1.11', 'biggest'), 'ease', focus('J', 230, 200, 2.0), 6),
   K(word('v1.11', 'fan'), 'ease', focus('J', 300, 130, 2.5), 6),
+  // settle back on the whole exhibit (caption readable) for the hard cut into the pre-hook
+  K(line('v1.11').endFrame - 6, 'ease', full('J', 1.9), 8),
 ];
 const HITS = POLS.flatMap((p) => [p.hit, p.hit2 ?? p.hit]);
 
@@ -259,7 +263,7 @@ const Intro: React.FC<{frame: number}> = ({frame}) => {
       </Camera>
       <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: '490px 520px', transform: `scale(${titleIn})`}}>
         <CaseFile x={490} y={520} w={760} rot={-3} title="PLAINTIFF v. REFRIGERATOR" sub="The Refrigerator Owes Me Five Dollars">
-          <StampMark x={600} y={110} text="FILED" size={64} rot={-12} slam={stamp} />
+          <StampMark x={610} y={150} text="FILED" size={64} rot={-12} slam={stamp} />
         </CaseFile>
       </div>
     </AbsoluteFill>
