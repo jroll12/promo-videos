@@ -56,7 +56,9 @@ export const BEAT_SEC = T.tempo.beatSec;
 export const BAR_SEC = T.tempo.barSec;
 export const BEAT_FRAMES = BEAT_SEC * FPS; // 12.857..., not an integer: never accumulate it
 export const BAR_FRAMES = BAR_SEC * FPS;
-export const AUDIO_FILE = 'song.m4a';
+// Rendered from a WAV decoded by ffmpeg (npm run prep:audio), the same decode the timing analysis used: ffmpeg drops the
+// AAC encoder delay (2112 samples, 47.9 ms) from song.m4a, the renderer did not, which put picture 48 ms ahead of sound.
+export const AUDIO_FILE = 'song.wav';
 export const SECTIONS = T.sections;
 export const LINES = T.lines;
 export const BARS = T.bars;

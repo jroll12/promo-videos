@@ -7,7 +7,12 @@
     "typecheck": "tsc --noEmit",
     "testcard": "remotion render src/index.ts TestCard out/testcard-540p.mp4 --scale=0.5",
     "preview": "remotion render src/index.ts Video out/preview-540p.mp4 --scale=0.5",
-    "render": "remotion render src/index.ts Video out/video.mp4"
+    "render": "remotion render src/index.ts Video out/video.mp4",
+    "prep:audio": "ffmpeg -v error -y -i public/song.m4a -c:a pcm_s16le public/song.wav",
+    "pretestcard": "npm run prep:audio",
+    "prepreview": "npm run prep:audio",
+    "prerender": "npm run prep:audio",
+    "prestudio": "npm run prep:audio"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.544",

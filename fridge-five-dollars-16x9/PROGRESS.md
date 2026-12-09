@@ -39,3 +39,21 @@ reduce, blind validation). Brief from the owner: "Make another music video. Go a
   same frame rendered twice, identical hash.
 - Five section folders for Phase 2: opening (intro, verse1), hooks (prehook1, hook1, hook2), cctv (verse2,
   prehook2), lineup (bridge), verdict (hook3, outro).
+
+## Phase 2: sections (five agents, parallel)
+- opening (intro + verse 1 corkboard), hooks (pre-hook 1 Steve reveal + hook 1 and hook 2 confrontation, one shared
+  component), cctv (verse 2 monitor wall + pre-hook 2 question marks), lineup (bridge), verdict (courtroom final
+  hook + outro). All finished in one run, no usage-limit stops. One agent waited on a permission prompt mid-run.
+
+## Phase 3: reduce
+- `node tools/reduce.mjs`: 55/55 lines covered; 55 literal gags (verse + bridge 30/30, hooks 19/19); Steve listed in
+  every section from verse 1; no hard failures. `storyboard.md`, `storyboard.json`.
+
+## Phase 4: synthesize
+- 540p preview (4414 frames, about 3 min to render). Seams and a whole-film sheet checked: clean downbeat cuts,
+  final hook hands into the outro on continuous action.
+- Found: audio 47.9 ms late (exactly 2112 samples, the AAC encoder delay). The analysis decoded song.m4a with
+  ffmpeg, which drops that delay; the renderer kept it. Fix: the render now uses `public/song.wav`, decoded by the
+  same ffmpeg (`npm run prep:audio`, run automatically before render/preview/testcard/studio; the WAV is not
+  committed). Re-check on a 15 s render: offset 0.0 ms, correlation 1.000, PASS.
+- 1080p final render started: `out/video.mp4`.
