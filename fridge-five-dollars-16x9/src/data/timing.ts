@@ -24,7 +24,7 @@ export type Line = {
   flags: string[];
   words: Word[];
 };
-export type SectionId = 'intro' | 'verse1' | 'hook1' | 'verse2' | 'prehook' | 'hook2' | 'bridge' | 'verse3' | 'hook3' | 'outro';
+export type SectionId = 'intro' | 'verse1' | 'prehook1' | 'hook1' | 'verse2' | 'prehook2' | 'hook2' | 'bridge' | 'hook3' | 'outro';
 export type Section = {
   id: SectionId;
   type: string;

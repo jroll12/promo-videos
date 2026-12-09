@@ -42,7 +42,7 @@ for (const f of files) {
   });
 }
 
-const sections = ['intro', 'verse1', 'hook', 'verse2', 'prehook', 'bridge', 'verse3', 'outro'].filter((s) => !only || s === only);
+const sections = ["opening", "hooks", "cctv", "lineup", "verdict"].filter((s) => !only || s === only);
 for (const s of sections) {
   for (const need of ['Section.tsx', 'entry.ts']) {
     if (!existsSync(path.join(root, 'sections', s, need))) problems.push(`src/sections/${s}/${need} missing`);

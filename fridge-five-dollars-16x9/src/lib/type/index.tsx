@@ -60,10 +60,10 @@ export const LyricCard: React.FC<{
   card?: ColorName | 'none';
   color?: ColorName;
   activeColor?: ColorName;
-  stretch?: number; // font-stretch %, 100..125
+  stretch?: number; // font-stretch %, 75..100 (Bricolage)
   pulse?: number; // 0..1 beat pulse to bounce the active word
   enter?: number; // 0..1 card scale-in
-}> = ({line, frame, size = 96, x = 960, y = 540, width = 1700, align = 'center', rot = 0, card = 'paper', color = 'ink', activeColor = 'tangerine', stretch = 125, pulse = 0, enter = 1}) => {
+}> = ({line, frame, size = 96, x = 960, y = 540, width = 1700, align = 'center', rot = 0, card = 'paper', color = 'ink', activeColor = 'stamp', stretch = 100, pulse = 0, enter = 1}) => {
   const show = useShowLyrics();
   if (!show || enter <= 0) return null;
   const words = wordsOf(line);
@@ -80,7 +80,7 @@ export const LyricCard: React.FC<{
         transform: `translate(${tx}, -50%) rotate(${rot}deg) scale(${enter})`,
         textAlign: align,
         fontFamily: FONT.display,
-        fontWeight: 900,
+        fontWeight: 800,
         fontStretch: `${stretch}%`,
         fontSize: size,
         lineHeight: 1.02,
@@ -103,14 +103,14 @@ export const LyricCard: React.FC<{
 
 // Hook type: the current hook line, always on screen from the first hook line to the end of the section. Locked,
 // centred. Size grows with intensity (hook1 0.4 -> 104px, hook3 1.0 -> 140px).
-export const HookType: React.FC<{section: SectionId; frame: number; intensity: number; y?: number; pulse?: number}> = ({section, frame, intensity, y = 140, pulse = 0}) => {
+export const HookType: React.FC<{section: SectionId; frame: number; intensity: number; y?: number; pulse?: number; width?: number}> = ({section, frame, intensity, y = 175, pulse = 0, width = 1600}) => {
   const lines = linesOf(section);
   let cur = lines[0];
   for (const l of lines) if (l.startFrame - 4 <= frame) cur = l;
   if (frame < lines[0].startFrame - 4) return null;
-  const size = 80 + 60 * intensity;
+  const size = 66 + 40 * intensity; // hook1 82 px .. final hook 106 px; two lines fit above y = 300
   const sinceStart = frame - (cur.startFrame - 4);
-  return <LyricCard line={cur} frame={frame} size={size} y={y} pulse={pulse} enter={ease.outBack(clamp(sinceStart / 6))} />;
+  return <LyricCard line={cur} frame={frame} size={size} y={y} width={width} pulse={pulse} enter={ease.outBack(clamp(sinceStart / 6))} />;
 };
 
 // A verse punchline: smaller, can sit anywhere, tilted, disappears at the line's end (+ `tail` frames).
@@ -121,12 +121,12 @@ export const KineticLine: React.FC<{line: Line; frame: number; x?: number; y?: n
   y = 900,
   size = 64,
   rot = -2,
-  card = 'mustard',
+  card = 'yolk',
   tail = 8,
   align = 'center',
   width = 1500,
 }) => {
   if (frame < line.startFrame - 2 || frame > line.endFrame + tail) return null;
   const out = frame > line.endFrame ? 1 - (frame - line.endFrame) / tail : 1;
-  return <LyricCard line={line} frame={frame} size={size} x={x} y={y} rot={rot} card={card} enter={clamp(out)} align={align} width={width} stretch={112} />;
+  return <LyricCard line={line} frame={frame} size={size} x={x} y={y} rot={rot} card={card} enter={clamp(out)} align={align} width={width} stretch={92} />;
 };

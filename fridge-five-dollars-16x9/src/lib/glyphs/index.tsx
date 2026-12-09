@@ -1,383 +1,392 @@
-// Flat favicon-style glyphs, 64x64 viewBox, ink outline, palette fills. Used as tab icons, desktop props and gag
-// building blocks. Sections may compose these (scale, rotate, animate parts via `pose`), never restyle them.
+// Flat household objects, 64x64 viewBox, ink outline, palette fills: every object the lyrics name, plus the case
+// props. Sections compose these (scale, rotate, animate via `pose`) and may give any of them a face with <Face>.
+// Never restyle them; if an object is missing, draw it locally in the same manner (one fill, ink outline, one detail).
 import React from 'react';
 import {C} from '../theme';
 
 const S = {stroke: C.ink, strokeWidth: 3.5, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
-
-type Draw = (pose: number) => React.ReactNode; // pose 0..1: an optional per-glyph animation (wag, open, flip...)
+type Draw = (pose: number) => React.ReactNode; // pose 0..1: per-glyph animation (open, wag, spin, bounce...)
 
 const G: Record<string, Draw> = {
-  glovebox: (p) => (
+  // ---------------------------------------------------------------- case props
+  receipt: () => (
     <g {...S}>
-      <rect x={6} y={18} width={52} height={34} rx={6} fill={C.ink2} />
-      <rect x={10} y={22} width={44} height={26} rx={4} fill={C.paper2} />
-      {/* lid hinges at the bottom and drops open with pose */}
-      <g transform={`rotate(${p * 70} 32 48)`}>
-        <rect x={10} y={22} width={44} height={26} rx={4} fill={C.tangerine} />
-        <rect x={26} y={30} width={12} height={5} rx={2.5} fill={C.ink} />
+      <path d="M14 4 H50 V60 L45 56 L40 60 L35 56 L30 60 L25 56 L20 60 L14 56Z" fill={C.paper} />
+      <path d="M20 14 H44 M20 22 H38 M20 30 H44" strokeWidth={2.5} stroke={C.ink2} />
+      <path d="M20 44 H30 M36 44 H44" strokeWidth={3.5} />
+    </g>
+  ),
+  bill: () => (
+    <g {...S}>
+      <rect x={2} y={16} width={60} height={32} rx={4} fill={C.cash} />
+      <rect x={8} y={21} width={48} height={22} rx={2} fill="none" stroke={C.paper} strokeWidth={2} />
+      <circle cx={32} cy={32} r={8} fill={C.paper} strokeWidth={2.5} />
+      <text x={32} y={37} textAnchor="middle" fontSize={13} fontWeight={800} fill={C.cash} stroke="none" fontFamily="Bricolage">5</text>
+      <text x={12} y={31} fontSize={9} fontWeight={800} fill={C.paper} stroke="none" fontFamily="Bricolage">5</text>
+      <text x={47} y={42} fontSize={9} fontWeight={800} fill={C.paper} stroke="none" fontFamily="Bricolage">5</text>
+    </g>
+  ),
+  coin: (p) => (
+    <g {...S} transform={`translate(32 32) scale(${Math.cos(p * Math.PI * 2) || 0.05} 1) translate(-32 -32)`}>
+      <circle cx={32} cy={32} r={22} fill={C.yolk} />
+      <circle cx={32} cy={32} r={15} fill="none" strokeWidth={2.5} />
+      <text x={32} y={39} textAnchor="middle" fontSize={20} fontWeight={800} fill={C.ink} stroke="none" fontFamily="Bricolage">¢</text>
+    </g>
+  ),
+  calendar: (p) => (
+    <g {...S}>
+      <rect x={8} y={12} width={48} height={46} rx={6} fill={C.paper} />
+      <path d="M8 18 a6 6 0 0 1 6 -6 H50 a6 6 0 0 1 6 6 V24 H8Z" fill={C.stamp} />
+      <path d="M20 6 V16 M44 6 V16" />
+      <text x={32} y={48} textAnchor="middle" fontSize={20} fontWeight={800} fill={C.ink} stroke="none" fontFamily="Bricolage">{p > 0 ? 'TUE' : '5'}</text>
+    </g>
+  ),
+  gavel: (p) => (
+    <g {...S} transform={`rotate(${-35 + p * 35} 44 44)`}>
+      <rect x={10} y={12} width={30} height={16} rx={4} fill={C.ink2} transform="rotate(-35 25 20)" />
+      <path d="M28 24 L56 52" strokeWidth={7} />
+      <path d="M28 24 L56 52" strokeWidth={3} stroke={C.paper2} />
+    </g>
+  ),
+  stamp: () => (
+    <g {...S}>
+      <path d="M26 6 H38 V22 C38 26 46 28 50 30 V40 H14 V30 C18 28 26 26 26 22Z" fill={C.stamp} />
+      <rect x={10} y={40} width={44} height={10} rx={3} fill={C.ink2} />
+      <path d="M10 56 H54" stroke={C.stamp} strokeWidth={4} />
+    </g>
+  ),
+  egg: (p) => (
+    <g {...S}>
+      <path d="M32 6 C46 6 54 28 54 40 C54 52 44 60 32 60 C20 60 10 52 10 40 C10 28 18 6 32 6Z" fill={C.paper} />
+      <circle cx={25} cy={36} r={2.6} fill={C.ink} />
+      <circle cx={39} cy={36} r={2.6} fill={C.ink} />
+      <path d={`M27 ${45 + p * 2} Q32 ${48 + p * 3} 37 ${45 + p * 2}`} fill="none" strokeWidth={2.5} />
+    </g>
+  ),
+  magnet: () => (
+    <g {...S}>
+      <path d="M12 10 H26 V36 A6 6 0 0 0 38 36 V10 H52 V36 A20 20 0 0 1 12 36Z" fill={C.stamp} />
+      <rect x={12} y={6} width={14} height={8} fill={C.paper} />
+      <rect x={38} y={6} width={14} height={8} fill={C.paper} />
+    </g>
+  ),
+  stickynote: () => (
+    <g {...S}>
+      <path d="M8 8 H56 V44 L44 56 H8Z" fill={C.yolk} />
+      <path d="M44 56 V44 H56" fill={C.paper} />
+      <path d="M16 22 H46 M16 32 H40" strokeWidth={2.5} stroke={C.ink2} />
+    </g>
+  ),
+  question: () => (
+    <g {...S}>
+      <path d="M20 22 C20 10 44 8 44 22 C44 32 32 32 32 42" fill="none" strokeWidth={7} />
+      <circle cx={32} cy={54} r={4} fill={C.ink} />
+    </g>
+  ),
+
+  // ---------------------------------------------------------------- verse 1
+  toaster: (p) => (
+    <g {...S}>
+      {p > 0 && <rect x={18} y={6 - p * 6} width={12} height={16} rx={3} fill={C.yolk} />}
+      <rect x={6} y={18} width={52} height={36} rx={14} fill={C.frost} />
+      <path d="M18 18 V26 M34 18 V26" strokeWidth={5} />
+      <rect x={50} y={30} width={10} height={6} rx={2} fill={C.ink2} />
+      <path d="M10 54 L8 60 M54 54 L56 60" />
+    </g>
+  ),
+  skateboard: (p) => (
+    <g {...S} transform={`rotate(${Math.sin(p * Math.PI * 2) * 8} 32 40)`}>
+      <path d="M4 36 C8 44 12 44 16 44 H48 C52 44 56 44 60 36" fill={C.stamp} />
+      <circle cx={18} cy={52} r={5} fill={C.yolk} />
+      <circle cx={46} cy={52} r={5} fill={C.yolk} />
+    </g>
+  ),
+  mailbox: (p) => (
+    <g {...S}>
+      <path d="M30 42 V62" strokeWidth={6} />
+      <path d="M10 42 V24 A14 14 0 0 1 38 24 V42Z" fill={C.ink2} />
+      <path d="M24 10 H44 A14 14 0 0 1 58 24 V42 H24 V24 A14 14 0 0 0 24 10Z" fill={C.frost} />
+      <path d={`M46 26 V${10 - p * 8} H56 V${18 - p * 8}`} fill={C.stamp} />
+    </g>
+  ),
+  socks: (p) => (
+    <g {...S}>
+      <g transform={`rotate(${-10 + p * 20} 20 10)`}>
+        <path d="M14 6 H28 V36 L18 50 C14 56 4 52 6 44 L14 34Z" fill={C.paper} />
+        <path d="M14 14 H28" stroke={C.stamp} strokeWidth={4} />
       </g>
-      {p > 0.2 && (
-        <g strokeWidth={0}>
-          <rect x={16} y={10} width={6} height={4} fill={C.pink} transform="rotate(-20 19 12)" />
-          <rect x={30} y={4} width={6} height={4} fill={C.mustard} transform="rotate(15 33 6)" />
-          <rect x={42} y={12} width={6} height={4} fill={C.fizz} transform="rotate(35 45 14)" />
-          <rect x={24} y={16} width={5} height={4} fill={C.pickle} />
-        </g>
-      )}
+      <g transform={`rotate(${10 - p * 20} 44 10)`}>
+        <path d="M36 6 H50 V34 L58 44 C60 52 50 56 46 50 L36 36Z" fill={C.paper} />
+        <path d="M36 14 H50" stroke={C.cash} strokeWidth={4} />
+      </g>
     </g>
   ),
-  pickle: (p) => (
-    <g {...S} transform={`rotate(${-30 + p * 60} 32 32)`}>
-      <path d="M20 8 C8 18 10 46 22 56 C30 62 40 58 44 48 C52 30 44 10 32 6 C28 5 23 6 20 8Z" fill={C.pickle} />
-      <circle cx={26} cy={22} r={2} fill={C.ink} />
-      <circle cx={34} cy={36} r={2} fill={C.ink} />
-      <circle cx={28} cy={46} r={2} fill={C.ink} />
-    </g>
-  ),
-  cart: (p) => (
+  couch: (p) => (
     <g {...S}>
-      <path d="M4 12 H14 L20 40 H50 L56 18 H17" fill="none" />
-      <path d="M17 18 H56 L50 40 H20Z" fill={C.fizz} />
-      <circle cx={24} cy={50} r={5} fill={C.paper} transform={`rotate(${p * 360} 24 50)`} />
-      <circle cx={46} cy={50} r={5} fill={C.paper} />
-      <path d="M26 24 V34 M34 24 V34 M42 24 V34" strokeWidth={2.5} />
+      <path d="M8 30 V20 A6 6 0 0 1 14 14 H50 A6 6 0 0 1 56 20 V30" fill={C.plum} />
+      <rect x={4} y={28} width={56} height={18} rx={6} fill={C.plum} />
+      <path d={`M10 46 V${54 + p * 8} M54 46 V${54 + p * 8}`} strokeWidth={5} />
     </g>
   ),
-  dog: (p) => (
-    <g {...S}>
-      <path d="M14 22 C10 10 18 6 22 14" fill={C.ink2} />
-      <path d="M50 22 C54 10 46 6 42 14" fill={C.ink2} />
-      <ellipse cx={32} cy={34} rx={20} ry={18} fill={C.mustard} />
-      {/* judgmental half-lidded eyes; pose raises one eyebrow */}
-      <path d="M20 30 H28" strokeWidth={3} />
-      <path d={`M36 ${30 - p * 5} L44 ${28 - p * 6}`} strokeWidth={3} />
-      <path d="M20 34 a4 3 0 0 0 8 0Z" fill={C.ink} />
-      <path d="M36 34 a4 3 0 0 0 8 0Z" fill={C.ink} />
-      <ellipse cx={32} cy={42} rx={5} ry={3.5} fill={C.ink} />
-      <path d="M27 49 H37" strokeWidth={3} />
+  shoelace: () => (
+    <g {...S} fill="none">
+      <path d="M8 40 C16 20 28 50 34 30 C38 18 50 20 56 10" strokeWidth={4} stroke={C.yolk} />
+      <path d="M8 40 C16 20 28 50 34 30 C38 18 50 20 56 10" strokeWidth={1.2} />
+      <rect x={4} y={38} width={8} height={10} rx={2} fill={C.ink2} transform="rotate(-20 8 43)" />
     </g>
   ),
-  shoe: (p) => (
+  ketchup: () => (
     <g {...S}>
-      <path d="M6 46 V30 C6 24 14 22 20 26 L30 32 C40 36 58 36 58 46 V50 H6Z" fill={C.pink} />
-      <path d="M6 50 H58" strokeWidth={4} />
-      <path d="M22 28 L18 36 M28 31 L24 38" strokeWidth={2.5} />
-      {/* mouth: sole opens with pose */}
-      <path d={`M34 50 Q46 ${50 + p * 10} 58 50`} fill={C.ink} />
-      <circle cx={46} cy={40} r={2.5} fill={C.ink} />
+      <path d="M26 4 H38 V12 L44 20 V58 H20 V20 L26 12Z" fill={C.stamp} />
+      <rect x={20} y={30} width={24} height={14} fill={C.paper} />
+      <path d="M26 37 H38" strokeWidth={3} />
     </g>
   ),
-  box: () => (
+  van: (p) => (
     <g {...S}>
-      <path d="M8 22 L32 12 L56 22 V48 L32 58 L8 48Z" fill={C.mustard} />
-      <path d="M8 22 L32 32 L56 22 M32 32 V58" fill="none" />
-      <path d="M18 18 L42 28" strokeWidth={2.5} />
+      <path d="M4 44 V18 A4 4 0 0 1 8 14 H40 L56 28 V44Z" fill={C.paper} />
+      <path d="M40 16 L52 28 H40Z" fill={C.frost} />
+      <rect x={10} y={20} width={22} height={10} rx={2} fill={C.frost} />
+      <circle cx={16} cy={46} r={6} fill={C.ink2} transform={`rotate(${p * 360} 16 46)`} />
+      <circle cx={46} cy={46} r={6} fill={C.ink2} />
+    </g>
+  ),
+  vacuum: (p) => (
+    <g {...S}>
+      <path d="M40 4 V40" strokeWidth={5} />
+      <rect x={30} y={22} width={22} height={26} rx={8} fill={C.stamp} />
+      <path d="M10 56 H50 L46 48 H14Z" fill={C.ink2} />
+      <path d={`M14 48 L30 40`} />
+      <circle cx={41} cy={32} r={3} fill={C.yolk} strokeWidth={2} />
+      {p > 0 && <path d="M8 46 Q4 40 8 34 M4 50 Q-2 42 4 32" fill="none" strokeWidth={2.5} stroke={C.frost} />}
+    </g>
+  ),
+  foamfinger: () => (
+    <g {...S}>
+      <path d="M24 4 A6 6 0 0 1 36 4 V24 H46 A6 6 0 0 1 52 30 V46 C52 56 44 60 34 60 H26 C16 60 12 54 12 46 V30 A6 6 0 0 1 24 26Z" fill={C.yolk} />
+      <text x={32} y={50} textAnchor="middle" fontSize={14} fontWeight={800} fill={C.ink} stroke="none" fontFamily="Bricolage">#1</text>
+    </g>
+  ),
+
+  // ---------------------------------------------------------------- verse 2
+  oatmeal: () => (
+    <g {...S}>
+      <path d="M6 30 H58 C58 46 46 56 32 56 C18 56 6 46 6 30Z" fill={C.frost} />
+      <ellipse cx={32} cy={30} rx={26} ry={6} fill={C.paper2} />
+      <circle cx={24} cy={29} r={2} fill={C.ink2} strokeWidth={0} />
+      <circle cx={38} cy={31} r={2} fill={C.ink2} strokeWidth={0} />
+      <path d="M44 6 L36 30" strokeWidth={4} />
+    </g>
+  ),
+  shoe: () => (
+    <g {...S}>
+      <path d="M6 48 V32 C6 26 14 24 20 28 L30 34 C40 38 58 38 58 48 V52 H6Z" fill={C.frost} />
+      <path d="M6 52 H58" strokeWidth={4.5} />
+      <path d="M22 30 L18 38 M28 33 L24 40" strokeWidth={2.5} />
+    </g>
+  ),
+  staircase: () => (
+    <g {...S}>
+      <path d="M4 60 V48 H18 V36 H32 V24 H46 V12 H60 V60Z" fill={C.paper2} />
+    </g>
+  ),
+  penguin: (p) => (
+    <g {...S}>
+      <ellipse cx={32} cy={36} rx={18} ry={24} fill={C.ink} />
+      <ellipse cx={32} cy={40} rx={12} ry={18} fill={C.paper} strokeWidth={0} />
+      <circle cx={26} cy={24} r={2.5} fill={C.paper} strokeWidth={0} />
+      <circle cx={38} cy={24} r={2.5} fill={C.paper} strokeWidth={0} />
+      <path d="M28 30 L32 34 L36 30Z" fill={C.yolk} strokeWidth={2} />
+      <path d={`M14 34 L${6 - p * 4} ${44 - p * 8}`} strokeWidth={5} />
+      <path d="M22 60 H28 M36 60 H42" stroke={C.yolk} strokeWidth={4} />
+      {/* accountant's green visor */}
+      <path d="M18 16 Q32 8 46 16 L40 20 Q32 16 24 20Z" fill={C.cash} strokeWidth={2.5} />
+    </g>
+  ),
+  moon: () => (
+    <g {...S}>
+      <path d="M40 6 A26 26 0 1 0 58 44 A20 20 0 1 1 40 6Z" fill={C.yolk} />
+      <circle cx={26} cy={34} r={2.5} fill={C.ink} strokeWidth={0} />
+    </g>
+  ),
+  hat: () => (
+    <g {...S}>
+      <ellipse cx={32} cy={48} rx={28} ry={7} fill={C.plum} />
+      <path d="M16 46 V22 A16 8 0 0 1 48 22 V46" fill={C.plum} />
+      <path d="M16 38 H48" stroke={C.yolk} strokeWidth={5} />
+    </g>
+  ),
+  sandwich: (p) => (
+    <g {...S} transform={`translate(0 ${-Math.abs(Math.sin(p * Math.PI * 2)) * 4})`}>
+      <path d="M6 30 L32 10 L58 30Z" fill={C.paper2} />
+      <path d="M6 32 H58" stroke={C.cash} strokeWidth={6} />
+      <path d="M6 38 H58" stroke={C.stamp} strokeWidth={5} />
+      <path d="M6 42 L58 42 L32 56Z" fill={C.paper2} />
+    </g>
+  ),
+  piano: (p) => (
+    <g {...S}>
+      <rect x={4} y={14} width={56} height={40} rx={4} fill={C.ink} />
+      <rect x={8} y={34} width={48} height={16} fill={C.paper} strokeWidth={2.5} />
+      {[0, 1, 2, 3, 4, 5].map((i) => (
+        <rect key={i} x={13 + i * 8} y={34} width={4} height={9} fill={i === Math.floor(p * 6) ? C.yolk : C.ink} strokeWidth={0} />
+      ))}
+    </g>
+  ),
+  spaghetti: (p) => (
+    <g {...S}>
+      <ellipse cx={32} cy={46} rx={26} ry={8} fill={C.paper} />
+      <path d="M12 44 C16 30 22 50 28 36 C32 26 36 48 42 34 C46 26 50 42 54 40" fill="none" stroke={C.yolk} strokeWidth={4} />
+      <circle cx={30} cy={32} r={6} fill={C.stamp} />
+      <path d={`M48 28 L${56 + p * 2} ${6 - p * 2}`} strokeWidth={3} />
+    </g>
+  ),
+  curtains: (p) => (
+    <g {...S}>
+      <path d="M4 6 H60" strokeWidth={5} />
+      <path d={`M6 8 C${10 + p * 4} 30 6 46 10 60 H26 C${22 - p * 4} 40 28 24 26 8Z`} fill={C.plum} />
+      <path d={`M58 8 C${54 - p * 4} 30 58 46 54 60 H38 C${42 + p * 4} 40 36 24 38 8Z`} fill={C.plum} />
     </g>
   ),
   boat: (p) => (
     <g {...S} transform={`rotate(${Math.sin(p * Math.PI * 2) * 8} 32 40)`}>
       <path d="M32 6 V40" />
-      <path d="M32 8 L50 30 H32Z" fill={C.paper} />
-      <path d="M6 40 H58 L50 54 H14Z" fill={C.mustard} />
-      <path d="M18 46 H46" strokeWidth={2.5} />
+      <path d="M32 8 L52 32 H32Z" fill={C.paper} />
+      <path d="M6 40 H58 L50 54 H14Z" fill={C.stamp} />
     </g>
   ),
-  calendar: (p) => (
+  jellybean: () => (
     <g {...S}>
-      <rect x={8} y={12} width={48} height={44} rx={6} fill={C.paper} />
-      <path d="M8 18 a6 6 0 0 1 6 -6 H50 a6 6 0 0 1 6 6 V24 H8Z" fill={C.tangerine} />
-      <path d="M20 6 V16 M44 6 V16" />
-      {/* angry eyes when pose > 0.5 (boss mode) */}
-      {p > 0.5 ? (
-        <>
-          <path d="M18 32 L28 36 M46 32 L36 36" />
-          <path d="M22 46 Q32 40 42 46" fill="none" />
-        </>
-      ) : (
-        <path d="M16 32 H24 M30 32 H38 M44 32 H50 M16 42 H24 M30 42 H38" strokeWidth={3} />
-      )}
+      <path d="M14 22 C18 8 40 6 48 18 C54 26 44 30 46 40 C48 52 30 60 18 50 C8 42 10 30 14 22Z" fill={C.cash} />
+      <path d="M22 18 C26 14 32 14 36 16" fill="none" stroke={C.paper} strokeWidth={3} />
     </g>
   ),
-  tangerine: () => (
+  coat: () => (
     <g {...S}>
-      <circle cx={32} cy={36} r={22} fill={C.tangerine} />
-      <path d="M32 14 C32 8 36 6 40 6" fill="none" />
-      <path d="M33 12 C40 4 50 8 48 14 C42 16 36 14 33 12Z" fill={C.pickle} />
-      <circle cx={24} cy={32} r={1.6} fill={C.ink} strokeWidth={0} />
-      <circle cx={38} cy={42} r={1.6} fill={C.ink} strokeWidth={0} />
+      <path d="M22 6 H42 L56 16 L52 34 L46 30 V60 H18 V30 L12 34 L8 16Z" fill={C.frost} />
+      <path d="M32 10 V60" strokeWidth={2.5} />
+      <circle cx={36} cy={28} r={2} fill={C.ink} strokeWidth={0} />
+      <circle cx={36} cy={40} r={2} fill={C.ink} strokeWidth={0} />
+      <path d="M26 6 L32 16 L38 6" fill={C.paper} strokeWidth={2.5} />
     </g>
   ),
-  plant: (p) => (
-    <g {...S}>
-      <path d="M18 40 H46 L42 58 H22Z" fill={C.tangerine} />
-      <g transform={`rotate(${Math.sin(p * Math.PI * 2) * 10} 32 40)`}>
-        <path d="M32 40 V18" />
-        <path d="M32 26 C20 26 14 18 16 10 C26 10 32 16 32 26Z" fill={C.pickle} />
-        <path d="M32 22 C42 20 50 12 48 4 C38 4 32 12 32 22Z" fill={C.pickle} />
-        <path d="M32 34 C42 34 50 30 52 22 C44 20 34 24 32 34Z" fill={C.pickle} />
-      </g>
-    </g>
-  ),
-  lemon: () => (
-    <g {...S}>
-      <path d="M8 34 C8 20 22 12 34 12 C48 12 58 22 58 32 C58 46 44 54 32 54 C18 54 8 46 8 34Z" fill={C.mustard} />
-      <path d="M6 34 L10 34 M56 32 L60 31" />
-      <path d="M22 26 C26 22 32 20 38 21" fill="none" strokeWidth={2.5} />
-    </g>
-  ),
-  plane: (p) => (
-    <g {...S} transform={`translate(${p * 4} ${-p * 4})`}>
-      <path d="M4 34 L60 8 L40 56 L30 38Z" fill={C.paper} />
-      <path d="M30 38 L60 8 M30 38 L28 52 L36 44" fill="none" />
-    </g>
-  ),
-  waffle: () => (
-    <g {...S}>
-      <rect x={8} y={8} width={48} height={48} rx={10} fill={C.mustard} />
-      <path d="M8 24 H56 M8 40 H56 M24 8 V56 M40 8 V56" strokeWidth={3} />
-    </g>
-  ),
+
+  // ---------------------------------------------------------------- bridge line-up
   microwave: (p) => (
     <g {...S}>
       <rect x={4} y={12} width={56} height={40} rx={6} fill={C.paper2} />
-      <rect x={10} y={18} width={32} height={28} rx={3} fill={p > 0.5 ? C.mustard : C.ink2} />
+      <rect x={10} y={18} width={32} height={28} rx={3} fill={p > 0.5 ? C.yolk : C.night} />
       <path d="M50 20 V26 M50 32 V34 M50 40 V42" strokeWidth={4} />
     </g>
   ),
-  fridge: (p) => (
+  snowglobe: (p) => (
     <g {...S}>
-      <rect x={14} y={4} width={36} height={56} rx={6} fill={C.paper} />
-      <path d="M14 24 H50" />
-      <path d="M20 12 V18 M20 30 V40" strokeWidth={4} />
-      {p > 0 && <path d={`M50 24 L${50 + p * 10} ${22} V${58} L50 60`} fill={C.fizz} />}
+      <circle cx={32} cy={28} r={22} fill={C.frost} />
+      <path d="M26 34 L32 22 L38 34Z" fill={C.cash} strokeWidth={2.5} />
+      {[0, 1, 2, 3, 4].map((i) => (
+        <circle key={i} cx={20 + i * 6} cy={14 + ((i * 7 + p * 30) % 24)} r={1.6} fill={C.paper} strokeWidth={0} />
+      ))}
+      <path d="M14 46 H50 L46 60 H18Z" fill={C.plum} />
     </g>
   ),
-  receipt: () => (
+  flashlight: (p) => (
     <g {...S}>
-      <path d="M14 4 H50 V60 L45 56 L40 60 L35 56 L30 60 L25 56 L20 60 L14 56Z" fill={C.paper} />
-      <path d="M20 14 H44 M20 22 H38 M20 30 H44 M20 38 H34" strokeWidth={2.5} />
-      <path d="M20 47 H44" strokeWidth={3.5} />
+      {p > 0 && <path d="M46 26 L64 14 V50 L46 38Z" fill={C.yolk} strokeWidth={0} opacity={0.8} />}
+      <rect x={6} y={26} width={30} height={12} rx={3} fill={C.ink2} />
+      <path d="M36 22 H46 V42 H36Z" fill={C.ink2} />
+      <rect x={14} y={29} width={6} height={6} rx={1} fill={C.stamp} strokeWidth={2} />
     </g>
   ),
-  crumbs: () => (
-    <g {...S} strokeWidth={2.5}>
-      <path d="M10 40 l8 -4 l4 7 l-7 5Z" fill={C.mustard} />
-      <path d="M30 30 l6 -2 l3 6 l-6 3Z" fill={C.mustard} />
-      <path d="M44 44 l7 -3 l3 6 l-7 4Z" fill={C.mustard} />
-      <circle cx={24} cy={54} r={3} fill={C.mustard} />
-      <circle cx={50} cy={24} r={2.5} fill={C.mustard} />
+  tree: () => (
+    <g {...S}>
+      <path d="M28 46 H36 V62 H28Z" fill={C.ink2} />
+      <circle cx={32} cy={26} r={20} fill={C.cash} />
+      <circle cx={20} cy={34} r={10} fill={C.cash} />
+      <circle cx={44} cy={34} r={10} fill={C.cash} />
     </g>
   ),
-  sauce: () => (
+  broccoli: (p) => (
     <g {...S}>
-      <path d="M26 4 H38 V12 L44 20 V58 H20 V20 L26 12Z" fill={C.tangerine} />
-      <rect x={20} y={28} width={24} height={16} fill={C.paper} />
-      <path d="M26 36 H38" strokeWidth={3} />
+      <path d="M26 36 H38 L36 60 H28Z" fill={C.cash} />
+      <circle cx={22} cy={26} r={12} fill={C.cash} />
+      <circle cx={42} cy={26} r={12} fill={C.cash} />
+      <circle cx={32} cy={16} r={12} fill={C.cash} />
+      {/* staring eyes, pupils follow `pose` */}
+      <circle cx={26} cy={26} r={5} fill={C.paper} strokeWidth={2} />
+      <circle cx={38} cy={26} r={5} fill={C.paper} strokeWidth={2} />
+      <circle cx={25 + p * 3} cy={27} r={2.3} fill={C.ink} strokeWidth={0} />
+      <circle cx={37 + p * 3} cy={27} r={2.3} fill={C.ink} strokeWidth={0} />
     </g>
   ),
-  cup: (p) => (
+  raincloud: (p) => (
     <g {...S}>
-      <path d="M14 20 H50 L46 58 H18Z" fill={C.fizz} />
-      <path d="M12 14 H52 V20 H12Z" fill={C.paper} />
-      <path d="M40 14 L46 2" strokeWidth={4} />
+      <path d="M14 38 A10 10 0 0 1 16 18 A14 14 0 0 1 42 12 A11 11 0 0 1 52 38Z" fill={C.ink2} />
       {[0, 1, 2].map((i) => (
-        <circle key={i} cx={24 + i * 8} cy={48 - ((p * 30 + i * 11) % 26)} r={2.5} fill={C.paper} strokeWidth={2} />
+        <path key={i} d={`M${20 + i * 12} ${44 + ((p * 20 + i * 6) % 12)} l-3 6`} stroke={C.frost} strokeWidth={3} />
       ))}
     </g>
   ),
-  key: () => (
+  flipflop: () => (
     <g {...S}>
-      <circle cx={20} cy={22} r={12} fill={C.mustard} />
-      <circle cx={20} cy={22} r={4} fill={C.paper} />
-      <path d="M28 30 L54 56 M44 46 L50 40 M50 52 L56 46" strokeWidth={4} />
+      <path d="M24 4 C40 4 46 20 44 36 C42 52 38 60 28 60 C18 60 16 48 16 34 C16 18 14 4 24 4Z" fill={C.yolk} />
+      <path d="M30 18 L20 30 M30 18 L40 30" stroke={C.stamp} strokeWidth={4} />
     </g>
   ),
-  pin: () => (
+  chair: () => (
     <g {...S}>
-      <path d="M32 60 C24 46 12 36 12 24 A20 20 0 0 1 52 24 C52 36 40 46 32 60Z" fill={C.tangerine} />
-      <circle cx={32} cy={24} r={8} fill={C.paper} />
+      <path d="M16 4 H26 V32 H16Z M16 32 H50 V40 H16Z" fill={C.plum} />
+      <path d="M18 40 V60 M48 40 V60" strokeWidth={5} />
     </g>
   ),
-  popper: (p) => (
+  teddy: (p) => (
     <g {...S}>
-      <path d="M8 58 L22 24 L42 44Z" fill={C.pink} />
-      <path d="M14 44 L30 52 M18 34 L36 46" strokeWidth={2.5} />
-      {p > 0 && (
-        <g strokeWidth={0}>
-          <rect x={36} y={14} width={6} height={4} fill={C.mustard} transform="rotate(20 39 16)" />
-          <rect x={48} y={22} width={6} height={4} fill={C.fizz} transform="rotate(-25 51 24)" />
-          <rect x={44} y={6} width={5} height={4} fill={C.pickle} />
-          <circle cx={54} cy={12} r={2.5} fill={C.tangerine} />
-        </g>
+      <circle cx={18} cy={14} r={7} fill={C.yolk} />
+      <circle cx={46} cy={14} r={7} fill={C.yolk} />
+      <circle cx={32} cy={24} r={16} fill={C.yolk} />
+      <ellipse cx={32} cy={48} rx={16} ry={14} fill={C.yolk} />
+      <circle cx={26} cy={22} r={2.2} fill={C.ink} strokeWidth={0} />
+      <circle cx={38} cy={22} r={2.2} fill={C.ink} strokeWidth={0} />
+      <ellipse cx={32} cy={29} rx={5} ry={3.5} fill={C.paper} strokeWidth={2} />
+      {/* brush strokes: fur sparkle with pose */}
+      {p > 0 && <path d="M50 36 l6 -4 M52 44 l7 0" stroke={C.frost} strokeWidth={3} />}
+    </g>
+  ),
+  pickle: (p) => (
+    <g {...S} transform={`rotate(${-20 + p * 40} 32 32)`}>
+      <path d="M20 8 C8 18 10 46 22 56 C30 62 40 58 44 48 C52 30 44 10 32 6 C28 5 23 6 20 8Z" fill={C.cash} />
+      <circle cx={26} cy={22} r={2} fill={C.ink} />
+      <circle cx={34} cy={36} r={2} fill={C.ink} />
+    </g>
+  ),
+  helmet: () => (
+    <g {...S}>
+      <path d="M8 40 A24 24 0 0 1 56 40 V44 H8Z" fill={C.stamp} />
+      <path d="M32 16 V44" stroke={C.paper} strokeWidth={5} />
+      <path d="M8 44 H60 V50 H8Z" fill={C.ink2} />
+    </g>
+  ),
+  bubble: (p) => (
+    <g {...S} transform={`translate(0 ${-p * 6})`}>
+      <circle cx={32} cy={32} r={24} fill={C.frost} opacity={0.9} />
+      <path d="M20 22 A14 14 0 0 1 32 14" fill="none" stroke={C.paper} strokeWidth={4} />
+    </g>
+  ),
+  goose: (p) => (
+    <g {...S}>
+      <path d="M14 44 C10 30 22 26 34 30 L36 12 C36 4 48 4 48 12 L46 36 C52 40 54 50 46 56 H22 C16 56 14 50 14 44Z" fill={C.paper} />
+      <path d={`M48 12 L${58 + p * 2} 14 L48 18Z`} fill={C.yolk} strokeWidth={2.5} />
+      <circle cx={43} cy={11} r={2} fill={C.ink} strokeWidth={0} />
+    </g>
+  ),
+  lamp: (p) => (
+    <g {...S}>
+      {p < 0.5 && <path d="M18 30 L6 60 H58 L46 30Z" fill={C.yolk} strokeWidth={0} opacity={0.35} />}
+      <path d="M18 8 H46 L54 30 H10Z" fill={p < 0.5 ? C.yolk : C.ink2} />
+      <path d="M32 30 V54" strokeWidth={4} />
+      <path d="M20 58 H44" strokeWidth={6} />
+      {p >= 0.5 && (
+        <text x={50} y={12} fontSize={12} fontWeight={800} fill={C.ink} stroke="none" fontFamily="Bricolage">z</text>
       )}
-    </g>
-  ),
-  taco: () => (
-    <g {...S}>
-      <path d="M6 46 A26 26 0 0 1 58 46Z" fill={C.mustard} />
-      <path d="M12 40 C16 30 22 28 26 32 C30 26 38 26 42 32 C46 28 52 32 52 40" fill={C.pickle} />
-      <circle cx={24} cy={36} r={3} fill={C.tangerine} />
-      <circle cx={40} cy={35} r={3} fill={C.tangerine} />
-    </g>
-  ),
-  taxes: () => (
-    <g {...S}>
-      <path d="M12 4 H42 L52 14 V60 H12Z" fill={C.paper} />
-      <path d="M42 4 V14 H52" fill="none" />
-      <path d="M18 24 H46 M18 32 H46 M18 40 H34" strokeWidth={2.5} />
-      <text x={36} y={56} fontSize={16} fontWeight={900} fill={C.tangerine} stroke="none" fontFamily="Archivo">$</text>
-    </g>
-  ),
-  cape: (p) => (
-    <g {...S}>
-      <path d={`M20 8 H44 L${54 + p * 6} 58 Q32 ${50 + p * 8} ${10 - p * 6} 58Z`} fill={C.pink} />
-      <path d="M20 8 H44" strokeWidth={5} />
-    </g>
-  ),
-  shorts: () => (
-    <g {...S}>
-      <path d="M10 10 H54 L58 54 H38 L32 30 L26 54 H6Z" fill={C.pickle} />
-      <path d="M10 18 H54" />
-      <rect x={12} y={32} width={10} height={10} fill={C.paper2} strokeWidth={2.5} />
-      <rect x={42} y={32} width={10} height={10} fill={C.paper2} strokeWidth={2.5} />
-    </g>
-  ),
-  golf: () => (
-    <g {...S}>
-      <path d="M22 58 V6" />
-      <path d="M22 6 L46 14 L22 22Z" fill={C.tangerine} />
-      <ellipse cx={30} cy={58} rx={20} ry={4} fill={C.pickle} />
-      <circle cx={44} cy={50} r={5} fill={C.paper} />
-    </g>
-  ),
-  spoon: () => (
-    <g {...S}>
-      <ellipse cx={22} cy={20} rx={12} ry={16} fill={C.paper2} transform="rotate(-35 22 20)" />
-      <path d="M30 30 L56 58" strokeWidth={6} />
-    </g>
-  ),
-  pencil: () => (
-    <g {...S}>
-      <path d="M10 54 L14 42 L46 10 L54 18 L22 50Z" fill={C.mustard} />
-      <path d="M10 54 L14 42 L22 50Z" fill={C.paper} />
-      <path d="M42 14 L50 22" />
-    </g>
-  ),
-  dino: (p) => (
-    <g {...S}>
-      <path d="M8 46 C8 34 18 28 30 30 L34 14 C36 6 48 6 50 12 C54 12 56 16 52 20 L44 22 L42 34 C50 38 54 46 54 52 H44 L42 46 H24 L22 52 H12Z" fill={C.pickle} />
-      <circle cx={44} cy={13} r={2} fill={C.ink} />
-      <path d={`M24 34 L${20 - p * 4} ${40 + p * 2}`} strokeWidth={3} />
-    </g>
-  ),
-  phone: (p) => (
-    <g {...S}>
-      <rect x={18} y={4} width={28} height={56} rx={6} fill={C.ink2} />
-      <rect x={22} y={10} width={20} height={40} rx={2} fill={C.paper} />
-      {/* battery: pose = charge */}
-      <rect x={26} y={22} width={12} height={16} rx={2} fill="none" strokeWidth={2.5} />
-      <rect x={28} y={36 - 12 * p} width={8} height={12 * p} fill={p < 0.3 ? C.tangerine : C.pickle} strokeWidth={0} />
-    </g>
-  ),
-  paint: () => (
-    <g {...S}>
-      <path d="M12 22 H52 V56 H12Z" fill={C.paper2} />
-      <path d="M12 22 C12 34 18 30 20 38 C22 30 26 34 28 26 C32 36 38 30 40 40 C44 32 48 36 52 22Z" fill={C.fizz} />
-      <path d="M8 22 H56" strokeWidth={5} />
-      <path d="M16 22 A16 14 0 0 1 48 22" fill="none" strokeWidth={3} />
-    </g>
-  ),
-  cloud: () => (
-    <g {...S}>
-      <path d="M14 44 A10 10 0 0 1 16 24 A14 14 0 0 1 42 18 A11 11 0 0 1 52 44Z" fill={C.ink2} />
-    </g>
-  ),
-  bolt: () => (
-    <g {...S}>
-      <path d="M36 4 L14 36 H30 L24 60 L50 26 H34Z" fill={C.mustard} />
-    </g>
-  ),
-  laundry: () => (
-    <g {...S}>
-      <rect x={10} y={6} width={44} height={52} rx={6} fill={C.paper} />
-      <circle cx={32} cy={36} r={14} fill={C.fizz} />
-      <path d="M22 38 Q32 30 42 38" fill="none" strokeWidth={2.5} />
-      <circle cx={18} cy={14} r={2.5} fill={C.ink} />
-      <circle cx={26} cy={14} r={2.5} fill={C.ink} />
-    </g>
-  ),
-  trophy: () => (
-    <g {...S}>
-      <path d="M18 8 H46 V24 A14 14 0 0 1 18 24Z" fill={C.mustard} />
-      <path d="M18 12 H8 C8 24 14 26 18 26 M46 12 H56 C56 24 50 26 46 26" fill="none" />
-      <path d="M32 38 V48 M22 56 H42 V48 H22Z" fill={C.mustard} />
-    </g>
-  ),
-  dragon: (p) => (
-    <g {...S}>
-      <path d="M6 50 C14 50 18 40 26 40 C30 30 40 26 48 30 L58 24 L54 34 C56 40 50 48 40 48 H22 C16 52 10 54 6 50Z" fill={C.pickle} />
-      <path d={`M30 40 L${24 + p * 4} ${20 - p * 6} L40 34Z`} fill={C.pink} />
-      <circle cx={50} cy={32} r={2} fill={C.ink} />
-    </g>
-  ),
-  tennis: () => (
-    <g {...S}>
-      <rect x={4} y={14} width={56} height={36} fill={C.pickle} />
-      <path d="M32 14 V50 M4 24 H60 M4 40 H60 M18 24 V40 M46 24 V40" stroke={C.paper} strokeWidth={2.5} />
-      <rect x={4} y={14} width={56} height={36} fill="none" />
-    </g>
-  ),
-  fort: () => (
-    <g {...S}>
-      <path d="M4 56 L32 10 L60 56Z" fill={C.fizz} />
-      <path d="M32 10 L24 56 M32 10 L40 56" strokeWidth={2.5} />
-      <path d="M26 56 Q32 40 38 56Z" fill={C.ink} />
-    </g>
-  ),
-  notebook: () => (
-    <g {...S}>
-      <rect x={12} y={4} width={42} height={56} rx={4} fill={C.paper} />
-      <path d="M12 4 V60" strokeWidth={6} />
-      <path d="M22 18 H46 M22 28 H46 M22 38 H40" strokeWidth={2.5} stroke={C.fizz} />
-    </g>
-  ),
-  stand: (p) => (
-    <g {...S}>
-      <path d={`M8 22 L${32 + Math.sin(p * 6.28) * 4} 6 L56 22Z`} fill={C.mustard} />
-      <path d="M8 22 H56" />
-      <path d="M12 22 V56 M52 22 V56" />
-      <rect x={10} y={34} width={44} height={22} fill={C.paper} />
-      <path d="M18 44 H46" strokeWidth={2.5} />
-    </g>
-  ),
-  static: (p) => (
-    <g {...S}>
-      <rect x={6} y={10} width={52} height={40} rx={6} fill={C.ink2} />
-      {Array.from({length: 18}, (_, i) => (
-        <rect key={i} x={10 + ((i * 7 + Math.floor(p * 30) * 3) % 42)} y={14 + ((i * 11) % 32)} width={4} height={3} fill={C.paper} strokeWidth={0} />
-      ))}
-      <path d="M22 56 H42" />
-    </g>
-  ),
-  spinner: (p) => (
-    <g {...S} fill="none">
-      <circle cx={32} cy={32} r={22} stroke={C.paper2} strokeWidth={8} />
-      <path d="M32 10 A22 22 0 0 1 54 32" strokeWidth={8} stroke={C.tangerine} transform={`rotate(${p * 360} 32 32)`} />
-    </g>
-  ),
-  sneeze: () => (
-    <g {...S}>
-      <circle cx={24} cy={34} r={16} fill={C.mustard} />
-      <path d="M18 30 L22 32 L18 34 M30 30 L26 32 L30 34" strokeWidth={2.5} fill="none" />
-      <path d="M44 24 L58 18 M46 34 L60 34 M44 44 L58 50" strokeWidth={3} />
-    </g>
-  ),
-  airport: () => (
-    <g {...S}>
-      <rect x={6} y={10} width={52} height={36} rx={4} fill={C.ink} />
-      <path d="M12 20 H24 M30 20 H52 M12 30 H20 M26 30 H44 M12 40 H30" stroke={C.mustard} strokeWidth={3} />
-      <path d="M18 58 H46 M32 46 V58" />
     </g>
   ),
 };
@@ -385,13 +394,54 @@ const G: Record<string, Draw> = {
 export type GlyphName = keyof typeof G;
 export const GLYPHS = Object.keys(G) as GlyphName[];
 
-export const Glyph: React.FC<{name: GlyphName; size?: number; pose?: number; style?: React.CSSProperties}> = ({
-  name,
-  size = 64,
-  pose = 0,
-  style,
-}) => (
+export const Glyph: React.FC<{name: GlyphName; size?: number; pose?: number; style?: React.CSSProperties}> = ({name, size = 64, pose = 0, style}) => (
   <svg width={size} height={size} viewBox="0 0 64 64" style={{overflow: 'visible', display: 'block', ...style}}>
     {G[name](pose)}
   </svg>
 );
+
+// A cartoon face to put on ANY object (the house is alive). Positioned in the parent's px; size = eye spacing.
+// mood: 'smug' | 'shifty' | 'shocked' | 'happy' | 'sleepy' | 'stare'. look: -1..1 pupils left/right.
+export type Mood = 'smug' | 'shifty' | 'shocked' | 'happy' | 'sleepy' | 'stare' | 'guilty';
+export const Face: React.FC<{x: number; y: number; size?: number; mood?: Mood; look?: number; talk?: number; color?: string}> = ({
+  x,
+  y,
+  size = 40,
+  mood = 'happy',
+  look = 0,
+  talk = 0,
+  color = C.ink,
+}) => {
+  const e = size * 0.5; // eye spacing half
+  const r = size * 0.2; // eye radius
+  const lid = mood === 'smug' || mood === 'sleepy' || mood === 'guilty' ? 0.5 : mood === 'shifty' ? 0.35 : 0;
+  const pr = mood === 'shocked' ? r * 0.35 : r * 0.55;
+  const px = look * r * 0.45 + (mood === 'shifty' ? r * 0.45 : 0);
+  const mouthW = size * 0.5;
+  const my = size * 0.55;
+  const mouth =
+    mood === 'shocked'
+      ? <ellipse cx={0} cy={my} rx={size * 0.14} ry={size * 0.18 + talk * size * 0.08} fill={color} />
+      : mood === 'smug'
+        ? <path d={`M${-mouthW / 2} ${my} Q${mouthW * 0.1} ${my + size * 0.12} ${mouthW / 2} ${my - size * 0.1}`} fill="none" stroke={color} strokeWidth={size * 0.08} strokeLinecap="round" />
+        : mood === 'guilty' || mood === 'shifty'
+          ? <path d={`M${-mouthW / 2} ${my + size * 0.04} Q0 ${my - size * 0.06} ${mouthW / 2} ${my + size * 0.04}`} fill="none" stroke={color} strokeWidth={size * 0.08} strokeLinecap="round" />
+          : mood === 'sleepy' || mood === 'stare'
+            ? <path d={`M${-mouthW / 3} ${my} H${mouthW / 3}`} stroke={color} strokeWidth={size * 0.08} strokeLinecap="round" />
+            : talk > 0.05
+              ? <ellipse cx={0} cy={my} rx={mouthW * 0.35} ry={size * 0.05 + talk * size * 0.16} fill={color} />
+              : <path d={`M${-mouthW / 2} ${my - size * 0.04} Q0 ${my + size * 0.2} ${mouthW / 2} ${my - size * 0.04}`} fill="none" stroke={color} strokeWidth={size * 0.08} strokeLinecap="round" />;
+  return (
+    <svg style={{position: 'absolute', left: x - size, top: y - size, overflow: 'visible'}} width={size * 2} height={size * 2} viewBox={`${-size} ${-size} ${size * 2} ${size * 2}`}>
+      {[-1, 1].map((s) => (
+        <g key={s} transform={`translate(${s * e} 0)`}>
+          <circle r={r} fill={C.paper} stroke={color} strokeWidth={size * 0.07} />
+          <circle cx={px} cy={mood === 'stare' ? 0 : r * 0.15} r={pr} fill={color} />
+          {lid > 0 && <path d={`M${-r - 1} ${-r - 1} H${r + 1} V${-r + r * 2 * lid} H${-r - 1}Z`} fill={color} />}
+          {mood === 'guilty' && <path d={`M${-r} ${-r * 1.5} L${r} ${-r * 1.2 - s * r * 0.3}`} stroke={color} strokeWidth={size * 0.07} strokeLinecap="round" />}
+        </g>
+      ))}
+      {mouth}
+    </svg>
+  );
+};

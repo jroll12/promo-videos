@@ -15,7 +15,8 @@ export const loadFonts = () => {
   started = true;
   const handle = delayRender('fonts');
   const faces = [
-    new FontFace('Archivo', `url(${staticFile('fonts/archivo.woff2')}) format('woff2')`, {weight: '100 900', stretch: '62% 125%'}),
+    new FontFace('Bricolage', `url(${staticFile('fonts/bricolage.woff2')}) format('woff2')`, {weight: '200 800', stretch: '75% 100%'}),
+    new FontFace('Special Elite', `url(${staticFile('fonts/special-elite.woff2')}) format('woff2')`, {weight: '400'}),
     new FontFace('JetBrains Mono', `url(${staticFile('fonts/jetbrains-mono.woff2')}) format('woff2')`, {weight: '100 800'}),
   ];
   Promise.all(faces.map((f) => f.load()))
