@@ -267,11 +267,12 @@ const JudgmentScene: React.FC<{f: number; p: number}> = ({f, p}) => {
   // hovers over the paper, drops on "legally", lifts away
   const down =
     f < T.stamp - 5
-      ? 0.4 + 0.04 * Math.sin((f - T.judgment) / 5)
+      ? 0.55 + 0.04 * Math.sin((f - T.judgment) / 5)
       : f < T.stamp
-        ? lerp(0.4, 1, ease.inCubic(clamp((f - (T.stamp - 5)) / 5)))
+        ? lerp(0.55, 1, ease.inCubic(clamp((f - (T.stamp - 5)) / 5)))
         : 1 - ease.outCubic(clamp((f - T.stamp - 6) / 14));
-  const hover = 0;
+  // hovers off to the right of the heading, swings over the middle as it drops
+  const hoverX = lerp(1330, 960, ease.inOutCubic(clamp((f - (T.stamp - 10)) / 10)));
   const imp = impactAt(f);
   const sk = shake(f, 9, 34 * (f >= T.stamp ? imp : 0));
   const pz: Pose = {x: 960 + (sk.x ?? 0), y: 560 + (sk.y ?? 0), scale: lerp(1.0, 1.1, ease.outCubic(p)) * punch(f, T.stamp, 0.08, 10), rot: -1 + (sk.rot ?? 0)};
@@ -292,8 +293,8 @@ const JudgmentScene: React.FC<{f: number; p: number}> = ({f, p}) => {
         <div style={{fontSize: 22}}>EXHIBIT A</div>
       </div>
       <div style={{position: 'absolute', left: 1440, top: 128, width: 60, height: 44, borderRadius: 10, background: C.ink2, border: outline(4), transform: 'rotate(9deg)'}} />
-      {f >= T.stamp && <StampMark x={960} y={690} text="LEGALLY BINDING" size={150} rot={-11} slam={clamp((f - T.stamp) / 3)} />}
-      <GiantStamp x={960 + hover * 200} y={700} size={560} down={down} />
+      {f >= T.stamp && <StampMark x={960} y={740} text="LEGALLY BINDING" size={175} rot={-11} slam={clamp((f - T.stamp) / 3)} />}
+      <GiantStamp x={hoverX} y={700} size={560} down={down} />
       <ImpactBurst x={960} y={690} t={(f - T.stamp) / 16} size={700} seed={11} />
     </Camera>
   );
@@ -316,7 +317,7 @@ const KitchenScene: React.FC<{f: number; shot: ShotId; p: number}> = ({f, shot, 
     <Camera pose={pz} background={C.night}>
       <Kitchen frame={f} lamp={end && lightOn ? 0.6 : 0}>
         {end && <PendantLamp x={900} y={170} on={lightOn} frame={f} />}
-        <Steve x={140} y={562} size={120} mood={end ? 'sleepy' : 'stare'} look={0.8} />
+        <Steve x={110} y={562} size={140} mood={end ? 'sleepy' : 'stare'} look={0.8} />
         <Fridge
           x={FRIDGE_HOME.x}
           y={FRIDGE_HOME.y}
@@ -342,8 +343,8 @@ const EndCard: React.FC<{f: number}> = ({f}) => {
   const pop = popIn(f, T.endcard, 10);
   const stampIn = clamp((f - (T.endcard + BEAT_FRAMES * 2)) / 4);
   return (
-    <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: '700px 600px', opacity: clamp(pop * 2)}}>
-      <CaseFile x={700} y={600} w={940} rot={-2} title="PLAINTIFF v. REFRIGERATOR" sub="STATUS: PENDING">
+    <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: '620px 600px', opacity: clamp(pop * 2)}}>
+      <CaseFile x={620} y={600} w={860} rot={-2} title="PLAINTIFF v. REFRIGERATOR" sub="STATUS: PENDING">
         <div style={{fontFamily: FONT.legal, fontSize: 36, color: C.stamp, marginTop: 14}}>PAYMENT EXPECTED: NEXT TUESDAY</div>
         <div style={{display: 'flex', alignItems: 'center', gap: 16, marginTop: 18, fontFamily: FONT.legal, fontSize: 28, color: C.ink2}}>
           <div style={{position: 'relative', width: 50, height: 62}}>
@@ -352,7 +353,7 @@ const EndCard: React.FC<{f: number}> = ({f}) => {
           PRESIDING: HON. STEVE
         </div>
       </CaseFile>
-      <StampMark x={1000} y={470} text="PENDING" size={70} rot={8} slam={stampIn} />
+      <StampMark x={890} y={770} text="PENDING" size={80} rot={-8} slam={stampIn} />
     </div>
   );
 };
@@ -376,9 +377,9 @@ const Section: React.FC<SectionProps> = () => {
       {kitchen && <KitchenScene f={f} shot={id} p={shot.p} />}
 
       {/* money in the air at the contract level */}
-      {id !== 'endcard' && <ConfettiField frame={f} kind="bills" />}
-      {id === 'slam' && <ConfettiBurst frame={f} at={T.slam2} x={900} y={560} kind="bills" count={70} power={1.1} life={40} seed={21} size={22} />}
-      {id === 'slam' && f >= T.slam2 && <StampMark x={960} y={640} text={`JUDGMENT: $${balanceAt(f).toFixed(2)}`} size={130} rot={-8} slam={clamp((f - T.slam2) / 3)} />}
+      <ConfettiField frame={f} kind="bills" />
+      {id === 'slam' && <ConfettiBurst frame={f} at={T.slam2} x={1070} y={640} kind="bills" count={70} power={1.1} life={40} seed={21} size={22} angle={-55} spread={110} />}
+      {id === 'slam' && f >= T.slam2 && <StampMark x={960} y={880} text={`JUDGMENT: $${balanceAt(f).toFixed(2)}`} size={165} rot={-8} slam={clamp((f - T.slam2) / 3)} />}
 
       {id === 'endcard' && <EndCard f={f} />}
 

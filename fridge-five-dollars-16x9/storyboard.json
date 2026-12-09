@@ -1,0 +1,1276 @@
+{
+ "generated": "tools/reduce.mjs",
+ "totals": {
+  "lines": 55,
+  "literal": 55,
+  "verseBridgeLiteral": "30/30",
+  "hookLiteral": "19/19"
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "startFrame": 0,
+   "endFrame": 161
+  },
+  {
+   "id": "verse1",
+   "startFrame": 161,
+   "endFrame": 932
+  },
+  {
+   "id": "prehook1",
+   "startFrame": 932,
+   "endFrame": 1087
+  },
+  {
+   "id": "hook1",
+   "startFrame": 1087,
+   "endFrame": 1704
+  },
+  {
+   "id": "verse2",
+   "startFrame": 1704,
+   "endFrame": 2321
+  },
+  {
+   "id": "prehook2",
+   "startFrame": 2321,
+   "endFrame": 2424
+  },
+  {
+   "id": "hook2",
+   "startFrame": 2424,
+   "endFrame": 3041
+  },
+  {
+   "id": "bridge",
+   "startFrame": 3041,
+   "endFrame": 3503
+  },
+  {
+   "id": "hook3",
+   "startFrame": 3503,
+   "endFrame": 3915
+  },
+  {
+   "id": "outro",
+   "startFrame": 3915,
+   "endFrame": 4414
+  }
+ ],
+ "lines": [
+  {
+   "id": "v1.01",
+   "section": "verse1",
+   "start": 5.5,
+   "end": 7.5,
+   "startFrame": 165,
+   "endFrame": 225,
+   "text": "The refrigerator owes me five dollars,",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "exhibit A: the fridge's IOU",
+   "description": "Hard cut onto the cork board: polaroid EXHIBIT A is the mint fridge itself, humming, IOU magnets and an I.O.U. $5 sticky note on its door, caption 'THE REFRIGERATOR. OWES ME $5.'; push-in, then a punch onto the IOU note on 'dollars' as the fridge's eyes slide away",
+   "holdFrames": [
+    161,
+    251
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.02",
+   "section": "verse1",
+   "start": 9.08,
+   "end": 10.36,
+   "startFrame": 272,
+   "endFrame": 311,
+   "text": "It knows what it did.",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "guilty side-eye",
+   "description": "Cut to the real fridge at home in the night kitchen, close: it stares us down, then on 'knows' turns guilty (brows up), eyes slide sideways, condensation sweat runs, a dart of the eyes to camera on 'did'; IOU $5 note in shot",
+   "holdFrames": [
+    251,
+    311
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.03",
+   "section": "verse1",
+   "start": 10.36,
+   "end": 11.88,
+   "startFrame": 311,
+   "endFrame": 356,
+   "text": "The toaster bought a skateboard,",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "toaster on a skateboard",
+   "description": "EXHIBIT B: a toaster with a happy face riding a red skateboard down a road, toast popping on the beat, the $5.00 price tag still swinging off the board; caption 'THE TOASTER BOUGHT A SKATEBOARD'",
+   "holdFrames": [
+    311,
+    359
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.04",
+   "section": "verse1",
+   "start": 12.08,
+   "end": 13.3,
+   "startFrame": 362,
+   "endFrame": 399,
+   "text": "The mailbox learned to swim,",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "mailbox doing the crawl",
+   "description": "EXHIBIT C: a mailbox in a pool wearing goggles, arms windmilling a front crawl, splashes, lane rope behind, flag waving; caption 'THE MAILBOX LEARNED TO SWIM'",
+   "holdFrames": [
+    359,
+    410
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.05",
+   "section": "verse1",
+   "start": 13.76,
+   "end": 16.76,
+   "startFrame": 413,
+   "endFrame": 503,
+   "text": "I found my socks applauding for absolutely him,",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "socks' standing ovation",
+   "description": "EXHIBIT D: a pair of socks with faces clapping toe to toe on every half beat for one tiny egg on a podium in a spotlight (Steve, his name sticker turned away); the camera punches in on the egg on 'him'; caption 'MY SOCKS, APPLAUDING. FOR HIM?'",
+   "holdFrames": [
+    410,
+    526
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.06",
+   "section": "verse1",
+   "start": 17.12,
+   "end": 18.86,
+   "startFrame": 514,
+   "endFrame": 566,
+   "text": "The ceiling lost its eyebrows,",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "ceiling's eyebrows fall off",
+   "description": "Pull back to the growing board, EXHIBIT E pins itself up, whip in: a ceiling with a big face; on 'eyebrows' both eyebrows drop off, tumble and land on the floor, the ceiling gapes in shock; caption 'THE CEILING LOST ITS EYEBROWS'",
+   "holdFrames": [
+    512,
+    566
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.07",
+   "section": "verse1",
+   "start": 18.98,
+   "end": 20.4,
+   "startFrame": 569,
+   "endFrame": 612,
+   "text": "The couch grew seven feet,",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "couch on seven feet",
+   "description": "EXHIBIT F: a purple couch with a face; on 'grew' its legs shoot up, seven bare feet wiggling their toes, numbered 1 to 7 as they pop in on 'seven'; caption 'THE COUCH GREW SEVEN FEET'",
+   "holdFrames": [
+    566,
+    614
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.08",
+   "section": "verse1",
+   "start": 20.58,
+   "end": 23.76,
+   "startFrame": 617,
+   "endFrame": 713,
+   "text": "Somebody taught the hallway how to whistle through its teeth.",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "hallway whistling through its teeth",
+   "description": "EXHIBIT G: a hallway in one-point perspective whose far wall is a face; its puckered mouth with gap teeth whistles a stream of music notes at the camera, faster from 'whistle', camera punches onto the teeth on 'teeth'; caption 'HALLWAY WHISTLES THROUGH ITS TEETH'",
+   "holdFrames": [
+    614,
+    710
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.09",
+   "section": "verse1",
+   "start": 23.76,
+   "end": 25.5,
+   "startFrame": 713,
+   "endFrame": 765,
+   "text": "My shoelaces got promoted,",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "shoelace V.P.",
+   "description": "Pull back to the board while the plaintiff's hand points at the new pin, whip in on EXHIBIT H: a shoelace with a face and a tiny red tie behind a desk in a CORNER OFFICE, name plate 'SHOELACES, V.P.', a red PROMOTED stamp slams on 'promoted'; caption 'MY SHOELACES GOT PROMOTED'",
+   "holdFrames": [
+    713,
+    772
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.10",
+   "section": "verse1",
+   "start": 25.84,
+   "end": 27.32,
+   "startFrame": 775,
+   "endFrame": 820,
+   "text": "The ketchup drives a van,",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "ketchup at the wheel",
+   "description": "EXHIBIT I: a white van driving down a road, wheels spinning, exhaust puffing; a ketchup bottle with a face behind the steering wheel in the window; caption 'THE KETCHUP DRIVES A VAN'",
+   "holdFrames": [
+    772,
+    820
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v1.11",
+   "section": "verse1",
+   "start": 27.42,
+   "end": 30.7,
+   "startFrame": 823,
+   "endFrame": 921,
+   "text": "The vacuum keeps insisting that it's my biggest fan.",
+   "owner": "opening",
+   "treatment": "literal",
+   "gag": "vacuum, #1 fan",
+   "description": "EXHIBIT J: a red vacuum with a face nodding along, holding up a #1 foam finger, a stream of hearts; on 'fan' the finger pumps bigger and the hearts burst; settles on the whole exhibit for the hard cut; caption 'THE VACUUM. MY BIGGEST FAN.'",
+   "holdFrames": [
+    820,
+    932
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "p1.01",
+   "section": "prehook1",
+   "start": 30.72,
+   "end": 31.92,
+   "startFrame": 922,
+   "endFrame": 958,
+   "text": "None of this feels unusual",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "the whole conspiracy corkboard",
+   "description": "Camera pulls back from the suspect polaroid (the fridge) to the whole corkboard: 27 polaroids of verse-1 evidence strung with red yarn, a sticky note NOTHING UNUSUAL HERE; calm float.",
+   "holdFrames": [
+    932,
+    993
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "p1.02",
+   "section": "prehook1",
+   "start": 32.84,
+   "end": 34.1,
+   "startFrame": 985,
+   "endFrame": 1023,
+   "text": "Except the part with Steve.",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "Steve circled in red marker",
+   "description": "The one polaroid in the bottom-right corner with no yarn to it: Steve the egg (HELLO my name is STEVE). The camera pushes in and a red marker loop draws around it on 'Steve'.",
+   "holdFrames": [
+    1005,
+    1087
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "p1.03",
+   "section": "prehook1",
+   "start": 34.16,
+   "end": 35.42,
+   "startFrame": 1025,
+   "endFrame": 1063,
+   "text": "Who's Steve?",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "Who's Steve? question marks",
+   "description": "Hard cut tight on Steve: WHO? in red marker and question marks pop on the words; Steve looks at them, then turns to stare down the lens while the camera holds dead still for the last beat.",
+   "holdFrames": [
+    1025,
+    1087
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h1.01",
+   "section": "hook1",
+   "start": 35.92,
+   "end": 38.42,
+   "startFrame": 1078,
+   "endFrame": 1153,
+   "text": "The refrigerator owes me five dollars,",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "hand points, five-dollar bill appears",
+   "description": "Locked two-shot: the plaintiff's hand points at the smug fridge from the bottom-left; a big five-dollar bill pops up between them on 'five'.",
+   "holdFrames": [
+    1122,
+    1168
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h1.02",
+   "section": "hook1",
+   "start": 38.72,
+   "end": 42.02,
+   "startFrame": 1162,
+   "endFrame": 1261,
+   "text": "Don't ask why, it just does.",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "the fridge shrugs",
+   "description": "Open hand asks why; the fridge shrugs: main door and freezer flap open and shut on the beat, eyes dart side to side.",
+   "holdFrames": [
+    1162,
+    1277
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h1.03",
+   "section": "hook1",
+   "start": 42.58,
+   "end": 45.32,
+   "startFrame": 1277,
+   "endFrame": 1360,
+   "text": "The refrigerator owes me five dollars,",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "the IOU receipt as evidence",
+   "description": "The hand holds up a receipt: I.O.U., LOAN: FRIDGE 5.00, RETURNED 0.00, TOTAL $5.00, stamped UNPAID; the fridge stares at it.",
+   "holdFrames": [
+    1277,
+    1365
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h1.04",
+   "section": "hook1",
+   "start": 45.5,
+   "end": 48.36,
+   "startFrame": 1365,
+   "endFrame": 1451,
+   "text": "It said next Tuesday, that was six months ago.",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "NEXT TUE magnets and the six-month calendar rip",
+   "description": "The IOU magnets fall off and NEXT TUE pops on letter by letter (fridge happy); then the wall calendar (MAY 5 TUESDAY, circled) rips off six pages to NOV and a DAYS stamp slams on; the fridge turns guilty and sweats. Ticker shows DAYS LATE.",
+   "holdFrames": [
+    1372,
+    1464
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h1.05",
+   "section": "hook1",
+   "start": 48.36,
+   "end": 49.8,
+   "startFrame": 1451,
+   "endFrame": 1494,
+   "text": "Hey, five bucks!",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "fist bangs the fridge door",
+   "description": "The hand makes a fist and bangs the fridge door on 'five' and 'bucks'; the fridge squashes, flinches shocked, sweats; Steve hops on the counter.",
+   "holdFrames": [
+    1465,
+    1494
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h1.06",
+   "section": "hook1",
+   "start": 49.8,
+   "end": 50.8,
+   "startFrame": 1494,
+   "endFrame": 1524,
+   "text": "Five bucks!",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "second door bang",
+   "description": "Two more bangs on 'Five bucks!', camera punch on each hit, fridge flinching.",
+   "holdFrames": [
+    1494,
+    1530
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h1.07",
+   "section": "hook1",
+   "start": 51.22,
+   "end": 54.22,
+   "startFrame": 1537,
+   "endFrame": 1627,
+   "text": "Where's my five bucks?",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "empty palm up",
+   "description": "On 'Where's' the hand opens, palm up and empty, while the fridge looks away shifty; back to the fist on 'five bucks'; the last two bars bang on every beat, UNPAID slams onto the IOU note on bar 32, hard cut on the downbeat.",
+   "holdFrames": [
+    1537,
+    1585
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "v2.01",
+   "section": "verse2",
+   "start": 56.38,
+   "end": 58.28,
+   "startFrame": 1691,
+   "endFrame": 1748,
+   "text": "There's oatmeal in the mailbox,",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "oatmeal in the mailbox",
+   "description": "Hard cut onto the 12-feed monitor wall, punch into CAM 01 MAILBOX: a mailbox with a shocked face, oatmeal bursting out of its open front and dripping, a spoon stuck in it; motion box 'OBJECT: OATMEAL', caption 'OATMEAL IN THE MAILBOX'.",
+   "holdFrames": [
+    1715,
+    1750
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.02",
+   "section": "verse2",
+   "start": 58.42,
+   "end": 59.78,
+   "startFrame": 1753,
+   "endFrame": 1793,
+   "text": "Confetti in my shoe,",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "confetti in my shoe",
+   "description": "Whip to CAM 02 HALL CLOSET: a smiling shoe with a fountain of confetti spurting out of it, confetti all over the floor (nod to the previous film); 'MOTION: CONFETTI', caption 'CONFETTI IN MY SHOE'.",
+   "holdFrames": [
+    1756,
+    1793
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.03",
+   "section": "verse2",
+   "start": 60.02,
+   "end": 60.82,
+   "startFrame": 1801,
+   "endFrame": 1825,
+   "text": "The staircase keeps forgetting",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "the staircase keeps forgetting",
+   "description": "Back to the wall, punch into CAM 03 STAIRS: a staircase with a shifty face looking left and right, holding two paint swatches, thought bubble 'WAIT... WHICH ONE?'; caption 'STAIRCASE KEEPS FORGETTING'.",
+   "holdFrames": [
+    1806,
+    1849
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.04",
+   "section": "verse2",
+   "start": 61.62,
+   "end": 63.34,
+   "startFrame": 1849,
+   "endFrame": 1900,
+   "text": "Whether purple counts as blue.",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "does purple count as blue",
+   "description": "Same feed: swatches PURPLE (plum) and BLUE? (frost), the bubble becomes 'PURPLE = BLUE ?', face shocked, eyes flicking between them on the beat; caption 'DOES PURPLE COUNT AS BLUE?'.",
+   "holdFrames": [
+    1845,
+    1901
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.05",
+   "section": "verse2",
+   "start": 63.46,
+   "end": 64.96,
+   "startFrame": 1904,
+   "endFrame": 1949,
+   "text": "A penguin runs accounting,",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "penguin accountant",
+   "description": "Whip to CAM 04 OFFICE: the green-visor penguin at a desk punching an adding machine (paper tape of 5.00s), ledger 'ACCOUNTS RECEIVABLE: TOASTER PAID, COUCH PAID, GOOSE PAID, FRIDGE $5.00' (circled red); 'MOTION: PENGUIN', caption 'A PENGUIN RUNS ACCOUNTING'.",
+   "holdFrames": [
+    1907,
+    1953
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.06",
+   "section": "verse2",
+   "start": 65.2,
+   "end": 66.7,
+   "startFrame": 1956,
+   "endFrame": 2001,
+   "text": "The moon misplaced my hat,",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "the moon has my hat",
+   "description": "Whip to CAM 05 WINDOW: the crescent moon outside the window, shifty face, wearing the plaintiff's plum hat with an evidence tag 'MY HAT'; 'SUSPECT: MOON', caption 'THE MOON MISPLACED MY HAT'. (The kitchen feed's moon also wears the hat from this line on.)",
+   "holdFrames": [
+    1959,
+    2001
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.07",
+   "section": "verse2",
+   "start": 66.82,
+   "end": 68.76,
+   "startFrame": 2005,
+   "endFrame": 2063,
+   "text": "My sandwich took piano lessons,",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "sandwich piano lessons",
+   "description": "Back to the wall, punch into CAM 07 MUSIC ROOM: a sandwich with a face on a piano bench, little arm on the keys, sheet music 'LESSON 1', notes floating up, keys lighting on the beat; 'MOTION: SANDWICH', caption 'SANDWICH TOOK PIANO LESSONS'.",
+   "holdFrames": [
+    2014,
+    2072
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.08",
+   "section": "verse2",
+   "start": 69.08,
+   "end": 70.18,
+   "startFrame": 2072,
+   "endFrame": 2105,
+   "text": "Think about that.",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "think about that",
+   "description": "Zoom punch on the sandwich (feed zooms 1.85x), it stares into space, thought bubble 'THINK ABOUT THAT.'; caption 'SANDWICH: THINKING ABOUT IT'.",
+   "holdFrames": [
+    2072,
+    2104
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.09",
+   "section": "verse2",
+   "start": 70.18,
+   "end": 71.78,
+   "startFrame": 2105,
+   "endFrame": 2153,
+   "text": "The sidewalk made spaghetti,",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "the sidewalk made spaghetti",
+   "description": "Whip to CAM 08 SIDEWALK: the sidewalk slab has a big face and a chef hat, a steaming pot of spaghetti with a meatball and a plated serving beside it, street lamp; 'MOTION: SIDEWALK (COOKING)', caption 'THE SIDEWALK MADE SPAGHETTI'.",
+   "holdFrames": [
+    2110,
+    2157
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.10",
+   "section": "verse2",
+   "start": 72,
+   "end": 73.42,
+   "startFrame": 2160,
+   "endFrame": 2203,
+   "text": "The curtains own a boat,",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "the curtains own a boat",
+   "description": "Whip to CAM 09 DOCK: plum curtains with a smug face standing in a rocking sailboat on night water, hull plate 'OWNER: THE CURTAINS'; 'VESSEL: 1 BOAT', caption 'THE CURTAINS OWN A BOAT'.",
+   "holdFrames": [
+    2163,
+    2203
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "v2.11",
+   "section": "verse2",
+   "start": 73.72,
+   "end": 77.12,
+   "startFrame": 2212,
+   "endFrame": 2314,
+   "text": "A jelly bean got married to a winter coat.",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "jelly bean marries a winter coat",
+   "description": "Back to the wall, punch into CAM 10 GARDEN: a wedding arch, 'JUST MARRIED' banner, a green jelly bean in a veil holding hands with a winter coat, both beaming; confetti bursts on 'married' and 'coat', rice on the grass; Steve attends as a guest; 'EVENT: WEDDING', caption 'JELLY BEAN WEDS WINTER COAT'.",
+   "holdFrames": [
+    2216,
+    2321
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "p2.01",
+   "section": "prehook2",
+   "start": 77.38,
+   "end": 79.92,
+   "startFrame": 2321,
+   "endFrame": 2398,
+   "text": "Everything seems perfectly questionable.",
+   "owner": "cctv",
+   "treatment": "literal",
+   "gag": "everything turns questionable",
+   "description": "Pull back from the wedding feed to the whole monitor wall and desk; on the words, feed by feed, every CCTV feed glitches to static and becomes a big question mark (paper disc, glyph 'question'); the fridge's kitchen feed goes last; then total stillness (clocks and REC stop) before hook 2. Lyric card at the bottom (hidden in --no-lyrics).",
+   "holdFrames": [
+    2348,
+    2424
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h2.01",
+   "section": "hook2",
+   "start": 80.46,
+   "end": 82.98,
+   "startFrame": 2414,
+   "endFrame": 2489,
+   "text": "The refrigerator owes me five dollars,",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "bigger bill, defensive fridge",
+   "description": "Same two-shot, louder: a bigger five-dollar bill, more money falling, the fridge leaning back guilty and sweating, Steve on the counter, calendar on NOV stamped with the current days.",
+   "holdFrames": [
+    2459,
+    2507
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h2.02",
+   "section": "hook2",
+   "start": 83.36,
+   "end": 86.6,
+   "startFrame": 2501,
+   "endFrame": 2598,
+   "text": "Don't ask why, it just does.",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "the bigger shrug",
+   "description": "Doors flap wider, eyes dart, open hand asking.",
+   "holdFrames": [
+    2501,
+    2614
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h2.03",
+   "section": "hook2",
+   "start": 87.14,
+   "end": 90,
+   "startFrame": 2614,
+   "endFrame": 2700,
+   "text": "The refrigerator owes me five dollars,",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "the longer IOU receipt",
+   "description": "The receipt is longer now: LOAN 5.00, RETURNED 0.00, EXCUSES 47, TUESDAYS 29, UNPAID.",
+   "holdFrames": [
+    2614,
+    2707
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h2.04",
+   "section": "hook2",
+   "start": 90.22,
+   "end": 93.36,
+   "startFrame": 2707,
+   "endFrame": 2801,
+   "text": "Every time I ask, it starts humming louder.",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "humming louder takes over the screen",
+   "description": "The fridge closes its eyes and hums: frost hum waves fill the frame, a giant HMMMMMMM grows across the bottom, the NEXT TUE magnets and the IOU note shake loose and fall to the floor, plates rattle, Steve and the calendar vibrate, the camera shakes, the hand is pushed back.",
+   "holdFrames": [
+    2707,
+    2807
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h2.05",
+   "section": "hook2",
+   "start": 93.36,
+   "end": 95.26,
+   "startFrame": 2801,
+   "endFrame": 2858,
+   "text": "Hey, five bucks!",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "banging on a humming fridge",
+   "description": "The fist bangs the door twice; the fridge flinches, then goes straight back to humming with its eyes shut.",
+   "holdFrames": [
+    2820,
+    2858
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h2.06",
+   "section": "hook2",
+   "start": 95.9,
+   "end": 98.34,
+   "startFrame": 2877,
+   "endFrame": 2950,
+   "text": "I'm keeping receipts.",
+   "owner": "hooks",
+   "treatment": "literal",
+   "gag": "the runaway receipt printer",
+   "description": "The hand holds a little RECEIPTS printer with a face; it spits an endless receipt (#001 FIVE BUCKS 5.00 ...) across the kitchen, in front of the shocked fridge and off the right edge; the ticker reads 99+; receipts burst out and rain down until they flood the frame at the downbeat into the bridge.",
+   "holdFrames": [
+    2877,
+    3041
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "br.01",
+   "section": "bridge",
+   "start": 101.28,
+   "end": 103.1,
+   "startFrame": 3038,
+   "endFrame": 3093,
+   "text": "Microwave, snow globe, flashlight, tree,",
+   "owner": "lineup",
+   "treatment": "literal",
+   "gag": "line-up round 1",
+   "description": "Police line-up room (night wall, height chart in feet, harsh overhead cones, floor marks 1-4). Microwave, snow globe, flashlight and tree pop into slots 1-4 one per sung word, each with a face, stick arms and legs, holding a mugshot placard (MICROWAVE No. 1, SNOW GLOBE No. 2, FLASHLIGHT No. 3, TREE No. 4); each slot's light clicks on with its word; camera punch per word. Sign: KITCHEN P.D. LINE-UP 1.",
+   "holdFrames": [
+    3041,
+    3093
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "br.02",
+   "section": "bridge",
+   "start": 103.1,
+   "end": 104.9,
+   "startFrame": 3093,
+   "endFrame": 3147,
+   "text": "Why's the broccoli looking at me?",
+   "owner": "lineup",
+   "treatment": "literal",
+   "gag": "the broccoli stares",
+   "description": "Hard cut to an uncomfortably close broccoli staring dead into the lens (pupils centred), slow push in with punches on 'broccoli' and 'me?'; placard BROCCOLI / STARING under its chin.",
+   "holdFrames": [
+    3093,
+    3147
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "br.03",
+   "section": "bridge",
+   "start": 104.9,
+   "end": 106.24,
+   "startFrame": 3147,
+   "endFrame": 3187,
+   "text": "Mailbox, rain cloud, flip-flop, chair,",
+   "owner": "lineup",
+   "treatment": "literal",
+   "gag": "line-up round 2",
+   "description": "Same room, tilted: mailbox, rain cloud (raining onto its placard), flip-flop and chair pop into slots 1-4 on their words with placards MAILBOX, RAIN CLOUD, FLIP-FLOP, CHAIR.",
+   "holdFrames": [
+    3147,
+    3197
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "br.04",
+   "section": "bridge",
+   "start": 106.56,
+   "end": 108.16,
+   "startFrame": 3197,
+   "endFrame": 3245,
+   "text": "Who keeps brushing the teddy bear?",
+   "owner": "lineup",
+   "treatment": "literal",
+   "gag": "who brushes the teddy",
+   "description": "Close on a teddy bear (placard TEDDY BEAR / BRUSHED) being groomed by a mystery black-sleeved hand with a hairbrush, sparkles flicking on the half beats; sticky note GROOMED BY: ???; on 'bear?' the brush freezes and a big red ? pops over the hand.",
+   "holdFrames": [
+    3197,
+    3247
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "br.05",
+   "section": "bridge",
+   "start": 108.22,
+   "end": 109.86,
+   "startFrame": 3247,
+   "endFrame": 3296,
+   "text": "Pickle, helmet, bubble, goose,",
+   "owner": "lineup",
+   "treatment": "literal",
+   "gag": "line-up round 3",
+   "description": "Pickle, helmet, bubble and goose (honks as it lands) pop into slots 1-4 on their words with placards; the build starts: lights pulse on the beat, handheld shake, bigger punches.",
+   "holdFrames": [
+    3247,
+    3298
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "br.06",
+   "section": "bridge",
+   "start": 109.92,
+   "end": 111.58,
+   "startFrame": 3298,
+   "endFrame": 3347,
+   "text": "Who's been teaching the lamp to snooze?",
+   "owner": "lineup",
+   "treatment": "literal",
+   "gag": "the lamp learns to snooze",
+   "description": "A lamp with a face (placard LAMP / SNOOZING) in front of a chalkboard SNOOZE 101 (1. ring 2. ignore); an alarm clock rings on a stool (RING RING); on 'lamp' its eyelids droop, on 'snooze?' the lamp switches off, the room darkens, eyes close, Z Z Z float up, the clock stops (SNOOZED).",
+   "holdFrames": [
+    3298,
+    3350
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "br.07",
+   "section": "bridge",
+   "start": 111.68,
+   "end": 114.94,
+   "startFrame": 3350,
+   "endFrame": 3448,
+   "text": "I don't know, you don't know, maybe ask the refrigerator.",
+   "owner": "lineup",
+   "treatment": "literal",
+   "gag": "spotlight lands on the fridge",
+   "description": "The room goes dark; a spotlight swings suspect to suspect on 'I don't know / you don't know' (each lit suspect shakes its head), stops on Steve (placard ??) on 'maybe', then creeps to the end of the line and slams onto THE FRIDGE holding placard REFRIGERATOR No. 5 on 'refrigerator': yolk flash, punch and push in; the fridge goes shocked then shifty, eyes darting, sweating, humming.",
+   "holdFrames": [
+    3350,
+    3452
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "br.08",
+   "section": "bridge",
+   "start": 115.2,
+   "end": 117.16,
+   "startFrame": 3456,
+   "endFrame": 3515,
+   "text": "Pay up, pay up, pay up, pay up!",
+   "owner": "lineup",
+   "treatment": "literal",
+   "gag": "PAY UP x4",
+   "description": "Interrogation table in front of the fridge: on four consecutive beats the plaintiff's fist slams the table (impact lines, camera punch and shake), a red PAY UP stamp lands per hit, the five-dollar bills on the table flick into the air, and the sweating fridge shrinks a step each hit. Ends on the downbeat of bar 68 (hard cut to the final hook).",
+   "holdFrames": [
+    3452,
+    3503
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h3.01",
+   "section": "hook3",
+   "start": 117.18,
+   "end": 119.76,
+   "startFrame": 3515,
+   "endFrame": 3593,
+   "text": "The refrigerator owes me five dollars,",
+   "owner": "verdict",
+   "treatment": "literal",
+   "gag": "Exhibit A: the IOU",
+   "description": "Hard cut into a wide of SMALL CLAIMS COURT · KITCHEN DIVISION (Judge Steve behind the bench with a HON. STEVE nameplate, the sweating fridge at the DEFENDANT table, the plaintiff's hand holding receipts, a gallery of household objects); on 'owes' punch-in on the wall evidence board: the I.O.U. $5 note tagged EXHIBIT A, the hand pointing at it",
+   "holdFrames": [
+    3539,
+    3599
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h3.02",
+   "section": "hook3",
+   "start": 119.98,
+   "end": 121.64,
+   "startFrame": 3599,
+   "endFrame": 3649,
+   "text": "Interest grows every day.",
+   "owner": "verdict",
+   "treatment": "literal",
+   "gag": "interest ledger ticking",
+   "description": "Close on the courtroom INTEREST LEDGER split-flap board, BALANCE OWED BY FRIDGE flipping $5.00 -> $5.01 -> $5.02 ... one cent per beat (contract balanceAt), '+1¢ EVERY BEAT', camera punch on every cent; the debt ticker shows the same number",
+   "holdFrames": [
+    3599,
+    3659
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h3.03",
+   "section": "hook3",
+   "start": 121.98,
+   "end": 123.86,
+   "startFrame": 3659,
+   "endFrame": 3716,
+   "text": "Ay, ay, ay, ay!",
+   "owner": "verdict",
+   "treatment": "literal",
+   "gag": "the gallery goes AY",
+   "description": "The gallery (toaster, vacuum, broccoli, socks, teddy, ketchup, pickle, goose, microwave, lamp, couch, snow globe) hops on each of the four beats; an AY! speech bubble pops for each; the fridge sweats and shrinks",
+   "holdFrames": [
+    3659,
+    3717
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h3.04",
+   "section": "hook3",
+   "start": 123.9,
+   "end": 126.64,
+   "startFrame": 3717,
+   "endFrame": 3799,
+   "text": "The refrigerator owes me five dollars,",
+   "owner": "verdict",
+   "treatment": "literal",
+   "gag": "pointing at the defendant",
+   "description": "Close on the sweating, shifty fridge at the defendant's table as the plaintiff's hand slides in pointing at it; then a two-shot across the aisle with Judge Steve looking at the fridge, punches on the downbeats",
+   "holdFrames": [
+    3717,
+    3803
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h3.05",
+   "section": "hook3",
+   "start": 126.76,
+   "end": 130.16,
+   "startFrame": 3803,
+   "endFrame": 3905,
+   "text": "One of these mornings I'm getting paid.",
+   "owner": "verdict",
+   "treatment": "literal",
+   "gag": "courtroom sunrise, open palm",
+   "description": "The sun (with a face) rises in the courtroom window, morning light floods the room, the 7:00 AM alarm clock rings on the plaintiff's table, and the hand rises with an open palm, waiting to be paid",
+   "holdFrames": [
+    3803,
+    3905
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "h3.06",
+   "section": "hook3",
+   "start": 130.88,
+   "end": 131.84,
+   "startFrame": 3926,
+   "endFrame": 3955,
+   "text": "Five bucks!",
+   "owner": "verdict",
+   "treatment": "literal",
+   "gag": "gavel slam: JUDGMENT",
+   "description": "Close-up: Judge Steve raises the gavel; on 'Five' and 'bucks!' two gavel hits with shake, flash, impact lines, a burst of bills, and a stamp JUDGMENT: $5.24 slams on screen; the ticker freezes (BALANCE FROZEN)",
+   "holdFrames": [
+    3924,
+    3966
+   ],
+   "lyricType": true
+  },
+  {
+   "id": "out.01",
+   "section": "outro",
+   "start": 132.2,
+   "end": 135.2,
+   "startFrame": 3966,
+   "endFrame": 4056,
+   "text": "It's legally binding.",
+   "owner": "verdict",
+   "treatment": "literal",
+   "gag": "LEGALLY BINDING stamp",
+   "description": "The FINAL JUDGMENT paper (PLAINTIFF v. REFRIGERATOR, $5.24, signed Hon. Steve, the IOU clipped on as Exhibit A); a giant rubber stamp hovers, then slams on 'legally' leaving a huge LEGALLY BINDING mark",
+   "holdFrames": [
+    3966,
+    4094
+   ],
+   "lyricType": false
+  },
+  {
+   "id": "out.02",
+   "section": "outro",
+   "start": 136.46,
+   "end": 141.56,
+   "startFrame": 4094,
+   "endFrame": 4247,
+   "text": "The freezer says it's handling the paperwork.",
+   "owner": "verdict",
+   "treatment": "literal",
+   "gag": "penguin files paperwork in the freezer",
+   "description": "Back in the night kitchen (Steve on the counter); on 'freezer' the freezer door pops open on PAPERWORK DEPT.: the penguin accountant in a green visor files sheets into blocks of ice (papers frozen inside) and stamps them; pull back to the smug fridge",
+   "holdFrames": [
+    4142,
+    4247
+   ],
+   "lyricType": false
+  }
+ ],
+ "steve": {
+  "opening": [
+   {
+    "section": "verse1",
+    "frames": [
+     410,
+     526
+    ],
+    "where": "EXHIBIT D (socks polaroid): the tiny egg on a podium in a spotlight that the socks applaud, sticker turned away (blank), close-up on 'him' (485-503); also visible tiny in the wide at 504-526 and in the second pull-back 710-733"
+   }
+  ],
+  "hooks": [
+   {
+    "section": "prehook1",
+    "frames": [
+     932,
+     1087
+    ],
+    "where": "the lone polaroid in the corkboard's bottom-right corner, no yarn to it; circled in red; then the tight close-up where he stares down the lens"
+   },
+   {
+    "section": "hook1",
+    "frames": [
+     1087,
+     1704
+    ],
+    "where": "standing on the kitchen counter next to the plate rack, watching the fridge; hops on every bang"
+   },
+   {
+    "section": "hook2",
+    "frames": [
+     2424,
+     3041
+    ],
+    "where": "on the kitchen counter, bigger, vibrating with the hum; looks at the receipt printer at the end"
+   }
+  ],
+  "cctv": [
+   {
+    "section": "verse2",
+    "frames": [
+     1704,
+     1715
+    ],
+    "where": "sitting on the security desk in front of the monitor wall (every wall shot: also 1793-1806, 2001-2014, 2203-2216), and on the CAM 11 PORCH feed (caption 'VISITOR: STEVE (?)')"
+   },
+   {
+    "section": "verse2",
+    "frames": [
+     2216,
+     2321
+    ],
+    "where": "wedding guest on CAM 10 GARDEN, right of the couple, staring"
+   },
+   {
+    "section": "prehook2",
+    "frames": [
+     2330,
+     2424
+    ],
+    "where": "sitting on the security desk, bottom-left, as the wall turns to question marks; turns to camera on the stillness"
+   }
+  ],
+  "lineup": [
+   {
+    "section": "bridge",
+    "frames": [
+     3041,
+     3093
+    ],
+    "where": "at the end of line-up 1, half cut by the right frame edge, holding a ?? / ??? placard"
+   },
+   {
+    "section": "bridge",
+    "frames": [
+     3147,
+     3197
+    ],
+    "where": "same spot, line-up 2"
+   },
+   {
+    "section": "bridge",
+    "frames": [
+     3247,
+     3298
+    ],
+    "where": "same spot, line-up 3"
+   },
+   {
+    "section": "bridge",
+    "frames": [
+     3350,
+     3452
+    ],
+    "where": "fully in the line-up between the goose and the fridge; the spotlight stops on him on 'maybe'; still visible in the dark at left during the push-in on the fridge"
+   }
+  ],
+  "verdict": [
+   {
+    "section": "hook3",
+    "frames": [
+     3503,
+     3915
+    ],
+    "where": "the judge behind the bench (wig, robe, HON. STEVE nameplate, IN EGG WE TRUST seal) in every courtroom shot; close-up raising the gavel at the end"
+   },
+   {
+    "section": "outro",
+    "frames": [
+     3915,
+     3966
+    ],
+    "where": "judge close-up and gavel slam on 'Five bucks!'"
+   },
+   {
+    "section": "outro",
+    "frames": [
+     4094,
+     4414
+    ],
+    "where": "on the kitchen counter (out.02 wide and end card); also on the case file as PRESIDING: HON. STEVE and on the judgment paper's signature"
+   }
+  ]
+ },
+ "manifests": {
+  "opening": {
+   "localProps": [
+    "CorkBoard (paper2 cork with ink2 speckles, ink2 frame)",
+    "Yarn (red stamp-colour yarn pin to pin, draws on as each polaroid appears)",
+    "PinningHand (screen-space plaintiff hand aimed at a world point)",
+    "scenes.tsx: SceneFridge, SceneToaster, SceneMailbox, SceneSocks, SceneCeiling, SceneCouch, SceneHallway, SceneShoelace, SceneKetchup, SceneVacuum",
+    "local couch without legs, local van, music Note, Heart"
+   ],
+   "promotionCandidates": [
+    "CorkBoard + board layout (POLS in opening/Section.tsx) if pre-hook 1 wants to pull back to the same board",
+    "Polaroid: frame is content-box width w+2*pad plus padding, so the right margin is 3x the left; photoPt in opening/Section.tsx compensates (PAD). A fix in lib would shift all polaroids by 0.06w"
+   ],
+   "notes": "Intro: kitchen push-in (REST_POSE to scale 1.17 on the fridge), fridge at FRIDGE_HOME humming humAt + beat accents, I.O.U. $5 note and IOU magnets; CaseFile 'PLAINTIFF v. REFRIGERATOR' / 'The Refrigerator Owes Me Five Dollars' pops on beat 1, FILED stamp on bar 2; the fridge goes shifty at bar 1.25, glances straight at camera bar 2..2.75, then away. Verse 1 board world (px): board 40..3040 x 60..2200; polaroids w=460 at A(480,430) B(1180,430) C(1880,430) D(2580,430) / E(2560,1110) F(1860,1110) G(1160,1110) H(460,1110) / I(820,1790) J(1540,1790), rot = (hash(41,i)-0.5)*8 deg; sticky notes MOTIVE?? (1530,772), FOLLOW THE MONEY (2300,1770), WHERE IS MY $5 (170,1760). Yarn snakes A..J in line order. Verse 1 ends on EXHIBIT J (whole polaroid, scale 1.9) for the pre-hook's hard cut. No lyric cards are used (captions carry the words), so --no-lyrics stills are identical. No literal frame numbers in code; every cut/whip/punch is keyed to line starts or word frames."
+  },
+  "hooks": {
+   "localProps": [
+    "Board (corkboard with polaroids, yarn, sticky note)",
+    "MarkerCircle",
+    "FridgeMagnets (animated magnet letters: swap, pop in, shake loose and fall)",
+    "LooseNote (the IOU note falling off)",
+    "TearCalendar (tear-off wall calendar, pages rip off, stamp)",
+    "PlateRack",
+    "HumWaves (screen-filling hum arcs)",
+    "Hmmm (the sound written in frost letters)",
+    "ReceiptPrinter (printer with a face, endless Receipt out of its slot)"
+   ],
+   "promotionCandidates": [
+    "FridgeMagnets: the Fridge's magnets prop is static; rearranging and falling magnets are useful in hook3/outro",
+    "TearCalendar",
+    "ReceiptPrinter",
+    "MarkerCircle"
+   ],
+   "notes": "frames covers three non-contiguous sections: prehook1 [932,1087], hook1 [1087,1704], hook2 [2424,3041]. p1.01, h1.01 and h2.01 start a few frames before their sections (inside verse1, prehook1, prehook2); the pre-hook opens on the suspect polaroid already pulling back, and each hook's type card and hand enter on the section downbeat. The calendar stamp reads `${daysOverdueAt(frame)} DAYS` so it always agrees with the ticker (it lands at 184 in hook 1 because the ticker adds a day per bar; a fixed 183 would contradict the ticker within a bar). The fridge's magnets are drawn by FridgeMagnets (Fridge magnets=\"\"); the IOU note is drawn by the Fridge until it shakes loose in hook 2 (note=\"\" from then). Hum = humAt(frame) + beat accent, never below baseline. Bills via ConfettiField kind=\"bills\" with no level override; receipts via ConfettiField kind=\"receipts\" with its own level (flood to the end of hook 2). Hook 2 ends on the receipt flood at its peak (no cut to black); hook 1 ends banging on every beat and hard-cuts on the downbeat. Hook type is LyricCard in the top-left of our own layout (hook1 88 px, hook2 104 px)."
+  },
+  "cctv": {
+   "localProps": [
+    "Room",
+    "GAt",
+    "Light",
+    "Caption",
+    "MotionBox",
+    "ThoughtBubble",
+    "Plate",
+    "Static",
+    "Note",
+    "Swatch",
+    "the 12 feed scenes (scenes.tsx: Mailbox, Shoe, Stairs, Office, Moon, KitchenCam, Sandwich, Sidewalk, Boat, Wedding, Porch, NoSignal)",
+    "Wall (monitor wall + security desk)"
+   ],
+   "promotionCandidates": [
+    "MotionBox (motion-detection brackets + label)",
+    "ThoughtBubble",
+    "Static (deterministic TV static)",
+    "CCTVFrame 'frozen' option (it already freezes if you pass a clamped frame)"
+   ],
+   "notes": "v2.01 starts at 1691 (inside hook1's range); verse2 picks it up at 1704 on the wall and punches into the mailbox by 1715. DebtTicker is shown in every wall shot and throughout prehook2; it is hidden in full-screen single-feed shots (treated as close-ups). Fridge appears only on CAM 06 KITCHEN (wall tiles), glowing, hum = humAt + 0.15, mood stare; it is the last feed to turn to a question mark. No money in the air (MONEY is 0 for both sections); wedding confetti is ConfettiBurst kind='confetti'. Prehook freezes at line('p2.01').endFrame (2398) until section end. Full-screen feeds are the same scene components as the wall tiles, so the zoom-in and the pull-back match."
+  },
+  "lineup": {
+   "localProps": [
+    "LineupRoom (wall, height chart, overhead light cones, floor marks, sign)",
+    "Placard (mugshot board)",
+    "Suspect (glyph head + placard body + stick arms/legs, face, sleep face)",
+    "FridgeSuspect",
+    "SteveSuspect",
+    "Spotlight (SVG mask overlay, no filters)",
+    "AlarmClock (64-unit glyph-style)",
+    "HairBrush",
+    "Sparkle",
+    "SleepFace (closed eyes)"
+   ],
+   "promotionCandidates": [
+    "AlarmClock as a library glyph (glyph set has no alarm clock)",
+    "SleepFace / a 'asleep' Face mood with fully closed eyes",
+    "Spotlight overlay (reusable for the courtroom)"
+   ],
+   "notes": "Hard cut on every line: cuts at br.02..br.07 startFrame; the br.08 shot starts on the beat nearest br.08's start (frameOfBeat(round(beatAt(start))), the bar-67 downbeat), since br.08's aligned word times are low-confidence. The four PAY UP hits are frameOfBeat(b0..b0+3). br.01's first word starts 3 frames before the section, so the microwave is mid-pop on the cut in from hook 2 (yolk cut flash on frame 0). DebtTicker top-right in all wide shots (br.01, br.03, br.05, br.07, br.08), hidden in the three close-ups (br.02, br.04, br.06). Fridge hum = humAt(frame) + beat/hit accents. Money level is 0 in the bridge, so no ConfettiField; 'money flicks' are the two FiveBills on the table hopping on each hit. Lyric cards (KineticLine) are optional; every gag reads with --no-lyrics via placards, sticky note, chalkboard and stamps. The fridge's IOU sticky note is hidden in this section (note=\"\") because the No. 5 placard covers that spot."
+  },
+  "verdict": {
+   "localProps": [
+    "Courtroom (set: wall, window with sunrise, seal, bench, nameplate, tables, evidence board, gallery rail)",
+    "Gavel rig (glyph gavel on a sound block, rotates about the grip)",
+    "LedgerBoard (split-flap balance board)",
+    "AlarmClock",
+    "Bubble (speech bubble)",
+    "ImpactBurst",
+    "FreezerOffice (penguin, ice blocks with frozen papers, stamp; freezerInterior content)",
+    "PendantLamp",
+    "JudgmentPaper",
+    "GiantStamp"
+   ],
+   "promotionCandidates": [
+    "Bubble (speech bubble) could serve any section",
+    "ImpactBurst for hits",
+    "AlarmClock as a glyph"
+   ],
+   "notes": "One Section.tsx for both compositions; shots are a pure function of the global frame (shot table anchored to line ids, word starts and the outro's last bar), so the Steve close-up and gavel wind-up cross the hook3/outro boundary seamlessly. h3.06 'Five bucks!' sits in the outro frame range (3926) although its section tag is hook3; the slam is drawn there. Hook type: HookType intensity 1.0 until out.01; outro lines as KineticLine cards at the top. Debt ticker on screen in every shot except the Steve close-up (3905-3924); balance $5.00 -> $5.24 then frozen (contract), with a BALANCE FROZEN chip from the end of hook3. Money: ConfettiField kind=bills at contract level in every shot (it thins to nothing over the end card); one extra ConfettiBurst of bills on the gavel hit. Fridge hum always >= humAt (beat accents on top; end card adds +0.12 for an audible-looking quiet hum). The fridge's IOU note is blank in court because the note is Exhibit A on the evidence board. End card from out.02's end: CaseFile PLAINTIFF v. REFRIGERATOR, STATUS: PENDING, PAYMENT EXPECTED: NEXT TUESDAY, PENDING stamp; the pendant lamp clicks off at frameOfBar(85) (the last bar) and the kitchen dims, case file and frozen ticker stay lit. tsc errors present at time of writing are only in src/sections/opening (another folder)."
+  }
+ }
+}

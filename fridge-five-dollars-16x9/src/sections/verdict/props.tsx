@@ -171,21 +171,24 @@ export const ImpactBurst: React.FC<{x: number; y: number; t: number; size?: numb
 // x < 105, so everything sits right of that). The penguin accountant (green visor) files a sheet of paperwork into a
 // block of ice every beat and stamps it. `beats` = beats since the freezer opened.
 const CUBES: [number, number][] = [
-  [262, 214],
-  [310, 214],
-  [262, 168],
-  [310, 168],
-  [286, 122],
+  [250, 206],
+  [302, 206],
+  [250, 160],
+  [302, 160],
+  [276, 114],
 ];
+const PREFILED = 2; // it has been at it all night
 export const FreezerOffice: React.FC<{beats: number}> = ({beats}) => {
-  const n = Math.max(0, Math.floor(beats));
+  const n = Math.max(0, Math.floor(beats)) + PREFILED;
   const ph = beats - n;
   const filed = Math.min(CUBES.length, n);
   const target = CUBES[Math.min(CUBES.length - 1, filed)];
   const flying = beats >= 0 && filed < CUBES.length;
+  const cw = 50;
+  const chh = 42;
   const fp = clamp(ph / 0.55);
-  const px = lerp(196, target[0] + 22, ease.inOutCubic(fp));
-  const py = lerp(196, target[1] + 22, ease.inOutCubic(fp)) - Math.sin(fp * Math.PI) * 50;
+  const px = lerp(196, target[0] + 25, ease.inOutCubic(fp));
+  const py = lerp(196, target[1] + 21, ease.inOutCubic(fp)) - Math.sin(fp * Math.PI) * 50;
   const stampOn = CUBES[Math.max(0, Math.min(CUBES.length, n) - 1)];
   const stampLift = n >= 1 ? Math.abs(Math.sin(beats * Math.PI)) : 1;
   return (
@@ -198,13 +201,13 @@ export const FreezerOffice: React.FC<{beats: number}> = ({beats}) => {
       {/* ice blocks with frozen papers */}
       {CUBES.slice(0, filed).map(([cx, cy], i) => (
         <g key={i} transform={`translate(${cx} ${cy})`}>
-          <rect x={0} y={0} width={44} height={36} rx={6} fill={C.frost} stroke={C.ink} strokeWidth={3} />
-          <g transform={`rotate(${(hash(9, i) - 0.5) * 20} 22 18)`}>
-            <rect x={11} y={6} width={22} height={24} fill={C.paper} stroke={C.ink} strokeWidth={2} />
-            <path d="M15 13 H29 M15 18 H27 M15 23 H29" stroke={C.ink2} strokeWidth={2} />
+          <rect x={0} y={0} width={cw} height={chh} rx={6} fill={C.frost} stroke={C.ink} strokeWidth={3} />
+          <g transform={`rotate(${(hash(9, i) - 0.5) * 20} 25 21)`}>
+            <rect x={13} y={8} width={24} height={27} fill={C.paper} stroke={C.ink} strokeWidth={2} />
+            <path d="M17 15 H33 M17 21 H31 M17 27 H33" stroke={C.ink2} strokeWidth={2} />
           </g>
-          <path d="M5 8 L12 4 M33 32 L40 27" stroke={C.paper} strokeWidth={3} strokeLinecap="round" />
-          {i < n - 1 || stampLift < 0.5 ? <rect x={26} y={20} width={14} height={10} rx={2} fill="none" stroke={C.stamp} strokeWidth={3} /> : null}
+          <path d="M5 9 L13 4 M37 37 L45 31" stroke={C.paper} strokeWidth={3} strokeLinecap="round" />
+          {i < n - 1 || stampLift < 0.5 ? <rect x={30} y={24} width={15} height={11} rx={2} fill="none" stroke={C.stamp} strokeWidth={3} /> : null}
         </g>
       ))}
       {/* the sheet in flight */}
