@@ -106,7 +106,7 @@ const GroupShot: React.FC<{
   build?: boolean;
 }> = ({frame, l, specs, wordIdx, shotStart, sign, cam, build = false}) => {
   const words = wordsOf(l);
-  const ats = wordIdx.map((i) => Math.max(shotStart, words[i].at));
+  const ats = wordIdx.map((i) => words[i].at); // br.01's first word lands 3 frames before the section: already mid-pop on the cut
   const k = ats.filter((a) => frame >= a).length - 1;
   const pz = k >= 0 ? punch(frame, ats[k], build ? 0.06 : 0.04, 7) : 1;
   const sh = build ? shake(frame, 31, 3) : {};
@@ -140,7 +140,7 @@ const GroupShot: React.FC<{
         </LineupRoom>
       </Camera>
       <Glare />
-      <CutFlash frame={frame} at={shotStart} />
+      <CutFlash frame={frame} at={shotStart} color={C.yolk} />
       <KineticLine line={l} frame={frame} x={960} y={1012} size={48} card="paper" rot={-1} />
       <DebtTicker frame={frame} x={1880} y={196} />
     </AbsoluteFill>
